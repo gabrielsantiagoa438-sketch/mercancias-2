@@ -1,0 +1,1626 @@
+{
+  "videos": [
+    {
+      "id": 1,
+      "title": "Implementación del Sistema Globalmente Armonizado",
+      "embedUrl": "https://www.youtube.com/embed/xW25YPviY54?start=25",
+      "watchUrl": "https://www.youtube.com/watch?v=xW25YPviY54&t=25s",
+      "source": "Ministerio de Transporte"
+    },
+    {
+      "id": 2,
+      "title": "Buenas prácticas de cargue y descargue de mercancías peligrosas",
+      "embedUrl": "https://www.youtube.com/embed/9ISAJP6ZrXA?start=2",
+      "watchUrl": "https://www.youtube.com/watch?v=9ISAJP6ZrXA&t=2s",
+      "source": "Ministerio de Transporte"
+    },
+    {
+      "id": 3,
+      "title": "Conducción de vehículos que transportan mercancías peligrosas",
+      "embedUrl": "https://www.youtube.com/embed/YrA1oWMMgxc?start=2",
+      "watchUrl": "https://www.youtube.com/watch?v=YrA1oWMMgxc&t=2s",
+      "source": "Ministerio de Transporte"
+    },
+    {
+      "id": 4,
+      "title": "Atención de emergencias con mercancías peligrosas",
+      "embedUrl": "https://www.youtube.com/embed/IocZ1_CaPHw?start=7",
+      "watchUrl": "https://www.youtube.com/watch?v=IocZ1_CaPHw&t=7s",
+      "source": "Ministerio de Transporte"
+    }
+  ],
+  "ergApp": {
+    "title": "GRE 2024 para Android (PHMSA)",
+    "description": "Aplicación oficial de la Guía de Respuesta en caso de Emergencias (GRE) de PHMSA. Permite consultar números ONU, peligros, precauciones y orientación inicial para primeros respondedores.",
+    "url": "https://play.google.com/store/apps/details?id=gov.nih.nlm.erg2012&hl=es_CO",
+    "meta": "Android · Google Play · PHMSA"
+  },
+  "docGroups": [
+    {
+      "title": "Normativa y marco legal",
+      "lead": "Disposiciones legales y técnicas que rigen el transporte de mercancías peligrosas en Colombia.",
+      "items": [
+        {
+          "title": "Decreto 1496 de 2018",
+          "description": "Reglamenta el transporte terrestre automotor de carga por carretera y establece obligaciones para conductores, empresas y operadores logísticos de mercancías peligrosas.",
+          "meta": "PDF · 594 KB",
+          "href": "/assets/documentos/decreto-1496-de-2018.pdf",
+          "exists": true
+        },
+        {
+          "title": "Resolución 1223 de 2014",
+          "description": "Adopta el Sistema Globalmente Armonizado (SGA) en Colombia y define criterios de clasificación, etiquetado y fichas de seguridad para sustancias químicas.",
+          "meta": "PDF · 292 KB",
+          "href": "/assets/documentos/resolucion-no-1223-de-2014-1.pdf",
+          "exists": true
+        },
+        {
+          "title": "Código Nacional de Tránsito",
+          "description": "Ley 769 de 2002. Marco jurídico del tránsito terrestre: licencias, infracciones, documentación del vehículo y deberes del conductor en vía pública.",
+          "meta": "PDF · 3.2 MB",
+          "href": "/assets/documentos/codigo-nacional-de-transito.pdf",
+          "exists": true
+        },
+        {
+          "title": "Acuerdo europeo UNECE (transporte internacional)",
+          "description": "Referencia del Acuerdo europeo sobre transporte internacional de mercancías peligrosas por carretera (ADR) y lineamientos de armonización internacional.",
+          "meta": "PDF · 9.1 MB",
+          "href": "/assets/documentos/unece.pdf",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "title": "Sistema Globalmente Armonizado (SGA)",
+      "lead": "Cartillas y guías para clasificación, etiquetado y comunicación de peligros químicos.",
+      "items": [
+        {
+          "title": "Cartilla SGA",
+          "description": "Introducción al Sistema Globalmente Armonizado: pictogramas, frases H y P, y criterios de clasificación de sustancias y mezclas.",
+          "meta": "PDF · 8.1 MB",
+          "href": "/assets/documentos/06-10-2022-cartilla-sga.pdf",
+          "exists": true
+        },
+        {
+          "title": "Cartilla SGA — complemento",
+          "description": "Material de apoyo sobre implementación del SGA en operaciones de transporte, almacenamiento y manipulación de productos químicos.",
+          "meta": "PDF · 4.3 MB",
+          "href": "/assets/documentos/cartilla-sga-2.pdf",
+          "exists": true
+        },
+        {
+          "title": "Aspectos generales del transporte de MP",
+          "description": "Conceptos fundamentales: definiciones, roles de los actores de la cadena logística, riesgos y principios de prevención en carretera.",
+          "meta": "PDF · 3.6 MB",
+          "href": "/assets/documentos/aspectos-generales.pdf",
+          "exists": true
+        },
+        {
+          "title": "Cartilla de salud y seguridad",
+          "description": "Medidas de protección personal, exposición ocupacional, primeros auxilios básicos y buenas prácticas de higiene en el manejo de mercancías peligrosas.",
+          "meta": "PDF · 2.8 MB",
+          "href": "/assets/documentos/cartilla-salud-y-seguridad.pdf",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "title": "Emergencias y respuesta inicial",
+      "lead": "Herramientas de consulta para actuar con seguridad ante un incidente en carretera.",
+      "items": [
+        {
+          "title": "GRE 2024 — Guía de Respuesta en Emergencias",
+          "description": "Guía de Respuesta en caso de Emergencias (ERG) edición 2024. Consulta por número ONU las medidas iniciales de aislamiento, evacuación y control del incidente.",
+          "meta": "PDF · 10.1 MB",
+          "href": "/assets/documentos/gre2024-guia-respuesta-emergencias.pdf",
+          "exists": true
+        },
+        {
+          "title": "Libro púrpura",
+          "description": "Manual de referencia sobre identificación de sustancias, compatibilidad química y procedimientos de respuesta para emergencias con materiales peligrosos.",
+          "meta": "PDF · 12.9 MB",
+          "href": "/assets/documentos/libro-purpura.pdf",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "title": "Cartillas por clase ONU",
+      "lead": "Documentos técnicos organizados según la clasificación de mercancías peligrosas.",
+      "items": [
+        {
+          "title": "Clase 1 — Explosivos",
+          "description": "Propiedades, divisiones 1.1 a 1.6, compatibilidad, embalaje y precauciones para el transporte de explosivos.",
+          "meta": "PDF · 4.1 MB",
+          "href": "/assets/documentos/clase-1.pdf",
+          "exists": true
+        },
+        {
+          "title": "Clase 2 — Gases",
+          "description": "Gases comprimidos, licuados, refrigerados y disueltos. Riesgos de presión, asfixia, inflamabilidad y toxicidad.",
+          "meta": "PDF · 20.4 MB",
+          "href": "/assets/documentos/cartilla-gases-vf-gaads-mp.pdf",
+          "exists": true
+        },
+        {
+          "title": "Clase 3 — Líquidos inflamables",
+          "description": "Criterios de clasificación, puntos de inflamación, embalaje autorizado y medidas de control de fuentes de ignición.",
+          "meta": "PDF · 4.4 MB",
+          "href": "/assets/documentos/cartilla-3-liquidos-inflamables-version-18-03-2024-16-20.pdf",
+          "exists": true
+        },
+        {
+          "title": "Clase 3 — Líquidos inflamables (complemento)",
+          "description": "Material adicional sobre almacenamiento, segregación y transporte seguro de líquidos inflamables.",
+          "meta": "PDF · 2.7 MB",
+          "href": "/assets/documentos/clase-3.pdf",
+          "exists": true
+        },
+        {
+          "title": "Clase 4 — Sólidos inflamables",
+          "description": "Sustancias propensas a combustión espontánea, reacción con agua y riesgos térmicos en manipulación y transporte.",
+          "meta": "PDF · 5.0 MB",
+          "href": "/assets/documentos/cartilla-solidos-inflamables-vff.pdf",
+          "exists": true
+        },
+        {
+          "title": "Clase 4 — Sólidos inflamables (complemento)",
+          "description": "División 4.1, 4.2 y 4.3: compatibilidad, señalización y procedimientos de carga y descarga.",
+          "meta": "PDF · 3.1 MB",
+          "href": "/assets/documentos/clase-4.pdf",
+          "exists": true
+        },
+        {
+          "title": "Clase 5 — Sustancias oxidantes",
+          "description": "Oxidantes y peróxidos orgánicos: reacciones peligrosas, segregación e incompatibilidad con materiales combustibles.",
+          "meta": "PDF · 12.7 MB",
+          "href": "/assets/documentos/clase-5.pdf",
+          "exists": true
+        },
+        {
+          "title": "Clase 6 — Tóxicas (parte 1)",
+          "description": "Sustancias tóxicas por inhalación, ingestión o contacto. Riesgos para la salud y medidas de contención.",
+          "meta": "PDF · 2.5 MB",
+          "href": "/assets/documentos/clase-6-1.pdf",
+          "exists": true
+        },
+        {
+          "title": "Clase 6 — Infecciosas (parte 2)",
+          "description": "Sustancias infecciosas: bioseguridad, embalaje especial y protocolos para transporte de material biológico peligroso.",
+          "meta": "PDF · 2.6 MB",
+          "href": "/assets/documentos/clase-6-2.pdf",
+          "exists": true
+        },
+        {
+          "title": "Cartilla — Tóxicas e infecciosas",
+          "description": "Guía integrada sobre manipulación, EPP y respuesta ante derrames de sustancias tóxicas o agentes infecciosos.",
+          "meta": "PDF · 6.7 MB",
+          "href": "/assets/documentos/cartilla-sustancias-toxicas-infecciosas-vf.pdf",
+          "exists": true
+        },
+        {
+          "title": "Clase 7 — Material radiactivo",
+          "description": "Transporte de material radiactivo: categorías, blindaje, distancias de exclusión y requisitos documentales.",
+          "meta": "PDF · 3.5 MB",
+          "href": "/assets/documentos/clase-7.pdf",
+          "exists": true
+        },
+        {
+          "title": "Clase 8 — Sustancias corrosivas",
+          "description": "Ácidos, bases y sustancias que atacan tejidos vivos y materiales. Precauciones de manipulación y neutralización.",
+          "meta": "PDF · 1.9 MB",
+          "href": "/assets/documentos/1-agosto-cartilla-8-sustancias-corrosivas-1-1.pdf",
+          "exists": true
+        },
+        {
+          "title": "Clase 8 — Corrosivas (complemento)",
+          "description": "Material adicional sobre embalaje, rotulación y compatibilidad de sustancias corrosivas en transporte.",
+          "meta": "PDF · 4.5 MB",
+          "href": "/assets/documentos/clase-8.pdf",
+          "exists": true
+        },
+        {
+          "title": "Clase 9 — Mercancías peligrosas varias",
+          "description": "Sustancias y objetos que presentan peligro en el transporte sin encajar en otras clases: baterías, asbestos, ambientalmente peligrosas.",
+          "meta": "PDF · 3.9 MB",
+          "href": "/assets/documentos/clase-9.pdf",
+          "exists": true
+        },
+        {
+          "title": "Cartilla GLP 2024",
+          "description": "Gas licuado de petróleo (GLP): propiedades, recipientes, válvulas, fugas y procedimientos de emergencia específicos.",
+          "meta": "PDF · 8.1 MB",
+          "href": "/assets/documentos/cartilla-glp-2024.pdf",
+          "exists": true
+        },
+        {
+          "title": "Clase GLP — Guía operativa",
+          "description": "Buenas prácticas para carga, transporte y descarga de GLP en vehículos autorizados y zonas de operación segura.",
+          "meta": "PDF · 3.0 MB",
+          "href": "/assets/documentos/clase-glp.pdf",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "title": "Normas Técnicas Colombianas (NTC)",
+      "lead": "Colección técnica ICONTEC exigida por el Decreto 1079 de 2015 y la Resolución 1223 de 2014.",
+      "items": [
+        {
+          "title": "NTC1692",
+          "description": "Transporte de mercancías peligrosas. Clasificación, etiquetado y rotulado.",
+          "meta": "PDF · 1.3 MB",
+          "href": "/assets/documentos/normas-tecnicas/NTC1692 (2).pdf",
+          "exists": true
+        },
+        {
+          "title": "NTC2801",
+          "description": "Embalajes y envases para transporte de mercancías peligrosas — Clase 3.",
+          "meta": "PDF · 46 KB",
+          "href": "/assets/documentos/normas-tecnicas/NTC2801 (2).pdf",
+          "exists": true
+        },
+        {
+          "title": "NTC2880",
+          "description": "Embalajes y envases para transporte de mercancías peligrosas — Clase 4.",
+          "meta": "PDF · 46 KB",
+          "href": "/assets/documentos/normas-tecnicas/NTC2880 (1).pdf",
+          "exists": true
+        },
+        {
+          "title": "NTC3853",
+          "description": "Equipo, accesorios, manejo y transporte de GLP.",
+          "meta": "PDF · 472 KB",
+          "href": "/assets/documentos/normas-tecnicas/NTC3853.pdf",
+          "exists": true
+        },
+        {
+          "title": "NTC3966",
+          "description": "Transporte terrestre de mercancías peligrosas — Clase 1 (Explosivos).",
+          "meta": "PDF · 244 KB",
+          "href": "/assets/documentos/normas-tecnicas/NTC3966.pdf",
+          "exists": true
+        },
+        {
+          "title": "NTC3967",
+          "description": "Transporte terrestre de mercancías peligrosas — Clase 2 (Gases).",
+          "meta": "PDF · 266 KB",
+          "href": "/assets/documentos/normas-tecnicas/NTC3967.pdf",
+          "exists": true
+        },
+        {
+          "title": "NTC3968",
+          "description": "Transporte terrestre de mercancías peligrosas — Clase 4 (Sólidos inflamables).",
+          "meta": "PDF · 195 KB",
+          "href": "/assets/documentos/normas-tecnicas/NTC3968.pdf",
+          "exists": true
+        },
+        {
+          "title": "NTC3969",
+          "description": "Transporte terrestre de mercancías peligrosas — Clase 5 (Comburentes y peróxidos).",
+          "meta": "PDF · 264 KB",
+          "href": "/assets/documentos/normas-tecnicas/NTC3969.pdf",
+          "exists": true
+        },
+        {
+          "title": "NTC3970",
+          "description": "Transporte terrestre de mercancías peligrosas — Clase 6 (Tóxicos e infecciosos).",
+          "meta": "PDF · 280 KB",
+          "href": "/assets/documentos/normas-tecnicas/NTC3970.pdf",
+          "exists": true
+        },
+        {
+          "title": "NTC3971",
+          "description": "Transporte terrestre de mercancías peligrosas — Clase 7 (Radiactivos).",
+          "meta": "PDF · 147 KB",
+          "href": "/assets/documentos/normas-tecnicas/NTC3971.pdf",
+          "exists": true
+        },
+        {
+          "title": "NTC3972",
+          "description": "Transporte terrestre de mercancías peligrosas — Clase 8 (Corrosivos).",
+          "meta": "PDF · 139 KB",
+          "href": "/assets/documentos/normas-tecnicas/NTC3972.pdf",
+          "exists": true
+        },
+        {
+          "title": "NTC4435",
+          "description": "Transporte de mercancías. Hojas de Datos de Seguridad para materiales (HDS).",
+          "meta": "PDF · 286 KB",
+          "href": "/assets/documentos/normas-tecnicas/NTC4435.pdf",
+          "exists": true
+        },
+        {
+          "title": "NTC4532",
+          "description": "Transporte de mercancías peligrosas. Tarjeta de Emergencia.",
+          "meta": "PDF · 238 KB",
+          "href": "/assets/documentos/normas-tecnicas/NTC4532.pdf",
+          "exists": true
+        },
+        {
+          "title": "NTC4702-1",
+          "description": "Embalajes y envases — Clase 1 Explosivos.",
+          "meta": "PDF · 553 KB",
+          "href": "/assets/documentos/normas-tecnicas/NTC4702-1.pdf",
+          "exists": true
+        },
+        {
+          "title": "NTC4702-2",
+          "description": "Embalajes y envases — Clase 2 Gases.",
+          "meta": "PDF · 486 KB",
+          "href": "/assets/documentos/normas-tecnicas/NTC4702-2.pdf",
+          "exists": true
+        },
+        {
+          "title": "NTC4702-3",
+          "description": "Embalajes y envases — Clase 3 Líquidos inflamables.",
+          "meta": "PDF · 505 KB",
+          "href": "/assets/documentos/normas-tecnicas/NTC4702-3.pdf",
+          "exists": true
+        },
+        {
+          "title": "NTC4702-4",
+          "description": "Embalajes y envases — Clase 4 Sólidos inflamables.",
+          "meta": "PDF · 657 KB",
+          "href": "/assets/documentos/normas-tecnicas/NTC4702-4.pdf",
+          "exists": true
+        },
+        {
+          "title": "NTC4702-5",
+          "description": "Embalajes y envases — Clase 5 Comburentes y peróxidos.",
+          "meta": "PDF · 589 KB",
+          "href": "/assets/documentos/normas-tecnicas/NTC4702-5.pdf",
+          "exists": true
+        },
+        {
+          "title": "NTC4702-6",
+          "description": "Embalajes y envases — Clase 6 Tóxicos e infecciosos.",
+          "meta": "PDF · 684 KB",
+          "href": "/assets/documentos/normas-tecnicas/NTC4702-6.pdf",
+          "exists": true
+        },
+        {
+          "title": "NTC4702-7",
+          "description": "Embalajes y envases — Clase 7 Radiactivos.",
+          "meta": "PDF · 247 KB",
+          "href": "/assets/documentos/normas-tecnicas/NTC4702-7.pdf",
+          "exists": true
+        },
+        {
+          "title": "NTC4702-8",
+          "description": "Embalajes y envases — Clase 8 Corrosivos.",
+          "meta": "PDF · 631 KB",
+          "href": "/assets/documentos/normas-tecnicas/NTC4702-8.pdf",
+          "exists": true
+        },
+        {
+          "title": "NTC4702-9",
+          "description": "Embalajes y envases — Clase 9 Mercancías varias.",
+          "meta": "PDF · 498 KB",
+          "href": "/assets/documentos/normas-tecnicas/NTC4702-9.pdf",
+          "exists": true
+        }
+      ]
+    }
+  ],
+  "imageAtlas": [
+    {
+      "path": "/assets/img/clase1/ia-m01-l01-01-conceptos-fundamentales.webp",
+      "folder": "clase1",
+      "filename": "ia-m01-l01-01-conceptos-fundamentales.webp",
+      "label": "conceptos fundamentales"
+    },
+    {
+      "path": "/assets/img/clase1/ia-m01-l01-02-metodos-y-tecnicas-para-la-sujecion-de-la-carga.webp",
+      "folder": "clase1",
+      "filename": "ia-m01-l01-02-metodos-y-tecnicas-para-la-sujecion-de-la-carga.webp",
+      "label": "metodos y tecnicas para la sujecion de la carga"
+    },
+    {
+      "path": "/assets/img/clase1/ia-m01-l01-03-documentacion-y-comunicacion.webp",
+      "folder": "clase1",
+      "filename": "ia-m01-l01-03-documentacion-y-comunicacion.webp",
+      "label": "documentacion y comunicacion"
+    },
+    {
+      "path": "/assets/img/clase1/ia-m01-l01-04-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase1",
+      "filename": "ia-m01-l01-04-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase10/ia-m02-l10-01-conceptos-fundamentales.webp",
+      "folder": "clase10",
+      "filename": "ia-m02-l10-01-conceptos-fundamentales.webp",
+      "label": "conceptos fundamentales"
+    },
+    {
+      "path": "/assets/img/clase10/ia-m02-l10-02-riesgos-principales.webp",
+      "folder": "clase10",
+      "filename": "ia-m02-l10-02-riesgos-principales.webp",
+      "label": "riesgos principales"
+    },
+    {
+      "path": "/assets/img/clase10/ia-m02-l10-03-que-es-un-incidente.webp",
+      "folder": "clase10",
+      "filename": "ia-m02-l10-03-que-es-un-incidente.webp",
+      "label": "que es un incidente"
+    },
+    {
+      "path": "/assets/img/clase10/ia-m02-l10-04-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase10",
+      "filename": "ia-m02-l10-04-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase11/ia-m02-l11-01-informacion-toxicologica-y-ecologica-datos-sobre-efectos-a.webp",
+      "folder": "clase11",
+      "filename": "ia-m02-l11-01-informacion-toxicologica-y-ecologica-datos-sobre-efectos-a.webp",
+      "label": "informacion toxicologica y ecologica datos sobre efectos a"
+    },
+    {
+      "path": "/assets/img/clase11/ia-m02-l11-02-riesgos-principales.webp",
+      "folder": "clase11",
+      "filename": "ia-m02-l11-02-riesgos-principales.webp",
+      "label": "riesgos principales"
+    },
+    {
+      "path": "/assets/img/clase11/ia-m02-l11-03-equipamiento-de-emergencia.webp",
+      "folder": "clase11",
+      "filename": "ia-m02-l11-03-equipamiento-de-emergencia.webp",
+      "label": "equipamiento de emergencia"
+    },
+    {
+      "path": "/assets/img/clase11/ia-m02-l11-04-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase11",
+      "filename": "ia-m02-l11-04-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase11/ia-m02-l12-01-tipo-de-envase-y-embalaje.webp",
+      "folder": "clase11",
+      "filename": "ia-m02-l12-01-tipo-de-envase-y-embalaje.webp",
+      "label": "tipo de envase y embalaje"
+    },
+    {
+      "path": "/assets/img/clase12/ia-m02-l12-01-tipo-de-envase-y-embalaje.webp",
+      "folder": "clase12",
+      "filename": "ia-m02-l12-01-tipo-de-envase-y-embalaje.webp",
+      "label": "tipo de envase y embalaje"
+    },
+    {
+      "path": "/assets/img/clase12/ia-m02-l12-02-centro-autorizado-de-informacion-para-emergencias-quimicas.webp",
+      "folder": "clase12",
+      "filename": "ia-m02-l12-02-centro-autorizado-de-informacion-para-emergencias-quimicas.webp",
+      "label": "centro autorizado de informacion para emergencias quimicas"
+    },
+    {
+      "path": "/assets/img/clase12/ia-m02-l12-03-cumplimiento-normativo.webp",
+      "folder": "clase12",
+      "filename": "ia-m02-l12-03-cumplimiento-normativo.webp",
+      "label": "cumplimiento normativo"
+    },
+    {
+      "path": "/assets/img/clase12/ia-m02-l12-04-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase12",
+      "filename": "ia-m02-l12-04-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase13/ia-m02-l13-01-actualizacion-sga-a-la-7-edicion.webp",
+      "folder": "clase13",
+      "filename": "ia-m02-l13-01-actualizacion-sga-a-la-7-edicion.webp",
+      "label": "actualizacion sga a la 7 edicion"
+    },
+    {
+      "path": "/assets/img/clase13/ia-m02-l13-02-clase-5-comburentes-y-peroxidos-organicos-clase-6-sustanci.webp",
+      "folder": "clase13",
+      "filename": "ia-m02-l13-02-clase-5-comburentes-y-peroxidos-organicos-clase-6-sustanci.webp",
+      "label": "clase 5 comburentes y peroxidos organicos clase 6 sustanci"
+    },
+    {
+      "path": "/assets/img/clase13/ia-m02-l13-03-documentacion-y-comunicacion.webp",
+      "folder": "clase13",
+      "filename": "ia-m02-l13-03-documentacion-y-comunicacion.webp",
+      "label": "documentacion y comunicacion"
+    },
+    {
+      "path": "/assets/img/clase13/ia-m02-l13-04-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase13",
+      "filename": "ia-m02-l13-04-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase13/ia-m03-l14-01-conceptos-fundamentales.jpg.webp",
+      "folder": "clase13",
+      "filename": "ia-m03-l14-01-conceptos-fundamentales.jpg.webp",
+      "label": "conceptos fundamentales.jpg"
+    },
+    {
+      "path": "/assets/img/clase14/ia-m03-l14-01-conceptos-fundamentales.webp",
+      "folder": "clase14",
+      "filename": "ia-m03-l14-01-conceptos-fundamentales.webp",
+      "label": "conceptos fundamentales"
+    },
+    {
+      "path": "/assets/img/clase14/ia-m03-l14-02-riesgos-principales.webp",
+      "folder": "clase14",
+      "filename": "ia-m03-l14-02-riesgos-principales.webp",
+      "label": "riesgos principales"
+    },
+    {
+      "path": "/assets/img/clase14/ia-m03-l14-03-documentacion-y-comunicacion.webp",
+      "folder": "clase14",
+      "filename": "ia-m03-l14-03-documentacion-y-comunicacion.webp",
+      "label": "documentacion y comunicacion"
+    },
+    {
+      "path": "/assets/img/clase14/ia-m03-l14-04-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase14",
+      "filename": "ia-m03-l14-04-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase15/ia-m03-l15-01-contexto-y-alcance.webp",
+      "folder": "clase15",
+      "filename": "ia-m03-l15-01-contexto-y-alcance.webp",
+      "label": "contexto y alcance"
+    },
+    {
+      "path": "/assets/img/clase15/ia-m03-l15-02-lista-de-verificacion-operativa.webp",
+      "folder": "clase15",
+      "filename": "ia-m03-l15-02-lista-de-verificacion-operativa.webp",
+      "label": "lista de verificacion operativa"
+    },
+    {
+      "path": "/assets/img/clase15/ia-m03-l15-03-comunicacion-operacional.webp",
+      "folder": "clase15",
+      "filename": "ia-m03-l15-03-comunicacion-operacional.webp",
+      "label": "comunicacion operacional"
+    },
+    {
+      "path": "/assets/img/clase15/ia-m03-l15-04-responsabilidad-en-la-cadena-de-transporte.webp",
+      "folder": "clase15",
+      "filename": "ia-m03-l15-04-responsabilidad-en-la-cadena-de-transporte.webp",
+      "label": "responsabilidad en la cadena de transporte"
+    },
+    {
+      "path": "/assets/img/clase16/ia-m03-l16-01-cianuro-de-potasio-pesticidas-un-1588-cianuro-6.webp",
+      "folder": "clase16",
+      "filename": "ia-m03-l16-01-cianuro-de-potasio-pesticidas-un-1588-cianuro-6.webp",
+      "label": "cianuro de potasio pesticidas un 1588 cianuro 6"
+    },
+    {
+      "path": "/assets/img/clase16/ia-m03-l16-02-riesgos-principales.webp",
+      "folder": "clase16",
+      "filename": "ia-m03-l16-02-riesgos-principales.webp",
+      "label": "riesgos principales"
+    },
+    {
+      "path": "/assets/img/clase16/ia-m03-l16-03-documentacion-y-comunicacion.webp",
+      "folder": "clase16",
+      "filename": "ia-m03-l16-03-documentacion-y-comunicacion.webp",
+      "label": "documentacion y comunicacion"
+    },
+    {
+      "path": "/assets/img/clase16/ia-m03-l16-04-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase16",
+      "filename": "ia-m03-l16-04-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase17/ia-m03-l17-01-conceptos-fundamentales.webp",
+      "folder": "clase17",
+      "filename": "ia-m03-l17-01-conceptos-fundamentales.webp",
+      "label": "conceptos fundamentales"
+    },
+    {
+      "path": "/assets/img/clase17/ia-m03-l17-02-riesgos-principales.webp",
+      "folder": "clase17",
+      "filename": "ia-m03-l17-02-riesgos-principales.webp",
+      "label": "riesgos principales"
+    },
+    {
+      "path": "/assets/img/clase17/ia-m03-l17-03-grupo-de-vigilancia-o-seguridad.webp",
+      "folder": "clase17",
+      "filename": "ia-m03-l17-03-grupo-de-vigilancia-o-seguridad.webp",
+      "label": "grupo de vigilancia o seguridad"
+    },
+    {
+      "path": "/assets/img/clase17/ia-m03-l17-04-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase17",
+      "filename": "ia-m03-l17-04-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase18/ia-m04-l18-01-conceptos-fundamentales.webp",
+      "folder": "clase18",
+      "filename": "ia-m04-l18-01-conceptos-fundamentales.webp",
+      "label": "conceptos fundamentales"
+    },
+    {
+      "path": "/assets/img/clase18/ia-m04-l18-02-riesgos-principales.webp",
+      "folder": "clase18",
+      "filename": "ia-m04-l18-02-riesgos-principales.webp",
+      "label": "riesgos principales"
+    },
+    {
+      "path": "/assets/img/clase18/ia-m04-l18-03-documentacion-y-comunicacion.webp",
+      "folder": "clase18",
+      "filename": "ia-m04-l18-03-documentacion-y-comunicacion.webp",
+      "label": "documentacion y comunicacion"
+    },
+    {
+      "path": "/assets/img/clase18/ia-m04-l18-04-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase18",
+      "filename": "ia-m04-l18-04-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase19/ia-m04-l19-01-clases-de-peligro-divisiones-y-numeros-de-la-organizacion-.webp",
+      "folder": "clase19",
+      "filename": "ia-m04-l19-01-clases-de-peligro-divisiones-y-numeros-de-la-organizacion-.webp",
+      "label": "clases de peligro divisiones y numeros de la organizacion "
+    },
+    {
+      "path": "/assets/img/clase19/ia-m04-l19-02-identificacion-del-peligro.webp",
+      "folder": "clase19",
+      "filename": "ia-m04-l19-02-identificacion-del-peligro.webp",
+      "label": "identificacion del peligro"
+    },
+    {
+      "path": "/assets/img/clase19/ia-m04-l19-03-lista-de-verificacion-operativa.webp",
+      "folder": "clase19",
+      "filename": "ia-m04-l19-03-lista-de-verificacion-operativa.webp",
+      "label": "lista de verificacion operativa"
+    },
+    {
+      "path": "/assets/img/clase19/ia-m04-l19-04-decision-segura-y-trazable.webp",
+      "folder": "clase19",
+      "filename": "ia-m04-l19-04-decision-segura-y-trazable.webp",
+      "label": "decision segura y trazable"
+    },
+    {
+      "path": "/assets/img/clase19/ia-m04-l20-01-contexto-y-alcance.webp",
+      "folder": "clase19",
+      "filename": "ia-m04-l20-01-contexto-y-alcance.webp",
+      "label": "contexto y alcance"
+    },
+    {
+      "path": "/assets/img/clase2/ia-m01-l02-01-registro-nacional-de-transporte-de-carga.webp",
+      "folder": "clase2",
+      "filename": "ia-m01-l02-01-registro-nacional-de-transporte-de-carga.webp",
+      "label": "registro nacional de transporte de carga"
+    },
+    {
+      "path": "/assets/img/clase2/ia-m01-l02-02-riesgos-principales.webp",
+      "folder": "clase2",
+      "filename": "ia-m01-l02-02-riesgos-principales.webp",
+      "label": "riesgos principales"
+    },
+    {
+      "path": "/assets/img/clase2/ia-m01-l02-03-titular-del-manifiesto-electronico-de-carga.webp",
+      "folder": "clase2",
+      "filename": "ia-m01-l02-03-titular-del-manifiesto-electronico-de-carga.webp",
+      "label": "titular del manifiesto electronico de carga"
+    },
+    {
+      "path": "/assets/img/clase2/ia-m01-l02-04-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase2",
+      "filename": "ia-m01-l02-04-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase20/ia-m04-l20-01-contexto-y-alcance.webp",
+      "folder": "clase20",
+      "filename": "ia-m04-l20-01-contexto-y-alcance.webp",
+      "label": "contexto y alcance"
+    },
+    {
+      "path": "/assets/img/clase20/ia-m04-l20-02-identificacion-del-peligro.webp",
+      "folder": "clase20",
+      "filename": "ia-m04-l20-02-identificacion-del-peligro.webp",
+      "label": "identificacion del peligro"
+    },
+    {
+      "path": "/assets/img/clase20/ia-m04-l20-03-lista-de-verificacion-operativa.webp",
+      "folder": "clase20",
+      "filename": "ia-m04-l20-03-lista-de-verificacion-operativa.webp",
+      "label": "lista de verificacion operativa"
+    },
+    {
+      "path": "/assets/img/clase20/ia-m04-l20-04-decision-segura-y-trazable.webp",
+      "folder": "clase20",
+      "filename": "ia-m04-l20-04-decision-segura-y-trazable.webp",
+      "label": "decision segura y trazable"
+    },
+    {
+      "path": "/assets/img/clase21/ia-m04-l21-01-conceptos-fundamentales.webp",
+      "folder": "clase21",
+      "filename": "ia-m04-l21-01-conceptos-fundamentales.webp",
+      "label": "conceptos fundamentales"
+    },
+    {
+      "path": "/assets/img/clase21/ia-m04-l21-02-en-estos-casos-proceda-a-su-enfriamiento-desde-un-lugar-di.webp",
+      "folder": "clase21",
+      "filename": "ia-m04-l21-02-en-estos-casos-proceda-a-su-enfriamiento-desde-un-lugar-di.webp",
+      "label": "en estos casos proceda a su enfriamiento desde un lugar di"
+    },
+    {
+      "path": "/assets/img/clase21/ia-m04-l21-03-documentacion-y-comunicacion.webp",
+      "folder": "clase21",
+      "filename": "ia-m04-l21-03-documentacion-y-comunicacion.webp",
+      "label": "documentacion y comunicacion"
+    },
+    {
+      "path": "/assets/img/clase21/ia-m04-l21-04-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase21",
+      "filename": "ia-m04-l21-04-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase22/ia-m05-l22-01-inflamable.webp",
+      "folder": "clase22",
+      "filename": "ia-m05-l22-01-inflamable.webp",
+      "label": "inflamable"
+    },
+    {
+      "path": "/assets/img/clase22/ia-m05-l22-02-clase-3.webp",
+      "folder": "clase22",
+      "filename": "ia-m05-l22-02-clase-3.webp",
+      "label": "clase 3"
+    },
+    {
+      "path": "/assets/img/clase22/ia-m05-l22-03-en-caso-de-contacto-con-los-ojos.webp",
+      "folder": "clase22",
+      "filename": "ia-m05-l22-03-en-caso-de-contacto-con-los-ojos.webp",
+      "label": "en caso de contacto con los ojos"
+    },
+    {
+      "path": "/assets/img/clase22/ia-m05-l22-04-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase22",
+      "filename": "ia-m05-l22-04-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase23/ia-m05-l23-01-inhalatoria-existen-dos-divisiones.webp",
+      "folder": "clase23",
+      "filename": "ia-m05-l23-01-inhalatoria-existen-dos-divisiones.webp",
+      "label": "inhalatoria existen dos divisiones"
+    },
+    {
+      "path": "/assets/img/clase23/ia-m05-l23-02-texto-incluye-el-numero-de-la-clase-division-ej-3-4.webp",
+      "folder": "clase23",
+      "filename": "ia-m05-l23-02-texto-incluye-el-numero-de-la-clase-division-ej-3-4.webp",
+      "label": "texto incluye el numero de la clase division ej 3 4"
+    },
+    {
+      "path": "/assets/img/clase23/ia-m05-l23-03-aumento-de-presion.webp",
+      "folder": "clase23",
+      "filename": "ia-m05-l23-03-aumento-de-presion.webp",
+      "label": "aumento de presion"
+    },
+    {
+      "path": "/assets/img/clase23/ia-m05-l23-04-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase23",
+      "filename": "ia-m05-l23-04-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase24/ia-m05-l24-01-reaccion.webp",
+      "folder": "clase24",
+      "filename": "ia-m05-l24-01-reaccion.webp",
+      "label": "reaccion"
+    },
+    {
+      "path": "/assets/img/clase24/ia-m05-l24-02-riesgos-principales.webp",
+      "folder": "clase24",
+      "filename": "ia-m05-l24-02-riesgos-principales.webp",
+      "label": "riesgos principales"
+    },
+    {
+      "path": "/assets/img/clase24/ia-m05-l24-03-calor-reaccion-exotermica.webp",
+      "folder": "clase24",
+      "filename": "ia-m05-l24-03-calor-reaccion-exotermica.webp",
+      "label": "calor reaccion exotermica"
+    },
+    {
+      "path": "/assets/img/clase24/ia-m05-l24-04-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase24",
+      "filename": "ia-m05-l24-04-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase25/ia-m05-l25-01-conceptos-fundamentales.webp",
+      "folder": "clase25",
+      "filename": "ia-m05-l25-01-conceptos-fundamentales.webp",
+      "label": "conceptos fundamentales"
+    },
+    {
+      "path": "/assets/img/clase25/ia-m05-l25-02-riesgos-principales.webp",
+      "folder": "clase25",
+      "filename": "ia-m05-l25-02-riesgos-principales.webp",
+      "label": "riesgos principales"
+    },
+    {
+      "path": "/assets/img/clase25/ia-m05-l25-03-manejo-de-derrames.webp",
+      "folder": "clase25",
+      "filename": "ia-m05-l25-03-manejo-de-derrames.webp",
+      "label": "manejo de derrames"
+    },
+    {
+      "path": "/assets/img/clase25/ia-m05-l25-04-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase25",
+      "filename": "ia-m05-l25-04-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase26/ia-m06-l26-01-conceptos-fundamentales.webp",
+      "folder": "clase26",
+      "filename": "ia-m06-l26-01-conceptos-fundamentales.webp",
+      "label": "conceptos fundamentales"
+    },
+    {
+      "path": "/assets/img/clase26/ia-m06-l26-02-riesgos-principales.webp",
+      "folder": "clase26",
+      "filename": "ia-m06-l26-02-riesgos-principales.webp",
+      "label": "riesgos principales"
+    },
+    {
+      "path": "/assets/img/clase26/ia-m06-l26-03-documentacion-y-comunicacion.webp",
+      "folder": "clase26",
+      "filename": "ia-m06-l26-03-documentacion-y-comunicacion.webp",
+      "label": "documentacion y comunicacion"
+    },
+    {
+      "path": "/assets/img/clase26/ia-m06-l26-04-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase26",
+      "filename": "ia-m06-l26-04-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase27/ia-m06-l27-01-division-4-1.webp",
+      "folder": "clase27",
+      "filename": "ia-m06-l27-01-division-4-1.webp",
+      "label": "division 4 1"
+    },
+    {
+      "path": "/assets/img/clase27/ia-m06-l27-02-lista-de-verificacion-operativa.webp",
+      "folder": "clase27",
+      "filename": "ia-m06-l27-02-lista-de-verificacion-operativa.webp",
+      "label": "lista de verificacion operativa"
+    },
+    {
+      "path": "/assets/img/clase27/ia-m06-l27-03-comunicacion-operacional.webp",
+      "folder": "clase27",
+      "filename": "ia-m06-l27-03-comunicacion-operacional.webp",
+      "label": "comunicacion operacional"
+    },
+    {
+      "path": "/assets/img/clase27/ia-m06-l27-04-responsabilidad-en-la-cadena-de-transporte.webp",
+      "folder": "clase27",
+      "filename": "ia-m06-l27-04-responsabilidad-en-la-cadena-de-transporte.webp",
+      "label": "responsabilidad en la cadena de transporte"
+    },
+    {
+      "path": "/assets/img/clase28/ia-m06-l28-01-division-4-2-sustancias-espontaneamente-combustibles-son-a.webp",
+      "folder": "clase28",
+      "filename": "ia-m06-l28-01-division-4-2-sustancias-espontaneamente-combustibles-son-a.webp",
+      "label": "division 4 2 sustancias espontaneamente combustibles son a"
+    },
+    {
+      "path": "/assets/img/clase28/ia-m06-l28-02-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase28",
+      "filename": "ia-m06-l28-02-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase28/ia-m06-l28-03-decision-segura-y-trazable.webp",
+      "folder": "clase28",
+      "filename": "ia-m06-l28-03-decision-segura-y-trazable.webp",
+      "label": "decision segura y trazable"
+    },
+    {
+      "path": "/assets/img/clase28/ia-m06-l28-04-preguntas-de-autoevaluacion.webp",
+      "folder": "clase28",
+      "filename": "ia-m06-l28-04-preguntas-de-autoevaluacion.webp",
+      "label": "preguntas de autoevaluacion"
+    },
+    {
+      "path": "/assets/img/clase29/ia-m06-l29-01-conceptos-fundamentales.webp",
+      "folder": "clase29",
+      "filename": "ia-m06-l29-01-conceptos-fundamentales.webp",
+      "label": "conceptos fundamentales"
+    },
+    {
+      "path": "/assets/img/clase29/ia-m06-l29-02-riesgos-principales.webp",
+      "folder": "clase29",
+      "filename": "ia-m06-l29-02-riesgos-principales.webp",
+      "label": "riesgos principales"
+    },
+    {
+      "path": "/assets/img/clase29/ia-m06-l29-03-documentacion-y-comunicacion.webp",
+      "folder": "clase29",
+      "filename": "ia-m06-l29-03-documentacion-y-comunicacion.webp",
+      "label": "documentacion y comunicacion"
+    },
+    {
+      "path": "/assets/img/clase29/ia-m06-l29-04-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase29",
+      "filename": "ia-m06-l29-04-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase3/ia-m01-l03-01-conceptos-fundamentales.webp",
+      "folder": "clase3",
+      "filename": "ia-m01-l03-01-conceptos-fundamentales.webp",
+      "label": "conceptos fundamentales"
+    },
+    {
+      "path": "/assets/img/clase3/ia-m01-l03-02-equipo-de-proteccion-personal-epp.webp",
+      "folder": "clase3",
+      "filename": "ia-m01-l03-02-equipo-de-proteccion-personal-epp.webp",
+      "label": "equipo de proteccion personal epp"
+    },
+    {
+      "path": "/assets/img/clase3/ia-m01-l03-03-limitador-de-velocidad.webp",
+      "folder": "clase3",
+      "filename": "ia-m01-l03-03-limitador-de-velocidad.webp",
+      "label": "limitador de velocidad"
+    },
+    {
+      "path": "/assets/img/clase3/ia-m01-l03-04-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase3",
+      "filename": "ia-m01-l03-04-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase30/ia-m07-l30-01-concepto-tecnico-aminas.webp",
+      "folder": "clase30",
+      "filename": "ia-m07-l30-01-concepto-tecnico-aminas.webp",
+      "label": "concepto tecnico aminas"
+    },
+    {
+      "path": "/assets/img/clase30/ia-m07-l30-02-reaccionar-peligrosamente-con-otras-sustancias.webp",
+      "folder": "clase30",
+      "filename": "ia-m07-l30-02-reaccionar-peligrosamente-con-otras-sustancias.webp",
+      "label": "reaccionar peligrosamente con otras sustancias"
+    },
+    {
+      "path": "/assets/img/clase30/ia-m07-l30-03-documentacion-y-comunicacion.webp",
+      "folder": "clase30",
+      "filename": "ia-m07-l30-03-documentacion-y-comunicacion.webp",
+      "label": "documentacion y comunicacion"
+    },
+    {
+      "path": "/assets/img/clase30/ia-m07-l30-04-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase30",
+      "filename": "ia-m07-l30-04-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase31/ia-m07-l31-01-division-5-2.webp",
+      "folder": "clase31",
+      "filename": "ia-m07-l31-01-division-5-2.webp",
+      "label": "division 5 2"
+    },
+    {
+      "path": "/assets/img/clase31/ia-m07-l31-02-lista-de-verificacion-operativa.webp",
+      "folder": "clase31",
+      "filename": "ia-m07-l31-02-lista-de-verificacion-operativa.webp",
+      "label": "lista de verificacion operativa"
+    },
+    {
+      "path": "/assets/img/clase31/ia-m07-l31-03-comunicacion-operacional.webp",
+      "folder": "clase31",
+      "filename": "ia-m07-l31-03-comunicacion-operacional.webp",
+      "label": "comunicacion operacional"
+    },
+    {
+      "path": "/assets/img/clase31/ia-m07-l31-04-responsabilidad-en-la-cadena-de-transporte.webp",
+      "folder": "clase31",
+      "filename": "ia-m07-l31-04-responsabilidad-en-la-cadena-de-transporte.webp",
+      "label": "responsabilidad en la cadena de transporte"
+    },
+    {
+      "path": "/assets/img/clase32/ia-m07-l32-01-conceptos-fundamentales.webp",
+      "folder": "clase32",
+      "filename": "ia-m07-l32-01-conceptos-fundamentales.webp",
+      "label": "conceptos fundamentales"
+    },
+    {
+      "path": "/assets/img/clase32/ia-m07-l32-02-comunicacion.webp",
+      "folder": "clase32",
+      "filename": "ia-m07-l32-02-comunicacion.webp",
+      "label": "comunicacion"
+    },
+    {
+      "path": "/assets/img/clase32/ia-m07-l32-03-requisitos-operacionales.webp",
+      "folder": "clase32",
+      "filename": "ia-m07-l32-03-requisitos-operacionales.webp",
+      "label": "requisitos operacionales"
+    },
+    {
+      "path": "/assets/img/clase32/ia-m07-l32-04-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase32",
+      "filename": "ia-m07-l32-04-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase33/ia-m07-l33-01-division-6-2.webp",
+      "folder": "clase33",
+      "filename": "ia-m07-l33-01-division-6-2.webp",
+      "label": "division 6 2"
+    },
+    {
+      "path": "/assets/img/clase33/ia-m07-l33-02-lista-de-verificacion-operativa.webp",
+      "folder": "clase33",
+      "filename": "ia-m07-l33-02-lista-de-verificacion-operativa.webp",
+      "label": "lista de verificacion operativa"
+    },
+    {
+      "path": "/assets/img/clase33/ia-m07-l33-03-comunicacion-operacional.webp",
+      "folder": "clase33",
+      "filename": "ia-m07-l33-03-comunicacion-operacional.webp",
+      "label": "comunicacion operacional"
+    },
+    {
+      "path": "/assets/img/clase33/ia-m07-l33-04-responsabilidad-en-la-cadena-de-transporte.webp",
+      "folder": "clase33",
+      "filename": "ia-m07-l33-04-responsabilidad-en-la-cadena-de-transporte.webp",
+      "label": "responsabilidad en la cadena de transporte"
+    },
+    {
+      "path": "/assets/img/clase34/ia-m07-l34-01-contexto-y-alcance.webp",
+      "folder": "clase34",
+      "filename": "ia-m07-l34-01-contexto-y-alcance.webp",
+      "label": "contexto y alcance"
+    },
+    {
+      "path": "/assets/img/clase34/ia-m07-l34-02-comunicacion.webp",
+      "folder": "clase34",
+      "filename": "ia-m07-l34-02-comunicacion.webp",
+      "label": "comunicacion"
+    },
+    {
+      "path": "/assets/img/clase34/ia-m07-l34-03-medidas-de-prevencion.webp",
+      "folder": "clase34",
+      "filename": "ia-m07-l34-03-medidas-de-prevencion.webp",
+      "label": "medidas de prevencion"
+    },
+    {
+      "path": "/assets/img/clase34/ia-m07-l34-04-lista-de-verificacion-operativa.webp",
+      "folder": "clase34",
+      "filename": "ia-m07-l34-04-lista-de-verificacion-operativa.webp",
+      "label": "lista de verificacion operativa"
+    },
+    {
+      "path": "/assets/img/clase35/ia-m08-l35-01-clase-7-glosario-autoridad-competente.webp",
+      "folder": "clase35",
+      "filename": "ia-m08-l35-01-clase-7-glosario-autoridad-competente.webp",
+      "label": "clase 7 glosario autoridad competente"
+    },
+    {
+      "path": "/assets/img/clase35/ia-m08-l35-02-riesgos-principales.webp",
+      "folder": "clase35",
+      "filename": "ia-m08-l35-02-riesgos-principales.webp",
+      "label": "riesgos principales"
+    },
+    {
+      "path": "/assets/img/clase35/ia-m08-l35-03-documentacion-y-comunicacion.webp",
+      "folder": "clase35",
+      "filename": "ia-m08-l35-03-documentacion-y-comunicacion.webp",
+      "label": "documentacion y comunicacion"
+    },
+    {
+      "path": "/assets/img/clase35/ia-m08-l35-04-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase35",
+      "filename": "ia-m08-l35-04-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase36/ia-m08-l36-01-inflamabilidad.webp",
+      "folder": "clase36",
+      "filename": "ia-m08-l36-01-inflamabilidad.webp",
+      "label": "inflamabilidad"
+    },
+    {
+      "path": "/assets/img/clase36/ia-m08-l36-02-riesgos-principales.webp",
+      "folder": "clase36",
+      "filename": "ia-m08-l36-02-riesgos-principales.webp",
+      "label": "riesgos principales"
+    },
+    {
+      "path": "/assets/img/clase36/ia-m08-l36-03-documentacion-y-comunicacion.webp",
+      "folder": "clase36",
+      "filename": "ia-m08-l36-03-documentacion-y-comunicacion.webp",
+      "label": "documentacion y comunicacion"
+    },
+    {
+      "path": "/assets/img/clase36/ia-m08-l36-04-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase36",
+      "filename": "ia-m08-l36-04-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase37/ia-m08-l37-01-rocio-de-agua.webp",
+      "folder": "clase37",
+      "filename": "ia-m08-l37-01-rocio-de-agua.webp",
+      "label": "rocio de agua"
+    },
+    {
+      "path": "/assets/img/clase37/ia-m08-l37-02-acidos-acido-clorhidrico.webp",
+      "folder": "clase37",
+      "filename": "ia-m08-l37-02-acidos-acido-clorhidrico.webp",
+      "label": "acidos acido clorhidrico"
+    },
+    {
+      "path": "/assets/img/clase37/ia-m08-l37-03-no-se-aproxime-a-la-zona-sin-equipo-de-proteccion-adecuado.webp",
+      "folder": "clase37",
+      "filename": "ia-m08-l37-03-no-se-aproxime-a-la-zona-sin-equipo-de-proteccion-adecuado.webp",
+      "label": "no se aproxime a la zona sin equipo de proteccion adecuado"
+    },
+    {
+      "path": "/assets/img/clase37/ia-m08-l37-04-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase37",
+      "filename": "ia-m08-l37-04-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase38/ia-m08-l38-01-conceptos-fundamentales.webp",
+      "folder": "clase38",
+      "filename": "ia-m08-l38-01-conceptos-fundamentales.webp",
+      "label": "conceptos fundamentales"
+    },
+    {
+      "path": "/assets/img/clase38/ia-m08-l38-02-como-se-determina-la-compatibilidad.webp",
+      "folder": "clase38",
+      "filename": "ia-m08-l38-02-como-se-determina-la-compatibilidad.webp",
+      "label": "como se determina la compatibilidad"
+    },
+    {
+      "path": "/assets/img/clase38/ia-m08-l38-03-vehiculos-o-contenedores-separados.webp",
+      "folder": "clase38",
+      "filename": "ia-m08-l38-03-vehiculos-o-contenedores-separados.webp",
+      "label": "vehiculos o contenedores separados"
+    },
+    {
+      "path": "/assets/img/clase38/ia-m08-l38-04-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase38",
+      "filename": "ia-m08-l38-04-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase39/ia-m08-l39-01-rocio-de-agua.webp",
+      "folder": "clase39",
+      "filename": "ia-m08-l39-01-rocio-de-agua.webp",
+      "label": "rocio de agua"
+    },
+    {
+      "path": "/assets/img/clase39/ia-m08-l39-02-acidos-acido-clorhidrico.webp",
+      "folder": "clase39",
+      "filename": "ia-m08-l39-02-acidos-acido-clorhidrico.webp",
+      "label": "acidos acido clorhidrico"
+    },
+    {
+      "path": "/assets/img/clase39/ia-m08-l39-03-no-se-aproxime-a-la-zona-sin-equipo-de-proteccion-adecuado.webp",
+      "folder": "clase39",
+      "filename": "ia-m08-l39-03-no-se-aproxime-a-la-zona-sin-equipo-de-proteccion-adecuado.webp",
+      "label": "no se aproxime a la zona sin equipo de proteccion adecuado"
+    },
+    {
+      "path": "/assets/img/clase39/ia-m08-l39-04-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase39",
+      "filename": "ia-m08-l39-04-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase4/ia-m01-l04-01-usuario-del-servicio.webp",
+      "folder": "clase4",
+      "filename": "ia-m01-l04-01-usuario-del-servicio.webp",
+      "label": "usuario del servicio"
+    },
+    {
+      "path": "/assets/img/clase4/ia-m01-l04-02-tanques-y-cisternas.webp",
+      "folder": "clase4",
+      "filename": "ia-m01-l04-02-tanques-y-cisternas.webp",
+      "label": "tanques y cisternas"
+    },
+    {
+      "path": "/assets/img/clase4/ia-m01-l04-03-cumplimiento-legal.webp",
+      "folder": "clase4",
+      "filename": "ia-m01-l04-03-cumplimiento-legal.webp",
+      "label": "cumplimiento legal"
+    },
+    {
+      "path": "/assets/img/clase4/ia-m01-l04-04-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase4",
+      "filename": "ia-m01-l04-04-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase40/ia-m09-l40-01-silicato-de-sodio.webp",
+      "folder": "clase40",
+      "filename": "ia-m09-l40-01-silicato-de-sodio.webp",
+      "label": "silicato de sodio"
+    },
+    {
+      "path": "/assets/img/clase40/ia-m09-l40-02-tambien-se-debe-rotular-la-mercancia-si-se-transporta-a-te.webp",
+      "folder": "clase40",
+      "filename": "ia-m09-l40-02-tambien-se-debe-rotular-la-mercancia-si-se-transporta-a-te.webp",
+      "label": "tambien se debe rotular la mercancia si se transporta a te"
+    },
+    {
+      "path": "/assets/img/clase40/ia-m09-l40-03-documentacion-y-comunicacion.webp",
+      "folder": "clase40",
+      "filename": "ia-m09-l40-03-documentacion-y-comunicacion.webp",
+      "label": "documentacion y comunicacion"
+    },
+    {
+      "path": "/assets/img/clase40/ia-m09-l40-04-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase40",
+      "filename": "ia-m09-l40-04-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase41/ia-m09-l41-01-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase41",
+      "filename": "ia-m09-l41-01-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase41/ia-m09-l41-02-errores-criticos-que-deben-evitarse.webp",
+      "folder": "clase41",
+      "filename": "ia-m09-l41-02-errores-criticos-que-deben-evitarse.webp",
+      "label": "errores criticos que deben evitarse"
+    },
+    {
+      "path": "/assets/img/clase41/ia-m09-l41-03-preguntas-de-autoevaluacion.webp",
+      "folder": "clase41",
+      "filename": "ia-m09-l41-03-preguntas-de-autoevaluacion.webp",
+      "label": "preguntas de autoevaluacion"
+    },
+    {
+      "path": "/assets/img/clase41/ia-m09-l41-04-preparacion-antes-del-despacho.webp",
+      "folder": "clase41",
+      "filename": "ia-m09-l41-04-preparacion-antes-del-despacho.webp",
+      "label": "preparacion antes del despacho"
+    },
+    {
+      "path": "/assets/img/clase42/ia-m09-l42-01-operacion-segura.webp",
+      "folder": "clase42",
+      "filename": "ia-m09-l42-01-operacion-segura.webp",
+      "label": "operacion segura"
+    },
+    {
+      "path": "/assets/img/clase42/ia-m09-l42-02-identificacion-del-peligro.webp",
+      "folder": "clase42",
+      "filename": "ia-m09-l42-02-identificacion-del-peligro.webp",
+      "label": "identificacion del peligro"
+    },
+    {
+      "path": "/assets/img/clase42/ia-m09-l42-03-lista-de-verificacion-operativa.webp",
+      "folder": "clase42",
+      "filename": "ia-m09-l42-03-lista-de-verificacion-operativa.webp",
+      "label": "lista de verificacion operativa"
+    },
+    {
+      "path": "/assets/img/clase42/ia-m09-l42-04-decision-segura-y-trazable.webp",
+      "folder": "clase42",
+      "filename": "ia-m09-l42-04-decision-segura-y-trazable.webp",
+      "label": "decision segura y trazable"
+    },
+    {
+      "path": "/assets/img/clase43/ia-m10-l43-01-conceptos-fundamentales.webp",
+      "folder": "clase43",
+      "filename": "ia-m10-l43-01-conceptos-fundamentales.webp",
+      "label": "conceptos fundamentales"
+    },
+    {
+      "path": "/assets/img/clase43/ia-m10-l43-02-riesgos-principales.webp",
+      "folder": "clase43",
+      "filename": "ia-m10-l43-02-riesgos-principales.webp",
+      "label": "riesgos principales"
+    },
+    {
+      "path": "/assets/img/clase43/ia-m10-l43-03-manejo-de-derrames-documentacion-y-comunicacion.webp",
+      "folder": "clase43",
+      "filename": "ia-m10-l43-03-manejo-de-derrames-documentacion-y-comunicacion.webp",
+      "label": "manejo de derrames documentacion y comunicacion"
+    },
+    {
+      "path": "/assets/img/clase43/ia-m10-l43-04-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase43",
+      "filename": "ia-m10-l43-04-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase44/ia-m10-l44-01-conceptos-fundamentales.webp",
+      "folder": "clase44",
+      "filename": "ia-m10-l44-01-conceptos-fundamentales.webp",
+      "label": "conceptos fundamentales"
+    },
+    {
+      "path": "/assets/img/clase44/ia-m10-l44-02-agencias-federales-estatales-provinciales.webp",
+      "folder": "clase44",
+      "filename": "ia-m10-l44-02-agencias-federales-estatales-provinciales.webp",
+      "label": "agencias federales estatales provinciales"
+    },
+    {
+      "path": "/assets/img/clase44/ia-m10-l44-03-precauciones-de-seguridad-evitar-entrar-de-prisa.webp",
+      "folder": "clase44",
+      "filename": "ia-m10-l44-03-precauciones-de-seguridad-evitar-entrar-de-prisa.webp",
+      "label": "precauciones de seguridad evitar entrar de prisa"
+    },
+    {
+      "path": "/assets/img/clase44/ia-m10-l44-04-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase44",
+      "filename": "ia-m10-l44-04-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase45/ia-m10-l45-01-conceptos-fundamentales.webp",
+      "folder": "clase45",
+      "filename": "ia-m10-l45-01-conceptos-fundamentales.webp",
+      "label": "conceptos fundamentales"
+    },
+    {
+      "path": "/assets/img/clase45/ia-m10-l45-02-explosivos-division-1.webp",
+      "folder": "clase45",
+      "filename": "ia-m10-l45-02-explosivos-division-1.webp",
+      "label": "explosivos division 1"
+    },
+    {
+      "path": "/assets/img/clase45/ia-m10-l45-03-documentacion-y-comunicacion.webp",
+      "folder": "clase45",
+      "filename": "ia-m10-l45-03-documentacion-y-comunicacion.webp",
+      "label": "documentacion y comunicacion"
+    },
+    {
+      "path": "/assets/img/clase45/ia-m10-l45-04-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase45",
+      "filename": "ia-m10-l45-04-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase46/ia-m10-l46-01-conceptos-fundamentales.webp",
+      "folder": "clase46",
+      "filename": "ia-m10-l46-01-conceptos-fundamentales.webp",
+      "label": "conceptos fundamentales"
+    },
+    {
+      "path": "/assets/img/clase46/ia-m10-l46-02-agencias-federales-estatales-provinciales.webp",
+      "folder": "clase46",
+      "filename": "ia-m10-l46-02-agencias-federales-estatales-provinciales.webp",
+      "label": "agencias federales estatales provinciales"
+    },
+    {
+      "path": "/assets/img/clase46/ia-m10-l46-03-precauciones-de-seguridad-evitar-entrar-de-prisa.webp",
+      "folder": "clase46",
+      "filename": "ia-m10-l46-03-precauciones-de-seguridad-evitar-entrar-de-prisa.webp",
+      "label": "precauciones de seguridad evitar entrar de prisa"
+    },
+    {
+      "path": "/assets/img/clase46/ia-m10-l46-04-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase46",
+      "filename": "ia-m10-l46-04-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase47/ia-m10-l47-01-conceptos-fundamentales.webp",
+      "folder": "clase47",
+      "filename": "ia-m10-l47-01-conceptos-fundamentales.webp",
+      "label": "conceptos fundamentales"
+    },
+    {
+      "path": "/assets/img/clase47/ia-m10-l47-02-metodos-y-tecnicas-para-la-sujecion-de-la-carga.webp",
+      "folder": "clase47",
+      "filename": "ia-m10-l47-02-metodos-y-tecnicas-para-la-sujecion-de-la-carga.webp",
+      "label": "metodos y tecnicas para la sujecion de la carga"
+    },
+    {
+      "path": "/assets/img/clase47/ia-m10-l47-03-documentacion-y-comunicacion.webp",
+      "folder": "clase47",
+      "filename": "ia-m10-l47-03-documentacion-y-comunicacion.webp",
+      "label": "documentacion y comunicacion"
+    },
+    {
+      "path": "/assets/img/clase47/ia-m10-l47-04-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase47",
+      "filename": "ia-m10-l47-04-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase47/portada mercancia s pligrosas servial.webp",
+      "folder": "clase47",
+      "filename": "portada mercancia s pligrosas servial.webp",
+      "label": "portada mercancia s pligrosas servial"
+    },
+    {
+      "path": "/assets/img/clase5/ia-m01-l05-01-indemnizacion-por-informacion-erronea.webp",
+      "folder": "clase5",
+      "filename": "ia-m01-l05-01-indemnizacion-por-informacion-erronea.webp",
+      "label": "indemnizacion por informacion erronea"
+    },
+    {
+      "path": "/assets/img/clase5/ia-m01-l05-02-riesgos-principales.webp",
+      "folder": "clase5",
+      "filename": "ia-m01-l05-02-riesgos-principales.webp",
+      "label": "riesgos principales"
+    },
+    {
+      "path": "/assets/img/clase5/ia-m01-l05-03-inmovilizacion-del-vehiculo.webp",
+      "folder": "clase5",
+      "filename": "ia-m01-l05-03-inmovilizacion-del-vehiculo.webp",
+      "label": "inmovilizacion del vehiculo"
+    },
+    {
+      "path": "/assets/img/clase5/ia-m01-l05-04-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase5",
+      "filename": "ia-m01-l05-04-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase6/ia-m01-l06-01-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase6",
+      "filename": "ia-m01-l06-01-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase6/ia-m01-l06-02-errores-criticos-que-deben-evitarse.webp",
+      "folder": "clase6",
+      "filename": "ia-m01-l06-02-errores-criticos-que-deben-evitarse.webp",
+      "label": "errores criticos que deben evitarse"
+    },
+    {
+      "path": "/assets/img/clase6/ia-m01-l06-03-preguntas-de-autoevaluacion.webp",
+      "folder": "clase6",
+      "filename": "ia-m01-l06-03-preguntas-de-autoevaluacion.webp",
+      "label": "preguntas de autoevaluacion"
+    },
+    {
+      "path": "/assets/img/clase6/ia-m01-l06-04-preparacion-antes-del-despacho.webp",
+      "folder": "clase6",
+      "filename": "ia-m01-l06-04-preparacion-antes-del-despacho.webp",
+      "label": "preparacion antes del despacho"
+    },
+    {
+      "path": "/assets/img/clase7/ia-m01-l07-01-el-ciclo-phva-aplicado-a-la-sst-planificar-p.webp",
+      "folder": "clase7",
+      "filename": "ia-m01-l07-01-el-ciclo-phva-aplicado-a-la-sst-planificar-p.webp",
+      "label": "el ciclo phva aplicado a la sst planificar p"
+    },
+    {
+      "path": "/assets/img/clase7/ia-m01-l07-02-comunicacion-en-situaciones-de-emergencia-protocolos-claro.webp",
+      "folder": "clase7",
+      "filename": "ia-m01-l07-02-comunicacion-en-situaciones-de-emergencia-protocolos-claro.webp",
+      "label": "comunicacion en situaciones de emergencia protocolos claro"
+    },
+    {
+      "path": "/assets/img/clase7/ia-m01-l07-03-objetivo-y-alcance-objetivo.webp",
+      "folder": "clase7",
+      "filename": "ia-m01-l07-03-objetivo-y-alcance-objetivo.webp",
+      "label": "objetivo y alcance objetivo"
+    },
+    {
+      "path": "/assets/img/clase7/ia-m01-l07-04-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase7",
+      "filename": "ia-m01-l07-04-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase8/ia-m02-l08-01-conceptos-fundamentales.webp",
+      "folder": "clase8",
+      "filename": "ia-m02-l08-01-conceptos-fundamentales.webp",
+      "label": "conceptos fundamentales"
+    },
+    {
+      "path": "/assets/img/clase8/ia-m02-l08-02-grupo-asuntos-ambientales-y-desarrollo-sostenible-2022.webp",
+      "folder": "clase8",
+      "filename": "ia-m02-l08-02-grupo-asuntos-ambientales-y-desarrollo-sostenible-2022.webp",
+      "label": "grupo asuntos ambientales y desarrollo sostenible 2022"
+    },
+    {
+      "path": "/assets/img/clase8/ia-m02-l08-03-patogenicidad.webp",
+      "folder": "clase8",
+      "filename": "ia-m02-l08-03-patogenicidad.webp",
+      "label": "patogenicidad"
+    },
+    {
+      "path": "/assets/img/clase8/ia-m02-l08-04-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase8",
+      "filename": "ia-m02-l08-04-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/clase9/ia-m02-l09-01-cianuro-de-potasio-pesticidas-un-1588-cianuro-6.webp",
+      "folder": "clase9",
+      "filename": "ia-m02-l09-01-cianuro-de-potasio-pesticidas-un-1588-cianuro-6.webp",
+      "label": "cianuro de potasio pesticidas un 1588 cianuro 6"
+    },
+    {
+      "path": "/assets/img/clase9/ia-m02-l09-02-division-4-3.webp",
+      "folder": "clase9",
+      "filename": "ia-m02-l09-02-division-4-3.webp",
+      "label": "division 4 3"
+    },
+    {
+      "path": "/assets/img/clase9/ia-m02-l09-03-palabra-de-advertencia.webp",
+      "folder": "clase9",
+      "filename": "ia-m02-l09-03-palabra-de-advertencia.webp",
+      "label": "palabra de advertencia"
+    },
+    {
+      "path": "/assets/img/clase9/ia-m02-l09-04-aplicacion-profesional-en-carretera.webp",
+      "folder": "clase9",
+      "filename": "ia-m02-l09-04-aplicacion-profesional-en-carretera.webp",
+      "label": "aplicacion profesional en carretera"
+    },
+    {
+      "path": "/assets/img/ia-m06-l28-01-division-4-2-sustancias-espontaneamente-combustibles-son-a.webp",
+      "folder": "img",
+      "filename": "ia-m06-l28-01-division-4-2-sustancias-espontaneamente-combustibles-son-a.webp",
+      "label": "division 4 2 sustancias espontaneamente combustibles son a"
+    },
+    {
+      "path": "/assets/img/modulos/ia-portada-m01-general-y-normativa.webp",
+      "folder": "modulos",
+      "filename": "ia-portada-m01-general-y-normativa.webp",
+      "label": "m01 general y normativa"
+    },
+    {
+      "path": "/assets/img/modulos/ia-portada-m02-sga-y-etiquetado.webp",
+      "folder": "modulos",
+      "filename": "ia-portada-m02-sga-y-etiquetado.webp",
+      "label": "m02 sga y etiquetado"
+    },
+    {
+      "path": "/assets/img/modulos/ia-portada-m03-clase-1-explosivos.webp",
+      "folder": "modulos",
+      "filename": "ia-portada-m03-clase-1-explosivos.webp",
+      "label": "m03 clase 1 explosivos"
+    },
+    {
+      "path": "/assets/img/modulos/ia-portada-m04-clase-2-gases.webp",
+      "folder": "modulos",
+      "filename": "ia-portada-m04-clase-2-gases.webp",
+      "label": "m04 clase 2 gases"
+    },
+    {
+      "path": "/assets/img/modulos/ia-portada-m05-clase-3-liquidos.webp",
+      "folder": "modulos",
+      "filename": "ia-portada-m05-clase-3-liquidos.webp",
+      "label": "m05 clase 3 liquidos"
+    },
+    {
+      "path": "/assets/img/modulos/ia-portada-m06-clase-4-solidos.webp",
+      "folder": "modulos",
+      "filename": "ia-portada-m06-clase-4-solidos.webp",
+      "label": "m06 clase 4 solidos"
+    },
+    {
+      "path": "/assets/img/modulos/ia-portada-m07-clases-5-y-6.webp",
+      "folder": "modulos",
+      "filename": "ia-portada-m07-clases-5-y-6.webp",
+      "label": "m07 clases 5 y 6"
+    },
+    {
+      "path": "/assets/img/modulos/ia-portada-m08-clases-7-y-8.webp",
+      "folder": "modulos",
+      "filename": "ia-portada-m08-clases-7-y-8.webp",
+      "label": "m08 clases 7 y 8"
+    },
+    {
+      "path": "/assets/img/modulos/ia-portada-m09-clase-9.webp",
+      "folder": "modulos",
+      "filename": "ia-portada-m09-clase-9.webp",
+      "label": "m09 clase 9"
+    },
+    {
+      "path": "/assets/img/modulos/ia-portada-m10-emergencias-y-cierre.webp",
+      "folder": "modulos",
+      "filename": "ia-portada-m10-emergencias-y-cierre.webp",
+      "label": "m10 emergencias y cierre"
+    }
+  ]
+}

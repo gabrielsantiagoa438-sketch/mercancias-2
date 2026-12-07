@@ -1,0 +1,1041 @@
+{
+  "1": {
+    "title": "Marco legal, vehículo, documentos y obligaciones",
+    "quiz": [
+      {
+        "text": "El Decreto 1079 de 2015 regula el transporte terrestre de:",
+        "options": [
+          "Solo pasajeros",
+          "Mercancias peligrosas por carretera",
+          "Solo carga general sin riesgo"
+        ],
+        "correct": 1,
+        "explanation": "Marco normativo colombiano."
+      },
+      {
+        "text": "El manifiesto de carga debe ser portado por:",
+        "options": [
+          "Solo el remitente",
+          "El conductor durante todo el recorrido",
+          "Solo la empresa en oficina"
+        ],
+        "correct": 1,
+        "explanation": "Documento a bordo."
+      },
+      {
+        "text": "La NTC 1692 trata sobre:",
+        "options": [
+          "Solo licencias de conduccion",
+          "Transporte de mercancias peligrosas",
+          "Solo SOAT"
+        ],
+        "correct": 1,
+        "explanation": "Norma tecnica clave."
+      },
+      {
+        "text": "Antes de iniciar el viaje el conductor debe:",
+        "options": [
+          "Inspeccionar el vehiculo",
+          "Omitir revision si va tarde",
+          "Transportar personas en compartimento de carga"
+        ],
+        "correct": 0,
+        "explanation": "Inspeccion previa obligatoria."
+      },
+      {
+        "text": "Prohibicion de transporte mixto incluye:",
+        "options": [
+          "Personas, animales o alimentos con MP",
+          "Solo animales",
+          "Solo documentos"
+        ],
+        "correct": 0,
+        "explanation": "Decreto 1079."
+      }
+    ],
+    "scenario": {
+      "text": "Antes de salir con carga peligrosa el conductor nota un extintor vencido y un rotulo UN borroso. Que hace?",
+      "options": [
+        {
+          "text": "Sale igual para no retrasar la carga",
+          "result": "Incumple requisitos del vehiculo.",
+          "points": 0
+        },
+        {
+          "text": "Reporta, corrige extintor y rotulado antes de operar",
+          "result": "Correcto. Vehiculo en condiciones seguras.",
+          "points": 2
+        },
+        {
+          "text": "Oculta el rotulo con cinta",
+          "result": "Prohibido y peligroso.",
+          "points": 0
+        }
+      ]
+    },
+    "game": {
+      "type": "sort",
+      "prompt": "Ordena documentos clave a bordo.",
+      "steps": [
+        "Manifiesto de carga",
+        "Tarjeta de emergencia",
+        "HDS del producto",
+        "Licencia MP y SOAT"
+      ]
+    },
+    "evalRules": {
+      "quiz": "Responde 10 retos del Mod. 1 mediante ruleta 3d de categorías.",
+      "scenario": "Analiza cada caso y elige la actuación que controla mejor el riesgo en carretera.",
+      "game": "Gira la ruleta para seleccionar la categoría del reto. Responde la pregunta antes de volver a girar."
+    }
+  },
+  "2": {
+    "title": "SGA, ONU, HDS, etiquetas y segregación",
+    "quiz": [
+      {
+        "text": "El SGA armoniza:",
+        "options": [
+          "Solo precios de combustible",
+          "Clasificacion y etiquetado de quimicos",
+          "Solo velocidades en carretera"
+        ],
+        "correct": 1,
+        "explanation": "Sistema Globalmente Armonizado."
+      },
+      {
+        "text": "El numero ONU tiene:",
+        "options": [
+          "2 digitos",
+          "4 digitos",
+          "8 digitos"
+        ],
+        "correct": 1,
+        "explanation": "Identificacion unica ONU."
+      },
+      {
+        "text": "El panel naranja en vehiculos incluye:",
+        "options": [
+          "Solo placa del vehiculo",
+          "Numero Kemler y numero ONU",
+          "Solo nombre del conductor"
+        ],
+        "correct": 1,
+        "explanation": "Rotulado vehicular."
+      },
+      {
+        "text": "La tarjeta de emergencia cumple NTC:",
+        "options": [
+          "4532",
+          "1692 sola",
+          "4435 sola"
+        ],
+        "correct": 0,
+        "explanation": "Documento a bordo."
+      },
+      {
+        "text": "Segregacion codigo X significa:",
+        "options": [
+          "Sin restriccion",
+          "Prohibido transportar juntas",
+          "Separacion minima 3 m"
+        ],
+        "correct": 1,
+        "explanation": "Tablas de compatibilidad."
+      }
+    ],
+    "scenario": {
+      "text": "Recibe dos bultos: uno Clase 5.1 comburente y otro Clase 3 inflamable. El remitente pide cargarlos juntos sin separacion.",
+      "options": [
+        {
+          "text": "Acepta porque van al mismo destino",
+          "result": "Incompatibilidad critica.",
+          "points": 0
+        },
+        {
+          "text": "Rechaza o segrega segun tablas ONU",
+          "result": "Correcto. Evita reaccion violenta.",
+          "points": 2
+        },
+        {
+          "text": "Los cubre con lona y listo",
+          "result": "No sustituye segregacion.",
+          "points": 0
+        }
+      ]
+    },
+    "game": {
+      "type": "identify",
+      "prompt": "Selecciona elementos del panel naranja y etiquetado.",
+      "items": [
+        {
+          "text": "Numero Kemler arriba",
+          "correct": true,
+          "explanation": "Identificacion del peligro."
+        },
+        {
+          "text": "Numero ONU abajo",
+          "correct": true,
+          "explanation": "Cuatro digitos."
+        },
+        {
+          "text": "Etiqueta rombo en bultos",
+          "correct": true,
+          "explanation": "Clase de peligro."
+        },
+        {
+          "text": "Solo logo de la empresa",
+          "correct": false,
+          "explanation": "No reemplaza rotulado ONU."
+        },
+        {
+          "text": "HDS seccion 14 transporte",
+          "correct": true,
+          "explanation": "Fuente de clasificacion."
+        }
+      ]
+    },
+    "evalRules": {
+      "quiz": "Responde 10 retos del Mod. 2 mediante dado 3d de retos.",
+      "scenario": "Analiza cada caso y elige la actuación que controla mejor el riesgo en carretera.",
+      "game": "Lanza el dado para recibir el siguiente reto del módulo. Cada lanzamiento activa una nueva pregunta."
+    }
+  },
+  "3": {
+    "title": "Divisiones 1.1 a 1.6, embalaje y emergencias",
+    "quiz": [
+      {
+        "text": "Clase 1 corresponde a:",
+        "options": [
+          "Gases",
+          "Explosivos",
+          "Corrosivos"
+        ],
+        "correct": 1,
+        "explanation": "Clasificacion ONU."
+      },
+      {
+        "text": "Division 1.1 implica riesgo de:",
+        "options": [
+          "Explosion de toda la masa",
+          "Solo olor leve",
+          "Solo corrosion"
+        ],
+        "correct": 0,
+        "explanation": "Mayor riesgo explosivo."
+      },
+      {
+        "text": "Ejemplo Clase 1:",
+        "options": [
+          "Propano",
+          "Dinamita",
+          "Gasolina"
+        ],
+        "correct": 1,
+        "explanation": "UN 0082 dinamita."
+      },
+      {
+        "text": "Ante incendio con explosivos se debe:",
+        "options": [
+          "Evacuar a distancia segura",
+          "Acercarse a apagar con agua siempre",
+          "Ignorar y continuar ruta"
+        ],
+        "correct": 0,
+        "explanation": "Seguridad primero."
+      },
+      {
+        "text": "Embalaje Clase 1 requiere:",
+        "options": [
+          "Homologacion UN segun NTC 4702-1",
+          "Cualquier caja de carton",
+          "Sin etiqueta"
+        ],
+        "correct": 0,
+        "explanation": "Embalaje certificado."
+      }
+    ],
+    "scenario": {
+      "text": "Detiene el vehiculo porque escucha un crujido en caja con fuegos artificiales (Clase 1.4). Hay olor a quemado leve.",
+      "options": [
+        {
+          "text": "Abrir caja con herramienta metalica",
+          "result": "Riesgo de ignicion.",
+          "points": 0
+        },
+        {
+          "text": "Evacuar, acordonar y llamar bomberos especializados",
+          "result": "Correcto. Clase 1.",
+          "points": 2
+        },
+        {
+          "text": "Rocíar agua dentro de la caja cerrada",
+          "result": "Puede empeorar segun producto.",
+          "points": 0
+        }
+      ]
+    },
+    "game": {
+      "type": "truefalse",
+      "prompt": "Verdadero o falso — Clase 1.",
+      "statements": [
+        {
+          "text": "Division 1.1 es explosion de toda la masa.",
+          "correct": true,
+          "explanation": "Mayor riesgo."
+        },
+        {
+          "text": "Pirotecnia puede ser division 1.4.",
+          "correct": true,
+          "explanation": "Bajo riesgo relativo."
+        },
+        {
+          "text": "Explosivos pueden transportarse con alimentos.",
+          "correct": false,
+          "explanation": "Prohibido transporte mixto."
+        },
+        {
+          "text": "Embalaje requiere homologacion UN.",
+          "correct": true,
+          "explanation": "NTC 4702-1."
+        }
+      ]
+    },
+    "evalRules": {
+      "quiz": "Responde 10 retos del Mod. 3 mediante mazo de cartas de seguridad.",
+      "scenario": "Analiza cada caso y elige la actuación que controla mejor el riesgo en carretera.",
+      "game": "Roba una carta del mazo de seguridad para descubrir el reto. Solo puedes robar una carta por ronda."
+    }
+  },
+  "4": {
+    "title": "Gases comprimidos, licuados y tóxicos",
+    "quiz": [
+      {
+        "text": "Division 2.1 son gases:",
+        "options": [
+          "Inflamables",
+          "No toxicos siempre",
+          "Solidos"
+        ],
+        "correct": 0,
+        "explanation": "Clase 2."
+      },
+      {
+        "text": "GLP es un gas:",
+        "options": [
+          "Licuado",
+          "Solido",
+          "Criogenico siempre"
+        ],
+        "correct": 0,
+        "explanation": "Estado en cilindro/cisterna."
+      },
+      {
+        "text": "Cloro pertenece a division:",
+        "options": [
+          "2.3 toxico",
+          "2.2 inerte",
+          "3 inflamable"
+        ],
+        "correct": 0,
+        "explanation": "Gas toxico UN 1017."
+      },
+      {
+        "text": "Fuga de gas inflamable requiere:",
+        "options": [
+          "Eliminar fuentes de ignicion",
+          "Encender luces del vehiculo",
+          "Fumar para evaluar olor"
+        ],
+        "correct": 0,
+        "explanation": "Riesgo de explosion."
+      },
+      {
+        "text": "Aire comprimido es division:",
+        "options": [
+          "2.2",
+          "2.1",
+          "2.3"
+        ],
+        "correct": 0,
+        "explanation": "No inflamable no toxico."
+      }
+    ],
+    "scenario": {
+      "text": "Fuga leve de propano (2.1) en valvula de cisterna en area abierta con viento a favor.",
+      "options": [
+        {
+          "text": "Encender motor para mover rapido el vehiculo",
+          "result": "Fuente de ignicion.",
+          "points": 0
+        },
+        {
+          "text": "Cerrar valvula si es seguro, evacuar y alertar a favor del viento",
+          "result": "Correcto. Gas inflamable.",
+          "points": 2
+        },
+        {
+          "text": "Reparar con soldadura in situ",
+          "result": "Extremadamente peligroso.",
+          "points": 0
+        }
+      ]
+    },
+    "game": {
+      "type": "matchcolor",
+      "prompt": "Asocia division de gas con ejemplo.",
+      "pairs": [
+        {
+          "situation": "Propano UN 1075",
+          "color": "2.1"
+        },
+        {
+          "situation": "Nitrógeno criogenico",
+          "color": "2.2"
+        },
+        {
+          "situation": "Cloro UN 1017",
+          "color": "2.3"
+        },
+        {
+          "situation": "Aire comprimido",
+          "color": "2.2"
+        }
+      ],
+      "colors": [
+        "2.1",
+        "2.2",
+        "2.3"
+      ]
+    },
+    "evalRules": {
+      "quiz": "Responde 10 retos del Mod. 4 mediante jackpot de categorías.",
+      "scenario": "Analiza cada caso y elige la actuación que controla mejor el riesgo en carretera.",
+      "game": "Tira la palanca del jackpot. Cuando los tres símbolos coincidan, se activará la pregunta del reto."
+    }
+  },
+  "5": {
+    "title": "Punto de inflamación, cisternas, cargue",
+    "quiz": [
+      {
+        "text": "Clase 3 son:",
+        "options": [
+          "Liquidos inflamables",
+          "Solidos inflamables",
+          "Gases"
+        ],
+        "correct": 0,
+        "explanation": "Punto de inflamacion <= 60 C."
+      },
+      {
+        "text": "Gasolina es ejemplo de:",
+        "options": [
+          "Clase 3 UN 1203",
+          "Clase 7",
+          "Clase 9 sola"
+        ],
+        "correct": 0,
+        "explanation": "Liquido inflamable."
+      },
+      {
+        "text": "Riesgo estatico en liquidos exige:",
+        "options": [
+          "Puesta a tierra en trasvase",
+          "Velocidad maxima sin limite",
+          "Transporte sin tapa"
+        ],
+        "correct": 0,
+        "explanation": "Conductividad baja."
+      },
+      {
+        "text": "En cisternas se requiere espacio para:",
+        "options": [
+          "Dilatacion termica",
+          "Pasajeros",
+          "Alimentos"
+        ],
+        "correct": 0,
+        "explanation": "Seguridad termica."
+      },
+      {
+        "text": "Derrame de hidrocarburo se contiene con:",
+        "options": [
+          "Absorbentes y evitar desagues",
+          "Agua a presion siempre",
+          "Mezclar con otros productos"
+        ],
+        "correct": 0,
+        "explanation": "Contencion."
+      }
+    ],
+    "scenario": {
+      "text": "Durante descargue de gasolina siente olor fuerte y ve charco bajo manguera. Trabajador fuma a 5 metros.",
+      "options": [
+        {
+          "text": "Pedir apagar cigarrillo, detener descargue y contener derrame",
+          "result": "Correcto. Clase 3.",
+          "points": 2
+        },
+        {
+          "text": "Acelerar descargue para terminar rapido",
+          "result": "Aumenta vapor inflamable.",
+          "points": 0
+        },
+        {
+          "text": "Lavar con agua al charco hacia desague",
+          "result": "Contamina y mantiene riesgo.",
+          "points": 0
+        }
+      ]
+    },
+    "game": {
+      "type": "truefalse",
+      "prompt": "Clase 3 — liquidos inflamables.",
+      "statements": [
+        {
+          "text": "Punto de inflamacion <= 60 C clasifica Clase 3.",
+          "correct": true,
+          "explanation": "Criterio ONU."
+        },
+        {
+          "text": "Trasvase requiere conexion a tierra.",
+          "correct": true,
+          "explanation": "Estatica."
+        },
+        {
+          "text": "Cisterna no necesita espacio de dilatacion.",
+          "correct": false,
+          "explanation": "Seguridad termica."
+        },
+        {
+          "text": "Gasolina es UN 1203.",
+          "correct": true,
+          "explanation": "Ejemplo comun."
+        }
+      ]
+    },
+    "evalRules": {
+      "quiz": "Responde 10 retos del Mod. 5 mediante ruleta 3d de categorías.",
+      "scenario": "Analiza cada caso y elige la actuación que controla mejor el riesgo en carretera.",
+      "game": "Gira la ruleta para seleccionar la categoría del reto. Responde la pregunta antes de volver a girar."
+    }
+  },
+  "6": {
+    "title": "Divisiones 4.1, 4.2 y 4.3",
+    "quiz": [
+      {
+        "text": "Division 4.3 reacciona con:",
+        "options": [
+          "Agua liberando gases inflamables",
+          "Solo aire frio",
+          "Solo luz solar"
+        ],
+        "correct": 0,
+        "explanation": "Metales alcalinos."
+      },
+      {
+        "text": "Carbón activado es ejemplo de:",
+        "options": [
+          "4.2 combustion espontanea",
+          "Clase 1",
+          "Clase 8"
+        ],
+        "correct": 0,
+        "explanation": "Calentamiento espontaneo."
+      },
+      {
+        "text": "Fosforo rojo es division:",
+        "options": [
+          "4.1 solido inflamable",
+          "2.1",
+          "6.2"
+        ],
+        "correct": 0,
+        "explanation": "UN 1338."
+      },
+      {
+        "text": "Ante derrame 4.3 evite:",
+        "options": [
+          "Usar agua sin consultar tarjeta",
+          "EPP y ventilacion",
+          "Alertar bomberos"
+        ],
+        "correct": 0,
+        "explanation": "Reaccion con agua."
+      },
+      {
+        "text": "Clase 4 incluye:",
+        "options": [
+          "Tres divisiones 4.1 4.2 4.3",
+          "Solo liquidos",
+          "Solo gases"
+        ],
+        "correct": 0,
+        "explanation": "Solidos y reactivos."
+      }
+    ],
+    "scenario": {
+      "text": "Lluvia ligera cae sobre pallet con sodio metalico (4.3) mal cubierto en patio de descargue.",
+      "options": [
+        {
+          "text": "Cubrir con lona seca, aislar y consultar tarjeta antes de usar agua",
+          "result": "Correcto. Reactivo al agua.",
+          "points": 2
+        },
+        {
+          "text": "Rociar abundante agua para apagar humo",
+          "result": "Libera hidrogeno inflamable.",
+          "points": 0
+        },
+        {
+          "text": "Mover con pala de metal sin EPP",
+          "result": "Riesgo de reaccion y quemadura.",
+          "points": 0
+        }
+      ]
+    },
+    "game": {
+      "type": "identify",
+      "prompt": "Divisiones Clase 4.",
+      "items": [
+        {
+          "text": "4.1 solidos inflamables",
+          "correct": true,
+          "explanation": "Fosforo rojo."
+        },
+        {
+          "text": "4.2 combustion espontanea",
+          "correct": true,
+          "explanation": "Carbón activado."
+        },
+        {
+          "text": "4.3 reactivos al agua",
+          "correct": true,
+          "explanation": "Sodio potasio."
+        },
+        {
+          "text": "4.4 gases licuados",
+          "correct": false,
+          "explanation": "Es Clase 2."
+        }
+      ]
+    },
+    "evalRules": {
+      "quiz": "Responde 10 retos del Mod. 6 mediante dado 3d de retos.",
+      "scenario": "Analiza cada caso y elige la actuación que controla mejor el riesgo en carretera.",
+      "game": "Lanza el dado para recibir el siguiente reto del módulo. Cada lanzamiento activa una nueva pregunta."
+    }
+  },
+  "7": {
+    "title": "Oxidantes, peróxidos, tóxicos e infecciosas",
+    "quiz": [
+      {
+        "text": "Nitrato amonico es Clase:",
+        "options": [
+          "5.1 comburente",
+          "3 inflamable",
+          "8 corrosivo"
+        ],
+        "correct": 0,
+        "explanation": "Oxidante."
+      },
+      {
+        "text": "Peroxidos organicos son division:",
+        "options": [
+          "5.2",
+          "5.1 sola",
+          "6.2"
+        ],
+        "correct": 0,
+        "explanation": "Estructuras -O-O-."
+      },
+      {
+        "text": "Plaguicidas suelen ser Clase:",
+        "options": [
+          "6.1 toxica",
+          "2.2",
+          "9 sola"
+        ],
+        "correct": 0,
+        "explanation": "Toxicidad aguda."
+      },
+      {
+        "text": "Muestras diagnosticas patogenas:",
+        "options": [
+          "6.2 infecciosa",
+          "Clase 1",
+          "Clase 4"
+        ],
+        "correct": 0,
+        "explanation": "UN 3373."
+      },
+      {
+        "text": "Comburentes deben segregarse de:",
+        "options": [
+          "Inflamables",
+          "Agua potable sola",
+          "Documentos"
+        ],
+        "correct": 0,
+        "explanation": "Incompatibilidad critica."
+      }
+    ],
+    "scenario": {
+      "text": "Choque menor perfora bulto de peroxido organico (5.2) con olor a solvente. Temperatura ambiente alta.",
+      "options": [
+        {
+          "text": "Acercarse a tapar con trapos",
+          "result": "Riesgo de descomposicion violenta.",
+          "points": 0
+        },
+        {
+          "text": "Evacuar, enfriar desde distancia y alertar bomberos hazmat",
+          "result": "Correcto. Peroxido organico.",
+          "points": 2
+        },
+        {
+          "text": "Mezclar con combustible para diluir",
+          "result": "Reaccion peligrosa.",
+          "points": 0
+        }
+      ]
+    },
+    "game": {
+      "type": "sort",
+      "prompt": "Ordena clases 5 y 6 por riesgo principal.",
+      "steps": [
+        "5.1 comburente",
+        "5.2 peroxido organico",
+        "6.1 toxica",
+        "6.2 infecciosa"
+      ]
+    },
+    "evalRules": {
+      "quiz": "Responde 10 retos del Mod. 7 mediante mazo de cartas de seguridad.",
+      "scenario": "Analiza cada caso y elige la actuación que controla mejor el riesgo en carretera.",
+      "game": "Roba una carta del mazo de seguridad para descubrir el reto. Solo puedes robar una carta por ronda."
+    }
+  },
+  "8": {
+    "title": "Radioprotección, ácidos, bases",
+    "quiz": [
+      {
+        "text": "Materiales radiactivos son Clase:",
+        "options": [
+          "7",
+          "8",
+          "9"
+        ],
+        "correct": 0,
+        "explanation": "Radionuclidos."
+      },
+      {
+        "text": "Acido sulfurico es Clase:",
+        "options": [
+          "8 corrosivo",
+          "3",
+          "2.1"
+        ],
+        "correct": 0,
+        "explanation": "UN 1830."
+      },
+      {
+        "text": "Transporte radiactivo puede requerir:",
+        "options": [
+          "Carné de proteccion radiologica",
+          "Solo licencia B1",
+          "Ningun documento extra"
+        ],
+        "correct": 0,
+        "explanation": "Clase 7."
+      },
+      {
+        "text": "Exposicion a corrosivo en piel:",
+        "options": [
+          "Lavado abundante con agua",
+          "Neutralizar sin EPP",
+          "Ignorar si no hay dolor"
+        ],
+        "correct": 0,
+        "explanation": "Primeros auxilios."
+      },
+      {
+        "text": "Acidos fuertes con cianuros generan:",
+        "options": [
+          "Gas cianhídrico toxico",
+          "Solo vapor de agua",
+          "Solo espuma"
+        ],
+        "correct": 0,
+        "explanation": "Incompatibilidad mortal."
+      }
+    ],
+    "scenario": {
+      "text": "Derrame de acido sulfurico (8) sobre asfalto. Conductor sin guantes intenta detenerlo con arena.",
+      "options": [
+        {
+          "text": "Usar EPP quimico, contener sin mezclar y neutralizar solo si HDS lo indica",
+          "result": "Correcto. Corrosivo.",
+          "points": 2
+        },
+        {
+          "text": "Neutralizar con cianuro de sodio cercano",
+          "result": "Genera gas mortal.",
+          "points": 0
+        },
+        {
+          "text": "Ignorar si no hay llamas",
+          "result": "Corroe superficie y ambiente.",
+          "points": 0
+        }
+      ]
+    },
+    "game": {
+      "type": "truefalse",
+      "prompt": "Clases 7 y 8.",
+      "statements": [
+        {
+          "text": "Clase 7 requiere control de dosis y blindaje.",
+          "correct": true,
+          "explanation": "Radioproteccion."
+        },
+        {
+          "text": "Acido y base fuerte pueden reaccionar violentamente.",
+          "correct": true,
+          "explanation": "Incompatibilidad."
+        },
+        {
+          "text": "Corrosivos no dañan metales del vehiculo.",
+          "correct": false,
+          "explanation": "Ataque quimico."
+        },
+        {
+          "text": "Cesio-137 es material radiactivo.",
+          "correct": true,
+          "explanation": "Clase 7."
+        }
+      ]
+    },
+    "evalRules": {
+      "quiz": "Responde 10 retos del Mod. 8 mediante jackpot de categorías.",
+      "scenario": "Analiza cada caso y elige la actuación que controla mejor el riesgo en carretera.",
+      "game": "Tira la palanca del jackpot. Cuando los tres símbolos coincidan, se activará la pregunta del reto."
+    }
+  },
+  "9": {
+    "title": "MP varias, ambiente, operación integrada",
+    "quiz": [
+      {
+        "text": "Clase 9 incluye:",
+        "options": [
+          "Mercancias peligrosas varias",
+          "Solo explosivos",
+          "Solo gases"
+        ],
+        "correct": 0,
+        "explanation": "Asbesto, pilas litio, etc."
+      },
+      {
+        "text": "Las pilas de litio en transporte son:",
+        "options": [
+          "Clase 9",
+          "Clase 1",
+          "Clase 7"
+        ],
+        "correct": 0,
+        "explanation": "Mercancias varias."
+      },
+      {
+        "text": "El asbesto en transporte se clasifica:",
+        "options": [
+          "Clase 9 UN 2212",
+          "Clase 3",
+          "Clase 2.1"
+        ],
+        "correct": 0,
+        "explanation": "MP varias."
+      },
+      {
+        "text": "Clase 9 puede requerir:",
+        "options": [
+          "Etiquetado especifico segun NTC",
+          "Sin documentacion",
+          "Sin rotulado"
+        ],
+        "correct": 0,
+        "explanation": "Normativa ONU."
+      },
+      {
+        "text": "Mercancias varias incluyen sustancias:",
+        "options": [
+          "Peligrosas en transporte pero fuera de otras clases",
+          "Solo alimentos",
+          "Solo documentos"
+        ],
+        "correct": 0,
+        "explanation": "Definicion Clase 9."
+      }
+    ],
+    "scenario": {
+      "text": "Debe transportar contenedor con pilas de litio (Clase 9) junto a solventes Clase 3. El cliente insiste en maximizar espacio sin segregacion.",
+      "options": [
+        {
+          "text": "Acepta porque ambos son MP",
+          "result": "Riesgo de incendio por incompatibilidad.",
+          "points": 0
+        },
+        {
+          "text": "Consulta tablas de segregacion y separa segun NTC",
+          "result": "Correcto. Clase 9 con inflamables.",
+          "points": 2
+        },
+        {
+          "text": "Solo cubre con lona",
+          "result": "No sustituye segregacion.",
+          "points": 0
+        }
+      ]
+    },
+    "game": {
+      "type": "truefalse",
+      "prompt": "Clase 9 — mercancias varias.",
+      "statements": [
+        {
+          "text": "Incluye sustancias peligrosas no cubiertas por otras clases.",
+          "correct": true,
+          "explanation": "Definicion ONU."
+        },
+        {
+          "text": "Pilas de litio pueden ser Clase 9.",
+          "correct": true,
+          "explanation": "Riesgo termico."
+        },
+        {
+          "text": "No requiere etiquetado.",
+          "correct": false,
+          "explanation": "SGA y ONU aplican."
+        },
+        {
+          "text": "Asbesto es UN 2212.",
+          "correct": true,
+          "explanation": "Ejemplo comun."
+        }
+      ]
+    },
+    "evalRules": {
+      "quiz": "Responde 10 retos del Mod. 9 mediante ruleta 3d de categorías.",
+      "scenario": "Analiza cada caso y elige la actuación que controla mejor el riesgo en carretera.",
+      "game": "Gira la ruleta para seleccionar la categoría del reto. Responde la pregunta antes de volver a girar."
+    }
+  },
+  "10": {
+    "title": "Protocolos, SCI, respuesta coordinada y cierre del curso",
+    "quiz": [
+      {
+        "text": "Primer paso en emergencia quimica:",
+        "options": [
+          "Identificar sustancia y asegurar zona",
+          "Recoger producto sin EPP",
+          "Continuar conduciendo"
+        ],
+        "correct": 0,
+        "explanation": "Atencion inicial."
+      },
+      {
+        "text": "Un centro autorizado de informacion para emergencias quimicas asesora en:",
+        "options": [
+          "Emergencias quimicas",
+          "Solo multas de transito",
+          "Solo SOAT"
+        ],
+        "correct": 0,
+        "explanation": "Apoyo especializado para incidentes quimicos."
+      },
+      {
+        "text": "El SCI establece:",
+        "options": [
+          "Mando y control unificado",
+          "Solo ventas de extintores",
+          "Solo revision mecanica"
+        ],
+        "correct": 0,
+        "explanation": "Sistema Comando de Incidentes."
+      },
+      {
+        "text": "Ante derrame en carretera debe:",
+        "options": [
+          "Acordonar, identificar y notificar",
+          "Ignorar si no hay llamas",
+          "Mezclar productos para diluir"
+        ],
+        "correct": 0,
+        "explanation": "Protocolo de emergencia."
+      },
+      {
+        "text": "Para certificarse el curso basico requiere:",
+        "options": [
+          "60 horas y evaluaciones aprobadas",
+          "Solo 2 horas",
+          "Solo asistir sin evaluar"
+        ],
+        "correct": 0,
+        "explanation": "Resolucion 15177."
+      }
+    ],
+    "scenario": {
+      "text": "Accidente en tunel: fuga desconocida, dos personas con dificultad respiratoria. Usted conduce MP.",
+      "options": [
+        {
+          "text": "Identificar carga con tarjeta/HDS, acordonar y activar el SCI y los centros autorizados",
+          "result": "Correcto. Emergencia integrada.",
+          "points": 2
+        },
+        {
+          "text": "Arrastrar victimas sin proteccion",
+          "result": "Contaminacion cruzada.",
+          "points": 0
+        },
+        {
+          "text": "Continuar sin reportar para evitar multa",
+          "result": "Incumple protocolo y ley.",
+          "points": 0
+        }
+      ]
+    },
+    "game": {
+      "type": "identify",
+      "prompt": "Pasos de emergencia quimica.",
+      "items": [
+        {
+          "text": "Identificar y evaluar",
+          "correct": true,
+          "explanation": "Paso 1."
+        },
+        {
+          "text": "Asegurar y alertar",
+          "correct": true,
+          "explanation": "Paso 2."
+        },
+        {
+          "text": "Notificar autoridades",
+          "correct": true,
+          "explanation": "Paso 3."
+        },
+        {
+          "text": "Ocultar numero ONU",
+          "correct": false,
+          "explanation": "Informacion vital."
+        },
+        {
+          "text": "Primeros auxilios segun HDS",
+          "correct": true,
+          "explanation": "Proteccion victimas."
+        }
+      ]
+    },
+    "evalRules": {
+      "quiz": "Responde 10 retos del Mod. 10 mediante dado 3d de retos.",
+      "scenario": "Analiza cada caso y elige la actuación que controla mejor el riesgo en carretera.",
+      "game": "Lanza el dado para recibir el siguiente reto del módulo. Cada lanzamiento activa una nueva pregunta."
+    }
+  }
+}

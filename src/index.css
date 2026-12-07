@@ -1,0 +1,290 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Exo", system-ui, sans-serif;
+  --font-display: "Roboto", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  :root {
+    --font-display: "Roboto", system-ui, sans-serif;
+    --font-body: "Exo", system-ui, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  }
+
+  body,
+  p {
+    font-family: var(--font-body);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* 3D Dice & Card Flip Utilities */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Clean Prose Styling for Extracted Lesson & Normativa HTML */
+.lesson-prose {
+  font-size: 0.96875rem;
+  line-height: 1.72;
+  color: #334155;
+}
+
+.dark .lesson-prose {
+  color: #cbd5e1;
+  letter-spacing: 0.005em;
+}
+
+.lesson-prose p {
+  font-family: var(--font-body);
+  margin-bottom: 0.875rem;
+}
+
+.lesson-prose p:last-child {
+  margin-bottom: 0;
+}
+
+.lesson-prose strong {
+  color: #0f172a;
+  font-weight: 600;
+}
+
+.dark .lesson-prose strong {
+  color: #f8fafc;
+}
+
+.lesson-prose ul,
+.lesson-prose ol {
+  margin: 0.75rem 0 1rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.lesson-prose ul {
+  list-style-type: disc;
+}
+
+.lesson-prose ol {
+  list-style-type: decimal;
+}
+
+.lesson-prose li::marker {
+  color: #c2410c;
+  font-weight: 600;
+}
+
+.dark .lesson-prose li::marker {
+  color: #fb923c;
+}
+
+.lesson-prose a {
+  color: #0f2d5c;
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.dark .lesson-prose a {
+  color: #7dd3fc;
+}
+
+.lesson-prose a:hover {
+  color: #ea580c;
+}
+
+.dark .lesson-prose a:hover {
+  color: #fb923c;
+}
+
+.lesson-prose h1,
+.lesson-prose h2,
+.lesson-prose h3,
+.lesson-prose h4,
+.lesson-prose h5,
+.lesson-prose h6 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: #0b1f3f;
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.dark .lesson-prose h3,
+.dark .lesson-prose h4 {
+  color: #f8fafc;
+}
+
+.lesson-prose .normativa-table-wrap {
+  overflow-x: auto;
+  margin: 1rem 0;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.75rem;
+  background: #ffffff;
+}
+
+.dark .lesson-prose .normativa-table-wrap {
+  border-color: #1e293b;
+  background: #0b1220;
+}
+
+.lesson-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+  text-align: left;
+}
+
+.lesson-prose th {
+  background: #f3f6fa;
+  color: #0b1f3f;
+  font-weight: 600;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #dbe3ee;
+}
+
+.dark .lesson-prose th {
+  background: #151e30;
+  color: #f1f5f9;
+  border-bottom-color: #1e293b;
+}
+
+.lesson-prose td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #f1f5f9;
+  vertical-align: top;
+}
+
+.dark .lesson-prose td {
+  border-bottom-color: #1e293b;
+  color: #cbd5e1;
+}
+
+.lesson-prose tr:last-child td {
+  border-bottom: none;
+}
+
+.lesson-prose .normativa-tree {
+  display: grid;
+  gap: 1rem;
+  margin-top: 0.75rem;
+}
+
+@media (min-width: 768px) {
+  .lesson-prose .normativa-tree {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.lesson-prose .normativa-branch {
+  border: 1px solid #e2e8f0;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  background: #f8fafc;
+}
+
+.dark .lesson-prose .normativa-branch {
+  border-color: #1e293b;
+  background: #0b1220;
+}
+
+.lesson-prose .normativa-branch h3 {
+  margin-top: 0;
+  font-size: 0.95rem;
+  color: #0f2d5c;
+}
+
+.dark .lesson-prose .normativa-branch h3 {
+  color: #fb923c;
+}
+
+.lesson-prose .normativa-lead {
+  color: #475569;
+  font-size: 0.95rem;
+  margin-bottom: 0.75rem;
+}
+
+.dark .lesson-prose .normativa-lead {
+  color: #94a3b8;
+}
+
+.lesson-prose .normativa-capsule {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 0.5rem;
+  background: #0f2d5c;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.dark .lesson-prose .normativa-capsule {
+  background: #ea580c;
+  color: #ffffff;
+}
+
+.lesson-prose .normativa-capsule:hover {
+  background: #ea580c;
+  color: #ffffff;
+}
+
+.dark .lesson-prose .normativa-capsule:hover {
+  background: #f97316;
+}
+
+.lesson-prose .normativa-capsule-tag {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  opacity: 0.85;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

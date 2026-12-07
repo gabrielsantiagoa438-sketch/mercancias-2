@@ -1,0 +1,10 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="CEA Servial Colombia">
+  <defs>
+    <linearGradient id="edu" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6366f1"/>
+      <stop offset="1" stop-color="#14b8a6"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#edu)"/>
+  <path fill="#fff" d="M18 42V22h8.2c5.4 0 8.8 2.8 8.8 7.4 0 3.1-1.5 5.4-4.1 6.5L36 42h-5.6l-3.4-5.8H22.8V42H18zm4.8-10.2h3.1c2.5 0 3.9-1.2 3.9-3.3s-1.4-3.2-3.9-3.2h-3.1v6.5zM40.5 42l7.8-20h5.1L46.6 42h-6.1z"/>
+</svg>

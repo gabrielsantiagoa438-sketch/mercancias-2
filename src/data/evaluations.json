@@ -1,0 +1,3526 @@
+{
+  "moduleEvals": {
+    "1": {
+      "type": "module",
+      "moduleId": 1,
+      "title": "Evaluación Mod. 1",
+      "mode": "wheel",
+      "modeLabel": "Ruleta 3D de categorías",
+      "goal": 10,
+      "questions": [
+        {
+          "text": "El Decreto 1079 de 2015 regula el transporte terrestre de:",
+          "options": [
+            "Solo pasajeros",
+            "Mercancias peligrosas por carretera",
+            "Solo carga general sin riesgo"
+          ],
+          "correct": 1,
+          "explanation": "Marco normativo colombiano.",
+          "moduleId": 1,
+          "moduleTitle": "Marco legal, vehículo, documentos y obligaciones",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 1: Marco legal, vehículo, documentos y obligaciones. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "El manifiesto de carga debe ser portado por:",
+          "options": [
+            "Solo el remitente",
+            "El conductor durante todo el recorrido",
+            "Solo la empresa en oficina"
+          ],
+          "correct": 1,
+          "explanation": "Documento a bordo.",
+          "moduleId": 1,
+          "moduleTitle": "Marco legal, vehículo, documentos y obligaciones",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 1: Marco legal, vehículo, documentos y obligaciones. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "La NTC 1692 trata sobre:",
+          "options": [
+            "Solo licencias de conduccion",
+            "Transporte de mercancias peligrosas",
+            "Solo SOAT"
+          ],
+          "correct": 1,
+          "explanation": "Norma tecnica clave.",
+          "moduleId": 1,
+          "moduleTitle": "Marco legal, vehículo, documentos y obligaciones",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 1: Marco legal, vehículo, documentos y obligaciones. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Antes de iniciar el viaje el conductor debe:",
+          "options": [
+            "Inspeccionar el vehiculo",
+            "Omitir revision si va tarde",
+            "Transportar personas en compartimento de carga"
+          ],
+          "correct": 0,
+          "explanation": "Inspeccion previa obligatoria.",
+          "moduleId": 1,
+          "moduleTitle": "Marco legal, vehículo, documentos y obligaciones",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 1: Marco legal, vehículo, documentos y obligaciones. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Prohibicion de transporte mixto incluye:",
+          "options": [
+            "Personas, animales o alimentos con MP",
+            "Solo animales",
+            "Solo documentos"
+          ],
+          "correct": 0,
+          "explanation": "Decreto 1079.",
+          "moduleId": 1,
+          "moduleTitle": "Marco legal, vehículo, documentos y obligaciones",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 1: Marco legal, vehículo, documentos y obligaciones. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Antes de salir con carga peligrosa el conductor nota un extintor vencido y un rotulo UN borroso. Que hace?",
+          "options": [
+            "Sale igual para no retrasar la carga",
+            "Reporta, corrige extintor y rotulado antes de operar",
+            "Oculta el rotulo con cinta"
+          ],
+          "correct": 1,
+          "explanation": "Correcto. Vehiculo en condiciones seguras.",
+          "moduleId": 1,
+          "moduleTitle": "Marco legal, vehículo, documentos y obligaciones",
+          "category": "Decisión en contexto",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 1: Marco legal, vehículo, documentos y obligaciones. Enfócate en decisión en contexto."
+        },
+        {
+          "text": "Según el procedimiento del módulo, ¿qué documento debe revisarse primero a bordo?",
+          "options": [
+            "Manifiesto de carga",
+            "Tarjeta de emergencia",
+            "HDS del producto",
+            "Licencia MP y SOAT"
+          ],
+          "correct": 0,
+          "explanation": "El manifiesto de carga es el primer documento clave del viaje.",
+          "category": "Secuencia operativa",
+          "moduleId": 1,
+          "moduleTitle": "Marco legal, vehículo, documentos y obligaciones",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 1: Marco legal, vehículo, documentos y obligaciones. Enfócate en secuencia operativa."
+        },
+        {
+          "text": "Después del manifiesto, el conductor debe contar con:",
+          "options": [
+            "Tarjeta de emergencia",
+            "Solo la licencia de conducción B1",
+            "Factura comercial del remitente",
+            "Certificado médico general"
+          ],
+          "correct": 0,
+          "explanation": "La tarjeta de emergencia complementa la información de la carga.",
+          "category": "Secuencia operativa",
+          "moduleId": 1,
+          "moduleTitle": "Marco legal, vehículo, documentos y obligaciones",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 1: Marco legal, vehículo, documentos y obligaciones. Enfócate en secuencia operativa."
+        },
+        {
+          "text": "La HDS del producto a bordo sirve principalmente para:",
+          "options": [
+            "Conocer peligros, EPP y medidas de emergencia",
+            "Calcular peajes en carretera",
+            "Registrar horas extras del conductor",
+            "Sustituir el SOAT"
+          ],
+          "correct": 0,
+          "explanation": "La HDS orienta manipulación y respuesta ante incidentes.",
+          "category": "Secuencia operativa",
+          "moduleId": 1,
+          "moduleTitle": "Marco legal, vehículo, documentos y obligaciones",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 1: Marco legal, vehículo, documentos y obligaciones. Enfócate en secuencia operativa."
+        },
+        {
+          "text": "Antes de operar, el conductor debe portar vigentes:",
+          "options": [
+            "Licencia de mercancías peligrosas y SOAT",
+            "Solo cédula de ciudadanía",
+            "Solo tarjeta de propiedad",
+            "Ningún documento si va en ruta corta"
+          ],
+          "correct": 0,
+          "explanation": "Licencia MP y SOAT son requisitos legales del viaje.",
+          "category": "Secuencia operativa",
+          "moduleId": 1,
+          "moduleTitle": "Marco legal, vehículo, documentos y obligaciones",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 1: Marco legal, vehículo, documentos y obligaciones. Enfócate en secuencia operativa."
+        }
+      ],
+      "moduleLabels": [
+        "Mod. 1",
+        "Mod. 2",
+        "Mod. 3",
+        "Mod. 4",
+        "Mod. 5",
+        "Mod. 6",
+        "Mod. 7",
+        "Mod. 8",
+        "Mod. 9",
+        "Mod. 10"
+      ],
+      "globalHelp": "<ul class=\"eval-help-list\">\n  <li>Activa la mecánica gamificada (<strong>Ruleta 3D de categorías</strong>) para recibir cada reto.</li>\n  <li>Responde <strong>10 preguntas</strong> del módulo. Necesitas al menos <strong>60%</strong> de aciertos.</li>\n  <li>Usa el botón <strong>Ayuda</strong> en cada pregunta para saber qué repasar (no revela la respuesta).</li>\n  <li>Puedes <strong>reiniciar la evaluación</strong> desde esta barra, el panel lateral o el botón superior.</li>\n  <li>Al entrar aquí, el asistente de voz se pausa para no interferir con la evaluación.</li>\n</ul>",
+      "machineRules": {
+        "wheel": "Gira la ruleta para seleccionar la categoría del reto. Responde la pregunta antes de volver a girar.",
+        "dice": "Lanza el dado para recibir el siguiente reto del módulo. Cada lanzamiento activa una nueva pregunta.",
+        "cards": "Roba una carta del mazo de seguridad para descubrir el reto. Solo puedes robar una carta por ronda.",
+        "slot": "Tira la palanca del jackpot. Cuando los tres símbolos coincidan, se activará la pregunta del reto.",
+        "combined": "Casino SERVIAL: 1) Gira la ruleta para elegir módulo. 2) Roba la carta del reto. 3) Lanza el dado (5 o 6 suma bonificación). 4) Responde antes de continuar."
+      },
+      "categoryHints": {
+        "Marco legal, vehículo, documentos y obligaciones": "Repasa Modulo 1: Marco legal, vehículo, documentos y obligaciones.",
+        "SGA, ONU, HDS, etiquetas y segregación": "Repasa Modulo 2: SGA, ONU, HDS, etiquetas y segregación.",
+        "Divisiones 1.1 a 1.6, embalaje y emergencias": "Repasa Modulo 3: Divisiones 1.",
+        "Gases comprimidos, licuados y tóxicos": "Repasa Modulo 4: Gases comprimidos, licuados y tóxicos.",
+        "Punto de inflamación, cisternas, cargue": "Repasa Modulo 5: Punto de inflamación, cisternas, cargue.",
+        "Divisiones 4.1, 4.2 y 4.3": "Repasa Modulo 6: Divisiones 4.",
+        "Oxidantes, peróxidos, tóxicos e infecciosas": "Repasa Modulo 7: Oxidantes, peróxidos, tóxicos e infecciosas.",
+        "Radioprotección, ácidos, bases": "Repasa Modulo 8: Radioprotección, ácidos, bases.",
+        "MP varias, ambiente, operación integrada": "Repasa Modulo 9: MP varias, ambiente, operación integrada.",
+        "Protocolos, SCI, respuesta coordinada y cierre del curso": "Repasa Modulo 10: Protocolos, SCI, respuesta coordinada y cierre del curso."
+      },
+      "passPercent": 60,
+      "finalPassScore": 22,
+      "nextHref": "./clase8.html",
+      "nextLabel": "Continuar con Mod. 2"
+    },
+    "2": {
+      "type": "module",
+      "moduleId": 2,
+      "title": "Evaluación Mod. 2",
+      "mode": "dice",
+      "modeLabel": "Dado 3D de retos",
+      "goal": 10,
+      "questions": [
+        {
+          "text": "El SGA armoniza:",
+          "options": [
+            "Solo precios de combustible",
+            "Clasificacion y etiquetado de quimicos",
+            "Solo velocidades en carretera"
+          ],
+          "correct": 1,
+          "explanation": "Sistema Globalmente Armonizado.",
+          "moduleId": 2,
+          "moduleTitle": "SGA, ONU, HDS, etiquetas y segregación",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 2: SGA, ONU, HDS, etiquetas y segregación. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "El numero ONU tiene:",
+          "options": [
+            "2 digitos",
+            "4 digitos",
+            "8 digitos"
+          ],
+          "correct": 1,
+          "explanation": "Identificacion unica ONU.",
+          "moduleId": 2,
+          "moduleTitle": "SGA, ONU, HDS, etiquetas y segregación",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 2: SGA, ONU, HDS, etiquetas y segregación. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "El panel naranja en vehiculos incluye:",
+          "options": [
+            "Solo placa del vehiculo",
+            "Numero Kemler y numero ONU",
+            "Solo nombre del conductor"
+          ],
+          "correct": 1,
+          "explanation": "Rotulado vehicular.",
+          "moduleId": 2,
+          "moduleTitle": "SGA, ONU, HDS, etiquetas y segregación",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 2: SGA, ONU, HDS, etiquetas y segregación. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "La tarjeta de emergencia cumple NTC:",
+          "options": [
+            "4532",
+            "1692 sola",
+            "4435 sola"
+          ],
+          "correct": 0,
+          "explanation": "Documento a bordo.",
+          "moduleId": 2,
+          "moduleTitle": "SGA, ONU, HDS, etiquetas y segregación",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 2: SGA, ONU, HDS, etiquetas y segregación. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Segregacion codigo X significa:",
+          "options": [
+            "Sin restriccion",
+            "Prohibido transportar juntas",
+            "Separacion minima 3 m"
+          ],
+          "correct": 1,
+          "explanation": "Tablas de compatibilidad.",
+          "moduleId": 2,
+          "moduleTitle": "SGA, ONU, HDS, etiquetas y segregación",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 2: SGA, ONU, HDS, etiquetas y segregación. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Recibe dos bultos: uno Clase 5.1 comburente y otro Clase 3 inflamable. El remitente pide cargarlos juntos sin separacion.",
+          "options": [
+            "Acepta porque van al mismo destino",
+            "Rechaza o segrega segun tablas ONU",
+            "Los cubre con lona y listo"
+          ],
+          "correct": 1,
+          "explanation": "Correcto. Evita reaccion violenta.",
+          "moduleId": 2,
+          "moduleTitle": "SGA, ONU, HDS, etiquetas y segregación",
+          "category": "Decisión en contexto",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 2: SGA, ONU, HDS, etiquetas y segregación. Enfócate en decisión en contexto."
+        },
+        {
+          "text": "El panel naranja del vehículo incluye en la parte superior:",
+          "options": [
+            "Número Kemler",
+            "Placa del remolque",
+            "Nombre del conductor",
+            "Peso neto de la carga"
+          ],
+          "correct": 0,
+          "explanation": "El Kemler identifica el riesgo principal del producto.",
+          "category": "Identificación",
+          "moduleId": 2,
+          "moduleTitle": "SGA, ONU, HDS, etiquetas y segregación",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 2: SGA, ONU, HDS, etiquetas y segregación. Enfócate en identificación."
+        },
+        {
+          "text": "En el panel naranja, el número ONU tiene:",
+          "options": [
+            "4 dígitos",
+            "2 dígitos",
+            "8 dígitos",
+            "Letras solamente"
+          ],
+          "correct": 0,
+          "explanation": "La identificación ONU usa cuatro dígitos.",
+          "category": "Identificación",
+          "moduleId": 2,
+          "moduleTitle": "SGA, ONU, HDS, etiquetas y segregación",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 2: SGA, ONU, HDS, etiquetas y segregación. Enfócate en identificación."
+        },
+        {
+          "text": "La etiqueta en forma de rombo en los bultos indica:",
+          "options": [
+            "La clase de peligro del producto",
+            "El precio de venta",
+            "La fecha de vencimiento del SOAT",
+            "El turno de descargue"
+          ],
+          "correct": 0,
+          "explanation": "El rombo comunica el peligro según SGA/ONU.",
+          "category": "Identificación",
+          "moduleId": 2,
+          "moduleTitle": "SGA, ONU, HDS, etiquetas y segregación",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 2: SGA, ONU, HDS, etiquetas y segregación. Enfócate en identificación."
+        },
+        {
+          "text": "¿Cuál elemento NO reemplaza el rotulado ONU en transporte?",
+          "options": [
+            "Solo el logo comercial de la empresa",
+            "Etiqueta rombo en bultos",
+            "Panel naranja en vehículo",
+            "Tarjeta de emergencia"
+          ],
+          "correct": 0,
+          "explanation": "El logo corporativo no sustituye la señalización regulada.",
+          "category": "Identificación",
+          "moduleId": 2,
+          "moduleTitle": "SGA, ONU, HDS, etiquetas y segregación",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 2: SGA, ONU, HDS, etiquetas y segregación. Enfócate en identificación."
+        }
+      ],
+      "moduleLabels": [
+        "Mod. 1",
+        "Mod. 2",
+        "Mod. 3",
+        "Mod. 4",
+        "Mod. 5",
+        "Mod. 6",
+        "Mod. 7",
+        "Mod. 8",
+        "Mod. 9",
+        "Mod. 10"
+      ],
+      "globalHelp": "<ul class=\"eval-help-list\">\n  <li>Activa la mecánica gamificada (<strong>Dado 3D de retos</strong>) para recibir cada reto.</li>\n  <li>Responde <strong>10 preguntas</strong> del módulo. Necesitas al menos <strong>60%</strong> de aciertos.</li>\n  <li>Usa el botón <strong>Ayuda</strong> en cada pregunta para saber qué repasar (no revela la respuesta).</li>\n  <li>Puedes <strong>reiniciar la evaluación</strong> desde esta barra, el panel lateral o el botón superior.</li>\n  <li>Al entrar aquí, el asistente de voz se pausa para no interferir con la evaluación.</li>\n</ul>",
+      "machineRules": {
+        "wheel": "Gira la ruleta para seleccionar la categoría del reto. Responde la pregunta antes de volver a girar.",
+        "dice": "Lanza el dado para recibir el siguiente reto del módulo. Cada lanzamiento activa una nueva pregunta.",
+        "cards": "Roba una carta del mazo de seguridad para descubrir el reto. Solo puedes robar una carta por ronda.",
+        "slot": "Tira la palanca del jackpot. Cuando los tres símbolos coincidan, se activará la pregunta del reto.",
+        "combined": "Casino SERVIAL: 1) Gira la ruleta para elegir módulo. 2) Roba la carta del reto. 3) Lanza el dado (5 o 6 suma bonificación). 4) Responde antes de continuar."
+      },
+      "categoryHints": {
+        "Marco legal, vehículo, documentos y obligaciones": "Repasa Modulo 1: Marco legal, vehículo, documentos y obligaciones.",
+        "SGA, ONU, HDS, etiquetas y segregación": "Repasa Modulo 2: SGA, ONU, HDS, etiquetas y segregación.",
+        "Divisiones 1.1 a 1.6, embalaje y emergencias": "Repasa Modulo 3: Divisiones 1.",
+        "Gases comprimidos, licuados y tóxicos": "Repasa Modulo 4: Gases comprimidos, licuados y tóxicos.",
+        "Punto de inflamación, cisternas, cargue": "Repasa Modulo 5: Punto de inflamación, cisternas, cargue.",
+        "Divisiones 4.1, 4.2 y 4.3": "Repasa Modulo 6: Divisiones 4.",
+        "Oxidantes, peróxidos, tóxicos e infecciosas": "Repasa Modulo 7: Oxidantes, peróxidos, tóxicos e infecciosas.",
+        "Radioprotección, ácidos, bases": "Repasa Modulo 8: Radioprotección, ácidos, bases.",
+        "MP varias, ambiente, operación integrada": "Repasa Modulo 9: MP varias, ambiente, operación integrada.",
+        "Protocolos, SCI, respuesta coordinada y cierre del curso": "Repasa Modulo 10: Protocolos, SCI, respuesta coordinada y cierre del curso."
+      },
+      "passPercent": 60,
+      "finalPassScore": 22,
+      "nextHref": "./clase14.html",
+      "nextLabel": "Continuar con Mod. 3"
+    },
+    "3": {
+      "type": "module",
+      "moduleId": 3,
+      "title": "Evaluación Mod. 3",
+      "mode": "cards",
+      "modeLabel": "Mazo de cartas de seguridad",
+      "goal": 10,
+      "questions": [
+        {
+          "text": "Clase 1 corresponde a:",
+          "options": [
+            "Gases",
+            "Explosivos",
+            "Corrosivos"
+          ],
+          "correct": 1,
+          "explanation": "Clasificacion ONU.",
+          "moduleId": 3,
+          "moduleTitle": "Divisiones 1.1 a 1.6, embalaje y emergencias",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 3: Divisiones 1.1 a 1.6, embalaje y emergencias. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Division 1.1 implica riesgo de:",
+          "options": [
+            "Explosion de toda la masa",
+            "Solo olor leve",
+            "Solo corrosion"
+          ],
+          "correct": 0,
+          "explanation": "Mayor riesgo explosivo.",
+          "moduleId": 3,
+          "moduleTitle": "Divisiones 1.1 a 1.6, embalaje y emergencias",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 3: Divisiones 1.1 a 1.6, embalaje y emergencias. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Ejemplo Clase 1:",
+          "options": [
+            "Propano",
+            "Dinamita",
+            "Gasolina"
+          ],
+          "correct": 1,
+          "explanation": "UN 0082 dinamita.",
+          "moduleId": 3,
+          "moduleTitle": "Divisiones 1.1 a 1.6, embalaje y emergencias",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 3: Divisiones 1.1 a 1.6, embalaje y emergencias. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Ante incendio con explosivos se debe:",
+          "options": [
+            "Evacuar a distancia segura",
+            "Acercarse a apagar con agua siempre",
+            "Ignorar y continuar ruta"
+          ],
+          "correct": 0,
+          "explanation": "Seguridad primero.",
+          "moduleId": 3,
+          "moduleTitle": "Divisiones 1.1 a 1.6, embalaje y emergencias",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 3: Divisiones 1.1 a 1.6, embalaje y emergencias. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Embalaje Clase 1 requiere:",
+          "options": [
+            "Homologacion UN segun NTC 4702-1",
+            "Cualquier caja de carton",
+            "Sin etiqueta"
+          ],
+          "correct": 0,
+          "explanation": "Embalaje certificado.",
+          "moduleId": 3,
+          "moduleTitle": "Divisiones 1.1 a 1.6, embalaje y emergencias",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 3: Divisiones 1.1 a 1.6, embalaje y emergencias. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Detiene el vehiculo porque escucha un crujido en caja con fuegos artificiales (Clase 1.4). Hay olor a quemado leve.",
+          "options": [
+            "Abrir caja con herramienta metalica",
+            "Evacuar, acordonar y llamar bomberos especializados",
+            "Rocíar agua dentro de la caja cerrada"
+          ],
+          "correct": 1,
+          "explanation": "Correcto. Clase 1.",
+          "moduleId": 3,
+          "moduleTitle": "Divisiones 1.1 a 1.6, embalaje y emergencias",
+          "category": "Decisión en contexto",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 3: Divisiones 1.1 a 1.6, embalaje y emergencias. Enfócate en decisión en contexto."
+        },
+        {
+          "text": "Division 1.1 es explosion de toda la masa.",
+          "options": [
+            "Verdadero",
+            "Falso"
+          ],
+          "correct": 0,
+          "explanation": "Mayor riesgo.",
+          "moduleId": 3,
+          "moduleTitle": "Divisiones 1.1 a 1.6, embalaje y emergencias",
+          "category": "Verdadero o falso",
+          "questionType": "truefalse",
+          "hint": "Repasa Mod. 3: Divisiones 1.1 a 1.6, embalaje y emergencias. Enfócate en verificación operacional."
+        },
+        {
+          "text": "Pirotecnia puede ser division 1.4.",
+          "options": [
+            "Verdadero",
+            "Falso"
+          ],
+          "correct": 0,
+          "explanation": "Bajo riesgo relativo.",
+          "moduleId": 3,
+          "moduleTitle": "Divisiones 1.1 a 1.6, embalaje y emergencias",
+          "category": "Verdadero o falso",
+          "questionType": "truefalse",
+          "hint": "Repasa Mod. 3: Divisiones 1.1 a 1.6, embalaje y emergencias. Enfócate en verificación operacional."
+        },
+        {
+          "text": "Explosivos pueden transportarse con alimentos.",
+          "options": [
+            "Verdadero",
+            "Falso"
+          ],
+          "correct": 1,
+          "explanation": "Prohibido transporte mixto.",
+          "moduleId": 3,
+          "moduleTitle": "Divisiones 1.1 a 1.6, embalaje y emergencias",
+          "category": "Verdadero o falso",
+          "questionType": "truefalse",
+          "hint": "Repasa Mod. 3: Divisiones 1.1 a 1.6, embalaje y emergencias. Enfócate en verificación operacional."
+        },
+        {
+          "text": "Embalaje requiere homologacion UN.",
+          "options": [
+            "Verdadero",
+            "Falso"
+          ],
+          "correct": 0,
+          "explanation": "NTC 4702-1.",
+          "moduleId": 3,
+          "moduleTitle": "Divisiones 1.1 a 1.6, embalaje y emergencias",
+          "category": "Verdadero o falso",
+          "questionType": "truefalse",
+          "hint": "Repasa Mod. 3: Divisiones 1.1 a 1.6, embalaje y emergencias. Enfócate en verificación operacional."
+        }
+      ],
+      "moduleLabels": [
+        "Mod. 1",
+        "Mod. 2",
+        "Mod. 3",
+        "Mod. 4",
+        "Mod. 5",
+        "Mod. 6",
+        "Mod. 7",
+        "Mod. 8",
+        "Mod. 9",
+        "Mod. 10"
+      ],
+      "globalHelp": "<ul class=\"eval-help-list\">\n  <li>Activa la mecánica gamificada (<strong>Mazo de cartas de seguridad</strong>) para recibir cada reto.</li>\n  <li>Responde <strong>10 preguntas</strong> del módulo. Necesitas al menos <strong>60%</strong> de aciertos.</li>\n  <li>Usa el botón <strong>Ayuda</strong> en cada pregunta para saber qué repasar (no revela la respuesta).</li>\n  <li>Puedes <strong>reiniciar la evaluación</strong> desde esta barra, el panel lateral o el botón superior.</li>\n  <li>Al entrar aquí, el asistente de voz se pausa para no interferir con la evaluación.</li>\n</ul>",
+      "machineRules": {
+        "wheel": "Gira la ruleta para seleccionar la categoría del reto. Responde la pregunta antes de volver a girar.",
+        "dice": "Lanza el dado para recibir el siguiente reto del módulo. Cada lanzamiento activa una nueva pregunta.",
+        "cards": "Roba una carta del mazo de seguridad para descubrir el reto. Solo puedes robar una carta por ronda.",
+        "slot": "Tira la palanca del jackpot. Cuando los tres símbolos coincidan, se activará la pregunta del reto.",
+        "combined": "Casino SERVIAL: 1) Gira la ruleta para elegir módulo. 2) Roba la carta del reto. 3) Lanza el dado (5 o 6 suma bonificación). 4) Responde antes de continuar."
+      },
+      "categoryHints": {
+        "Marco legal, vehículo, documentos y obligaciones": "Repasa Modulo 1: Marco legal, vehículo, documentos y obligaciones.",
+        "SGA, ONU, HDS, etiquetas y segregación": "Repasa Modulo 2: SGA, ONU, HDS, etiquetas y segregación.",
+        "Divisiones 1.1 a 1.6, embalaje y emergencias": "Repasa Modulo 3: Divisiones 1.",
+        "Gases comprimidos, licuados y tóxicos": "Repasa Modulo 4: Gases comprimidos, licuados y tóxicos.",
+        "Punto de inflamación, cisternas, cargue": "Repasa Modulo 5: Punto de inflamación, cisternas, cargue.",
+        "Divisiones 4.1, 4.2 y 4.3": "Repasa Modulo 6: Divisiones 4.",
+        "Oxidantes, peróxidos, tóxicos e infecciosas": "Repasa Modulo 7: Oxidantes, peróxidos, tóxicos e infecciosas.",
+        "Radioprotección, ácidos, bases": "Repasa Modulo 8: Radioprotección, ácidos, bases.",
+        "MP varias, ambiente, operación integrada": "Repasa Modulo 9: MP varias, ambiente, operación integrada.",
+        "Protocolos, SCI, respuesta coordinada y cierre del curso": "Repasa Modulo 10: Protocolos, SCI, respuesta coordinada y cierre del curso."
+      },
+      "passPercent": 60,
+      "finalPassScore": 22,
+      "nextHref": "./clase18.html",
+      "nextLabel": "Continuar con Mod. 4"
+    },
+    "4": {
+      "type": "module",
+      "moduleId": 4,
+      "title": "Evaluación Mod. 4",
+      "mode": "slot",
+      "modeLabel": "Jackpot de categorías",
+      "goal": 10,
+      "questions": [
+        {
+          "text": "Division 2.1 son gases:",
+          "options": [
+            "Inflamables",
+            "No toxicos siempre",
+            "Solidos"
+          ],
+          "correct": 0,
+          "explanation": "Clase 2.",
+          "moduleId": 4,
+          "moduleTitle": "Gases comprimidos, licuados y tóxicos",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 4: Gases comprimidos, licuados y tóxicos. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "GLP es un gas:",
+          "options": [
+            "Licuado",
+            "Solido",
+            "Criogenico siempre"
+          ],
+          "correct": 0,
+          "explanation": "Estado en cilindro/cisterna.",
+          "moduleId": 4,
+          "moduleTitle": "Gases comprimidos, licuados y tóxicos",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 4: Gases comprimidos, licuados y tóxicos. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Cloro pertenece a division:",
+          "options": [
+            "2.3 toxico",
+            "2.2 inerte",
+            "3 inflamable"
+          ],
+          "correct": 0,
+          "explanation": "Gas toxico UN 1017.",
+          "moduleId": 4,
+          "moduleTitle": "Gases comprimidos, licuados y tóxicos",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 4: Gases comprimidos, licuados y tóxicos. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Fuga de gas inflamable requiere:",
+          "options": [
+            "Eliminar fuentes de ignicion",
+            "Encender luces del vehiculo",
+            "Fumar para evaluar olor"
+          ],
+          "correct": 0,
+          "explanation": "Riesgo de explosion.",
+          "moduleId": 4,
+          "moduleTitle": "Gases comprimidos, licuados y tóxicos",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 4: Gases comprimidos, licuados y tóxicos. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Aire comprimido es division:",
+          "options": [
+            "2.2",
+            "2.1",
+            "2.3"
+          ],
+          "correct": 0,
+          "explanation": "No inflamable no toxico.",
+          "moduleId": 4,
+          "moduleTitle": "Gases comprimidos, licuados y tóxicos",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 4: Gases comprimidos, licuados y tóxicos. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Fuga leve de propano (2.1) en valvula de cisterna en area abierta con viento a favor.",
+          "options": [
+            "Encender motor para mover rapido el vehiculo",
+            "Cerrar valvula si es seguro, evacuar y alertar a favor del viento",
+            "Reparar con soldadura in situ"
+          ],
+          "correct": 1,
+          "explanation": "Correcto. Gas inflamable.",
+          "moduleId": 4,
+          "moduleTitle": "Gases comprimidos, licuados y tóxicos",
+          "category": "Decisión en contexto",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 4: Gases comprimidos, licuados y tóxicos. Enfócate en decisión en contexto."
+        },
+        {
+          "text": "El propano UN 1075 corresponde a la división:",
+          "options": [
+            "2.1 — gas inflamable",
+            "2.2 — gas no tóxico no inflamable",
+            "2.3 — gas tóxico",
+            "3 — líquido inflamable"
+          ],
+          "correct": 0,
+          "explanation": "Propano es gas inflamable Clase 2 división 2.1.",
+          "category": "Clasificación",
+          "moduleId": 4,
+          "moduleTitle": "Gases comprimidos, licuados y tóxicos",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 4: Gases comprimidos, licuados y tóxicos. Enfócate en clasificación."
+        },
+        {
+          "text": "El nitrógeno criogénico se clasifica como:",
+          "options": [
+            "2.2 — gas comprimido no inflamable",
+            "2.1 — inflamable",
+            "2.3 — tóxico",
+            "4.3 — reactivo al agua"
+          ],
+          "correct": 0,
+          "explanation": "Gases inertes/comprimidos suelen ser división 2.2.",
+          "category": "Clasificación",
+          "moduleId": 4,
+          "moduleTitle": "Gases comprimidos, licuados y tóxicos",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 4: Gases comprimidos, licuados y tóxicos. Enfócate en clasificación."
+        },
+        {
+          "text": "El cloro UN 1017 pertenece a la división:",
+          "options": [
+            "2.3 — gas tóxico",
+            "2.1 — inflamable",
+            "2.2 — inerte",
+            "6.1 — tóxico sólido"
+          ],
+          "correct": 0,
+          "explanation": "Cloro es gas tóxico por inhalación.",
+          "category": "Clasificación",
+          "moduleId": 4,
+          "moduleTitle": "Gases comprimidos, licuados y tóxicos",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 4: Gases comprimidos, licuados y tóxicos. Enfócate en clasificación."
+        },
+        {
+          "text": "El aire comprimido se clasifica como:",
+          "options": [
+            "2.2",
+            "2.1",
+            "2.3",
+            "1.4"
+          ],
+          "correct": 0,
+          "explanation": "No es inflamable ni tóxico en condiciones normales de transporte.",
+          "category": "Clasificación",
+          "moduleId": 4,
+          "moduleTitle": "Gases comprimidos, licuados y tóxicos",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 4: Gases comprimidos, licuados y tóxicos. Enfócate en clasificación."
+        }
+      ],
+      "moduleLabels": [
+        "Mod. 1",
+        "Mod. 2",
+        "Mod. 3",
+        "Mod. 4",
+        "Mod. 5",
+        "Mod. 6",
+        "Mod. 7",
+        "Mod. 8",
+        "Mod. 9",
+        "Mod. 10"
+      ],
+      "globalHelp": "<ul class=\"eval-help-list\">\n  <li>Activa la mecánica gamificada (<strong>Jackpot de categorías</strong>) para recibir cada reto.</li>\n  <li>Responde <strong>10 preguntas</strong> del módulo. Necesitas al menos <strong>60%</strong> de aciertos.</li>\n  <li>Usa el botón <strong>Ayuda</strong> en cada pregunta para saber qué repasar (no revela la respuesta).</li>\n  <li>Puedes <strong>reiniciar la evaluación</strong> desde esta barra, el panel lateral o el botón superior.</li>\n  <li>Al entrar aquí, el asistente de voz se pausa para no interferir con la evaluación.</li>\n</ul>",
+      "machineRules": {
+        "wheel": "Gira la ruleta para seleccionar la categoría del reto. Responde la pregunta antes de volver a girar.",
+        "dice": "Lanza el dado para recibir el siguiente reto del módulo. Cada lanzamiento activa una nueva pregunta.",
+        "cards": "Roba una carta del mazo de seguridad para descubrir el reto. Solo puedes robar una carta por ronda.",
+        "slot": "Tira la palanca del jackpot. Cuando los tres símbolos coincidan, se activará la pregunta del reto.",
+        "combined": "Casino SERVIAL: 1) Gira la ruleta para elegir módulo. 2) Roba la carta del reto. 3) Lanza el dado (5 o 6 suma bonificación). 4) Responde antes de continuar."
+      },
+      "categoryHints": {
+        "Marco legal, vehículo, documentos y obligaciones": "Repasa Modulo 1: Marco legal, vehículo, documentos y obligaciones.",
+        "SGA, ONU, HDS, etiquetas y segregación": "Repasa Modulo 2: SGA, ONU, HDS, etiquetas y segregación.",
+        "Divisiones 1.1 a 1.6, embalaje y emergencias": "Repasa Modulo 3: Divisiones 1.",
+        "Gases comprimidos, licuados y tóxicos": "Repasa Modulo 4: Gases comprimidos, licuados y tóxicos.",
+        "Punto de inflamación, cisternas, cargue": "Repasa Modulo 5: Punto de inflamación, cisternas, cargue.",
+        "Divisiones 4.1, 4.2 y 4.3": "Repasa Modulo 6: Divisiones 4.",
+        "Oxidantes, peróxidos, tóxicos e infecciosas": "Repasa Modulo 7: Oxidantes, peróxidos, tóxicos e infecciosas.",
+        "Radioprotección, ácidos, bases": "Repasa Modulo 8: Radioprotección, ácidos, bases.",
+        "MP varias, ambiente, operación integrada": "Repasa Modulo 9: MP varias, ambiente, operación integrada.",
+        "Protocolos, SCI, respuesta coordinada y cierre del curso": "Repasa Modulo 10: Protocolos, SCI, respuesta coordinada y cierre del curso."
+      },
+      "passPercent": 60,
+      "finalPassScore": 22,
+      "nextHref": "./clase22.html",
+      "nextLabel": "Continuar con Mod. 5"
+    },
+    "5": {
+      "type": "module",
+      "moduleId": 5,
+      "title": "Evaluación Mod. 5",
+      "mode": "wheel",
+      "modeLabel": "Ruleta 3D de categorías",
+      "goal": 10,
+      "questions": [
+        {
+          "text": "Clase 3 son:",
+          "options": [
+            "Liquidos inflamables",
+            "Solidos inflamables",
+            "Gases"
+          ],
+          "correct": 0,
+          "explanation": "Punto de inflamacion <= 60 C.",
+          "moduleId": 5,
+          "moduleTitle": "Punto de inflamación, cisternas, cargue",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 5: Punto de inflamación, cisternas, cargue. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Gasolina es ejemplo de:",
+          "options": [
+            "Clase 3 UN 1203",
+            "Clase 7",
+            "Clase 9 sola"
+          ],
+          "correct": 0,
+          "explanation": "Liquido inflamable.",
+          "moduleId": 5,
+          "moduleTitle": "Punto de inflamación, cisternas, cargue",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 5: Punto de inflamación, cisternas, cargue. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Riesgo estatico en liquidos exige:",
+          "options": [
+            "Puesta a tierra en trasvase",
+            "Velocidad maxima sin limite",
+            "Transporte sin tapa"
+          ],
+          "correct": 0,
+          "explanation": "Conductividad baja.",
+          "moduleId": 5,
+          "moduleTitle": "Punto de inflamación, cisternas, cargue",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 5: Punto de inflamación, cisternas, cargue. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "En cisternas se requiere espacio para:",
+          "options": [
+            "Dilatacion termica",
+            "Pasajeros",
+            "Alimentos"
+          ],
+          "correct": 0,
+          "explanation": "Seguridad termica.",
+          "moduleId": 5,
+          "moduleTitle": "Punto de inflamación, cisternas, cargue",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 5: Punto de inflamación, cisternas, cargue. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Derrame de hidrocarburo se contiene con:",
+          "options": [
+            "Absorbentes y evitar desagues",
+            "Agua a presion siempre",
+            "Mezclar con otros productos"
+          ],
+          "correct": 0,
+          "explanation": "Contencion.",
+          "moduleId": 5,
+          "moduleTitle": "Punto de inflamación, cisternas, cargue",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 5: Punto de inflamación, cisternas, cargue. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Durante descargue de gasolina siente olor fuerte y ve charco bajo manguera. Trabajador fuma a 5 metros.",
+          "options": [
+            "Pedir apagar cigarrillo, detener descargue y contener derrame",
+            "Acelerar descargue para terminar rapido",
+            "Lavar con agua al charco hacia desague"
+          ],
+          "correct": 0,
+          "explanation": "Correcto. Clase 3.",
+          "moduleId": 5,
+          "moduleTitle": "Punto de inflamación, cisternas, cargue",
+          "category": "Decisión en contexto",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 5: Punto de inflamación, cisternas, cargue. Enfócate en decisión en contexto."
+        },
+        {
+          "text": "Punto de inflamacion <= 60 C clasifica Clase 3.",
+          "options": [
+            "Verdadero",
+            "Falso"
+          ],
+          "correct": 0,
+          "explanation": "Criterio ONU.",
+          "moduleId": 5,
+          "moduleTitle": "Punto de inflamación, cisternas, cargue",
+          "category": "Verdadero o falso",
+          "questionType": "truefalse",
+          "hint": "Repasa Mod. 5: Punto de inflamación, cisternas, cargue. Enfócate en verificación operacional."
+        },
+        {
+          "text": "Trasvase requiere conexion a tierra.",
+          "options": [
+            "Verdadero",
+            "Falso"
+          ],
+          "correct": 0,
+          "explanation": "Estatica.",
+          "moduleId": 5,
+          "moduleTitle": "Punto de inflamación, cisternas, cargue",
+          "category": "Verdadero o falso",
+          "questionType": "truefalse",
+          "hint": "Repasa Mod. 5: Punto de inflamación, cisternas, cargue. Enfócate en verificación operacional."
+        },
+        {
+          "text": "Cisterna no necesita espacio de dilatacion.",
+          "options": [
+            "Verdadero",
+            "Falso"
+          ],
+          "correct": 1,
+          "explanation": "Seguridad termica.",
+          "moduleId": 5,
+          "moduleTitle": "Punto de inflamación, cisternas, cargue",
+          "category": "Verdadero o falso",
+          "questionType": "truefalse",
+          "hint": "Repasa Mod. 5: Punto de inflamación, cisternas, cargue. Enfócate en verificación operacional."
+        },
+        {
+          "text": "Gasolina es UN 1203.",
+          "options": [
+            "Verdadero",
+            "Falso"
+          ],
+          "correct": 0,
+          "explanation": "Ejemplo comun.",
+          "moduleId": 5,
+          "moduleTitle": "Punto de inflamación, cisternas, cargue",
+          "category": "Verdadero o falso",
+          "questionType": "truefalse",
+          "hint": "Repasa Mod. 5: Punto de inflamación, cisternas, cargue. Enfócate en verificación operacional."
+        }
+      ],
+      "moduleLabels": [
+        "Mod. 1",
+        "Mod. 2",
+        "Mod. 3",
+        "Mod. 4",
+        "Mod. 5",
+        "Mod. 6",
+        "Mod. 7",
+        "Mod. 8",
+        "Mod. 9",
+        "Mod. 10"
+      ],
+      "globalHelp": "<ul class=\"eval-help-list\">\n  <li>Activa la mecánica gamificada (<strong>Ruleta 3D de categorías</strong>) para recibir cada reto.</li>\n  <li>Responde <strong>10 preguntas</strong> del módulo. Necesitas al menos <strong>60%</strong> de aciertos.</li>\n  <li>Usa el botón <strong>Ayuda</strong> en cada pregunta para saber qué repasar (no revela la respuesta).</li>\n  <li>Puedes <strong>reiniciar la evaluación</strong> desde esta barra, el panel lateral o el botón superior.</li>\n  <li>Al entrar aquí, el asistente de voz se pausa para no interferir con la evaluación.</li>\n</ul>",
+      "machineRules": {
+        "wheel": "Gira la ruleta para seleccionar la categoría del reto. Responde la pregunta antes de volver a girar.",
+        "dice": "Lanza el dado para recibir el siguiente reto del módulo. Cada lanzamiento activa una nueva pregunta.",
+        "cards": "Roba una carta del mazo de seguridad para descubrir el reto. Solo puedes robar una carta por ronda.",
+        "slot": "Tira la palanca del jackpot. Cuando los tres símbolos coincidan, se activará la pregunta del reto.",
+        "combined": "Casino SERVIAL: 1) Gira la ruleta para elegir módulo. 2) Roba la carta del reto. 3) Lanza el dado (5 o 6 suma bonificación). 4) Responde antes de continuar."
+      },
+      "categoryHints": {
+        "Marco legal, vehículo, documentos y obligaciones": "Repasa Modulo 1: Marco legal, vehículo, documentos y obligaciones.",
+        "SGA, ONU, HDS, etiquetas y segregación": "Repasa Modulo 2: SGA, ONU, HDS, etiquetas y segregación.",
+        "Divisiones 1.1 a 1.6, embalaje y emergencias": "Repasa Modulo 3: Divisiones 1.",
+        "Gases comprimidos, licuados y tóxicos": "Repasa Modulo 4: Gases comprimidos, licuados y tóxicos.",
+        "Punto de inflamación, cisternas, cargue": "Repasa Modulo 5: Punto de inflamación, cisternas, cargue.",
+        "Divisiones 4.1, 4.2 y 4.3": "Repasa Modulo 6: Divisiones 4.",
+        "Oxidantes, peróxidos, tóxicos e infecciosas": "Repasa Modulo 7: Oxidantes, peróxidos, tóxicos e infecciosas.",
+        "Radioprotección, ácidos, bases": "Repasa Modulo 8: Radioprotección, ácidos, bases.",
+        "MP varias, ambiente, operación integrada": "Repasa Modulo 9: MP varias, ambiente, operación integrada.",
+        "Protocolos, SCI, respuesta coordinada y cierre del curso": "Repasa Modulo 10: Protocolos, SCI, respuesta coordinada y cierre del curso."
+      },
+      "passPercent": 60,
+      "finalPassScore": 22,
+      "nextHref": "./clase26.html",
+      "nextLabel": "Continuar con Mod. 6"
+    },
+    "6": {
+      "type": "module",
+      "moduleId": 6,
+      "title": "Evaluación Mod. 6",
+      "mode": "dice",
+      "modeLabel": "Dado 3D de retos",
+      "goal": 10,
+      "questions": [
+        {
+          "text": "Division 4.3 reacciona con:",
+          "options": [
+            "Agua liberando gases inflamables",
+            "Solo aire frio",
+            "Solo luz solar"
+          ],
+          "correct": 0,
+          "explanation": "Metales alcalinos.",
+          "moduleId": 6,
+          "moduleTitle": "Divisiones 4.1, 4.2 y 4.3",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 6: Divisiones 4.1, 4.2 y 4.3. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Carbón activado es ejemplo de:",
+          "options": [
+            "4.2 combustion espontanea",
+            "Clase 1",
+            "Clase 8"
+          ],
+          "correct": 0,
+          "explanation": "Calentamiento espontaneo.",
+          "moduleId": 6,
+          "moduleTitle": "Divisiones 4.1, 4.2 y 4.3",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 6: Divisiones 4.1, 4.2 y 4.3. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Fosforo rojo es division:",
+          "options": [
+            "4.1 solido inflamable",
+            "2.1",
+            "6.2"
+          ],
+          "correct": 0,
+          "explanation": "UN 1338.",
+          "moduleId": 6,
+          "moduleTitle": "Divisiones 4.1, 4.2 y 4.3",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 6: Divisiones 4.1, 4.2 y 4.3. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Ante derrame 4.3 evite:",
+          "options": [
+            "Usar agua sin consultar tarjeta",
+            "EPP y ventilacion",
+            "Alertar bomberos"
+          ],
+          "correct": 0,
+          "explanation": "Reaccion con agua.",
+          "moduleId": 6,
+          "moduleTitle": "Divisiones 4.1, 4.2 y 4.3",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 6: Divisiones 4.1, 4.2 y 4.3. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Clase 4 incluye:",
+          "options": [
+            "Tres divisiones 4.1 4.2 4.3",
+            "Solo liquidos",
+            "Solo gases"
+          ],
+          "correct": 0,
+          "explanation": "Solidos y reactivos.",
+          "moduleId": 6,
+          "moduleTitle": "Divisiones 4.1, 4.2 y 4.3",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 6: Divisiones 4.1, 4.2 y 4.3. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Lluvia ligera cae sobre pallet con sodio metalico (4.3) mal cubierto en patio de descargue.",
+          "options": [
+            "Cubrir con lona seca, aislar y consultar tarjeta antes de usar agua",
+            "Rociar abundante agua para apagar humo",
+            "Mover con pala de metal sin EPP"
+          ],
+          "correct": 0,
+          "explanation": "Correcto. Reactivo al agua.",
+          "moduleId": 6,
+          "moduleTitle": "Divisiones 4.1, 4.2 y 4.3",
+          "category": "Decisión en contexto",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 6: Divisiones 4.1, 4.2 y 4.3. Enfócate en decisión en contexto."
+        },
+        {
+          "text": "El fósforo rojo es ejemplo de división:",
+          "options": [
+            "4.1 — sólido inflamable",
+            "4.2 — combustión espontánea",
+            "4.3 — reactivo al agua",
+            "2.1 — gas inflamable"
+          ],
+          "correct": 0,
+          "explanation": "Sólidos inflamables corresponden a 4.1.",
+          "category": "Identificación",
+          "moduleId": 6,
+          "moduleTitle": "Divisiones 4.1, 4.2 y 4.3",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 6: Divisiones 4.1, 4.2 y 4.3. Enfócate en identificación."
+        },
+        {
+          "text": "El carbón activado puede presentar riesgo de:",
+          "options": [
+            "4.2 — combustión espontánea",
+            "7 — radiactivo",
+            "8 — corrosivo siempre",
+            "9 — sin peligro"
+          ],
+          "correct": 0,
+          "explanation": "Puede auto-calentarse y encenderse.",
+          "category": "Identificación",
+          "moduleId": 6,
+          "moduleTitle": "Divisiones 4.1, 4.2 y 4.3",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 6: Divisiones 4.1, 4.2 y 4.3. Enfócate en identificación."
+        },
+        {
+          "text": "El sodio metálico pertenece a la división:",
+          "options": [
+            "4.3 — reactivo al agua",
+            "4.1 — sólido inflamable",
+            "3 — líquido inflamable",
+            "2.2 — gas inerte"
+          ],
+          "correct": 0,
+          "explanation": "Libera hidrógeno inflamable al contacto con agua.",
+          "category": "Identificación",
+          "moduleId": 6,
+          "moduleTitle": "Divisiones 4.1, 4.2 y 4.3",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 6: Divisiones 4.1, 4.2 y 4.3. Enfócate en identificación."
+        },
+        {
+          "text": "¿Cuál afirmación es FALSA sobre la Clase 4?",
+          "options": [
+            "Incluye gases licuados de petróleo",
+            "Tiene divisiones 4.1, 4.2 y 4.3",
+            "Aplica a sólidos y reactivos",
+            "Requiere procedimientos específicos de emergencia"
+          ],
+          "correct": 0,
+          "explanation": "GLP y gases licuados pertenecen a Clase 2.",
+          "category": "Identificación",
+          "moduleId": 6,
+          "moduleTitle": "Divisiones 4.1, 4.2 y 4.3",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 6: Divisiones 4.1, 4.2 y 4.3. Enfócate en identificación."
+        }
+      ],
+      "moduleLabels": [
+        "Mod. 1",
+        "Mod. 2",
+        "Mod. 3",
+        "Mod. 4",
+        "Mod. 5",
+        "Mod. 6",
+        "Mod. 7",
+        "Mod. 8",
+        "Mod. 9",
+        "Mod. 10"
+      ],
+      "globalHelp": "<ul class=\"eval-help-list\">\n  <li>Activa la mecánica gamificada (<strong>Dado 3D de retos</strong>) para recibir cada reto.</li>\n  <li>Responde <strong>10 preguntas</strong> del módulo. Necesitas al menos <strong>60%</strong> de aciertos.</li>\n  <li>Usa el botón <strong>Ayuda</strong> en cada pregunta para saber qué repasar (no revela la respuesta).</li>\n  <li>Puedes <strong>reiniciar la evaluación</strong> desde esta barra, el panel lateral o el botón superior.</li>\n  <li>Al entrar aquí, el asistente de voz se pausa para no interferir con la evaluación.</li>\n</ul>",
+      "machineRules": {
+        "wheel": "Gira la ruleta para seleccionar la categoría del reto. Responde la pregunta antes de volver a girar.",
+        "dice": "Lanza el dado para recibir el siguiente reto del módulo. Cada lanzamiento activa una nueva pregunta.",
+        "cards": "Roba una carta del mazo de seguridad para descubrir el reto. Solo puedes robar una carta por ronda.",
+        "slot": "Tira la palanca del jackpot. Cuando los tres símbolos coincidan, se activará la pregunta del reto.",
+        "combined": "Casino SERVIAL: 1) Gira la ruleta para elegir módulo. 2) Roba la carta del reto. 3) Lanza el dado (5 o 6 suma bonificación). 4) Responde antes de continuar."
+      },
+      "categoryHints": {
+        "Marco legal, vehículo, documentos y obligaciones": "Repasa Modulo 1: Marco legal, vehículo, documentos y obligaciones.",
+        "SGA, ONU, HDS, etiquetas y segregación": "Repasa Modulo 2: SGA, ONU, HDS, etiquetas y segregación.",
+        "Divisiones 1.1 a 1.6, embalaje y emergencias": "Repasa Modulo 3: Divisiones 1.",
+        "Gases comprimidos, licuados y tóxicos": "Repasa Modulo 4: Gases comprimidos, licuados y tóxicos.",
+        "Punto de inflamación, cisternas, cargue": "Repasa Modulo 5: Punto de inflamación, cisternas, cargue.",
+        "Divisiones 4.1, 4.2 y 4.3": "Repasa Modulo 6: Divisiones 4.",
+        "Oxidantes, peróxidos, tóxicos e infecciosas": "Repasa Modulo 7: Oxidantes, peróxidos, tóxicos e infecciosas.",
+        "Radioprotección, ácidos, bases": "Repasa Modulo 8: Radioprotección, ácidos, bases.",
+        "MP varias, ambiente, operación integrada": "Repasa Modulo 9: MP varias, ambiente, operación integrada.",
+        "Protocolos, SCI, respuesta coordinada y cierre del curso": "Repasa Modulo 10: Protocolos, SCI, respuesta coordinada y cierre del curso."
+      },
+      "passPercent": 60,
+      "finalPassScore": 22,
+      "nextHref": "./clase30.html",
+      "nextLabel": "Continuar con Mod. 7"
+    },
+    "7": {
+      "type": "module",
+      "moduleId": 7,
+      "title": "Evaluación Mod. 7",
+      "mode": "cards",
+      "modeLabel": "Mazo de cartas de seguridad",
+      "goal": 10,
+      "questions": [
+        {
+          "text": "Nitrato amonico es Clase:",
+          "options": [
+            "5.1 comburente",
+            "3 inflamable",
+            "8 corrosivo"
+          ],
+          "correct": 0,
+          "explanation": "Oxidante.",
+          "moduleId": 7,
+          "moduleTitle": "Oxidantes, peróxidos, tóxicos e infecciosas",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 7: Oxidantes, peróxidos, tóxicos e infecciosas. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Peroxidos organicos son division:",
+          "options": [
+            "5.2",
+            "5.1 sola",
+            "6.2"
+          ],
+          "correct": 0,
+          "explanation": "Estructuras -O-O-.",
+          "moduleId": 7,
+          "moduleTitle": "Oxidantes, peróxidos, tóxicos e infecciosas",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 7: Oxidantes, peróxidos, tóxicos e infecciosas. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Plaguicidas suelen ser Clase:",
+          "options": [
+            "6.1 toxica",
+            "2.2",
+            "9 sola"
+          ],
+          "correct": 0,
+          "explanation": "Toxicidad aguda.",
+          "moduleId": 7,
+          "moduleTitle": "Oxidantes, peróxidos, tóxicos e infecciosas",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 7: Oxidantes, peróxidos, tóxicos e infecciosas. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Muestras diagnosticas patogenas:",
+          "options": [
+            "6.2 infecciosa",
+            "Clase 1",
+            "Clase 4"
+          ],
+          "correct": 0,
+          "explanation": "UN 3373.",
+          "moduleId": 7,
+          "moduleTitle": "Oxidantes, peróxidos, tóxicos e infecciosas",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 7: Oxidantes, peróxidos, tóxicos e infecciosas. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Comburentes deben segregarse de:",
+          "options": [
+            "Inflamables",
+            "Agua potable sola",
+            "Documentos"
+          ],
+          "correct": 0,
+          "explanation": "Incompatibilidad critica.",
+          "moduleId": 7,
+          "moduleTitle": "Oxidantes, peróxidos, tóxicos e infecciosas",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 7: Oxidantes, peróxidos, tóxicos e infecciosas. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Choque menor perfora bulto de peroxido organico (5.2) con olor a solvente. Temperatura ambiente alta.",
+          "options": [
+            "Acercarse a tapar con trapos",
+            "Evacuar, enfriar desde distancia y alertar bomberos hazmat",
+            "Mezclar con combustible para diluir"
+          ],
+          "correct": 1,
+          "explanation": "Correcto. Peroxido organico.",
+          "moduleId": 7,
+          "moduleTitle": "Oxidantes, peróxidos, tóxicos e infecciosas",
+          "category": "Decisión en contexto",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 7: Oxidantes, peróxidos, tóxicos e infecciosas. Enfócate en decisión en contexto."
+        },
+        {
+          "text": "El nitrato amónico se asocia principalmente con:",
+          "options": [
+            "5.1 — comburente",
+            "5.2 — peróxido orgánico",
+            "6.1 — tóxico",
+            "6.2 — infecciosa"
+          ],
+          "correct": 0,
+          "explanation": "Es un oxidante/comburente típico.",
+          "category": "Secuencia operativa",
+          "moduleId": 7,
+          "moduleTitle": "Oxidantes, peróxidos, tóxicos e infecciosas",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 7: Oxidantes, peróxidos, tóxicos e infecciosas. Enfócate en secuencia operativa."
+        },
+        {
+          "text": "Los peróxidos orgánicos corresponden a la división:",
+          "options": [
+            "5.2",
+            "5.1",
+            "6.2",
+            "4.1"
+          ],
+          "correct": 0,
+          "explanation": "Estructuras -O-O- sensibles a calor y fricción.",
+          "category": "Secuencia operativa",
+          "moduleId": 7,
+          "moduleTitle": "Oxidantes, peróxidos, tóxicos e infecciosas",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 7: Oxidantes, peróxidos, tóxicos e infecciosas. Enfócate en secuencia operativa."
+        },
+        {
+          "text": "Muchos plaguicidas se transportan como:",
+          "options": [
+            "6.1 — sustancia tóxica",
+            "2.2 — gas inerte",
+            "9 — sin clasificación",
+            "1.4 — pirotecnia"
+          ],
+          "correct": 0,
+          "explanation": "Toxicidad aguda los ubica en 6.1.",
+          "category": "Secuencia operativa",
+          "moduleId": 7,
+          "moduleTitle": "Oxidantes, peróxidos, tóxicos e infecciosas",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 7: Oxidantes, peróxidos, tóxicos e infecciosas. Enfócate en secuencia operativa."
+        },
+        {
+          "text": "Muestras diagnósticas con patógenos se clasifican como:",
+          "options": [
+            "6.2 — sustancia infecciosa",
+            "3 — inflamable",
+            "8 — corrosivo",
+            "2.1 — gas inflamable"
+          ],
+          "correct": 0,
+          "explanation": "Riesgo biológico — UN 3373 u otras asignaciones 6.2.",
+          "category": "Secuencia operativa",
+          "moduleId": 7,
+          "moduleTitle": "Oxidantes, peróxidos, tóxicos e infecciosas",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 7: Oxidantes, peróxidos, tóxicos e infecciosas. Enfócate en secuencia operativa."
+        }
+      ],
+      "moduleLabels": [
+        "Mod. 1",
+        "Mod. 2",
+        "Mod. 3",
+        "Mod. 4",
+        "Mod. 5",
+        "Mod. 6",
+        "Mod. 7",
+        "Mod. 8",
+        "Mod. 9",
+        "Mod. 10"
+      ],
+      "globalHelp": "<ul class=\"eval-help-list\">\n  <li>Activa la mecánica gamificada (<strong>Mazo de cartas de seguridad</strong>) para recibir cada reto.</li>\n  <li>Responde <strong>10 preguntas</strong> del módulo. Necesitas al menos <strong>60%</strong> de aciertos.</li>\n  <li>Usa el botón <strong>Ayuda</strong> en cada pregunta para saber qué repasar (no revela la respuesta).</li>\n  <li>Puedes <strong>reiniciar la evaluación</strong> desde esta barra, el panel lateral o el botón superior.</li>\n  <li>Al entrar aquí, el asistente de voz se pausa para no interferir con la evaluación.</li>\n</ul>",
+      "machineRules": {
+        "wheel": "Gira la ruleta para seleccionar la categoría del reto. Responde la pregunta antes de volver a girar.",
+        "dice": "Lanza el dado para recibir el siguiente reto del módulo. Cada lanzamiento activa una nueva pregunta.",
+        "cards": "Roba una carta del mazo de seguridad para descubrir el reto. Solo puedes robar una carta por ronda.",
+        "slot": "Tira la palanca del jackpot. Cuando los tres símbolos coincidan, se activará la pregunta del reto.",
+        "combined": "Casino SERVIAL: 1) Gira la ruleta para elegir módulo. 2) Roba la carta del reto. 3) Lanza el dado (5 o 6 suma bonificación). 4) Responde antes de continuar."
+      },
+      "categoryHints": {
+        "Marco legal, vehículo, documentos y obligaciones": "Repasa Modulo 1: Marco legal, vehículo, documentos y obligaciones.",
+        "SGA, ONU, HDS, etiquetas y segregación": "Repasa Modulo 2: SGA, ONU, HDS, etiquetas y segregación.",
+        "Divisiones 1.1 a 1.6, embalaje y emergencias": "Repasa Modulo 3: Divisiones 1.",
+        "Gases comprimidos, licuados y tóxicos": "Repasa Modulo 4: Gases comprimidos, licuados y tóxicos.",
+        "Punto de inflamación, cisternas, cargue": "Repasa Modulo 5: Punto de inflamación, cisternas, cargue.",
+        "Divisiones 4.1, 4.2 y 4.3": "Repasa Modulo 6: Divisiones 4.",
+        "Oxidantes, peróxidos, tóxicos e infecciosas": "Repasa Modulo 7: Oxidantes, peróxidos, tóxicos e infecciosas.",
+        "Radioprotección, ácidos, bases": "Repasa Modulo 8: Radioprotección, ácidos, bases.",
+        "MP varias, ambiente, operación integrada": "Repasa Modulo 9: MP varias, ambiente, operación integrada.",
+        "Protocolos, SCI, respuesta coordinada y cierre del curso": "Repasa Modulo 10: Protocolos, SCI, respuesta coordinada y cierre del curso."
+      },
+      "passPercent": 60,
+      "finalPassScore": 22,
+      "nextHref": "./clase35.html",
+      "nextLabel": "Continuar con Mod. 8"
+    },
+    "8": {
+      "type": "module",
+      "moduleId": 8,
+      "title": "Evaluación Mod. 8",
+      "mode": "slot",
+      "modeLabel": "Jackpot de categorías",
+      "goal": 10,
+      "questions": [
+        {
+          "text": "Materiales radiactivos son Clase:",
+          "options": [
+            "7",
+            "8",
+            "9"
+          ],
+          "correct": 0,
+          "explanation": "Radionuclidos.",
+          "moduleId": 8,
+          "moduleTitle": "Radioprotección, ácidos, bases",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 8: Radioprotección, ácidos, bases. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Acido sulfurico es Clase:",
+          "options": [
+            "8 corrosivo",
+            "3",
+            "2.1"
+          ],
+          "correct": 0,
+          "explanation": "UN 1830.",
+          "moduleId": 8,
+          "moduleTitle": "Radioprotección, ácidos, bases",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 8: Radioprotección, ácidos, bases. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Transporte radiactivo puede requerir:",
+          "options": [
+            "Carné de proteccion radiologica",
+            "Solo licencia B1",
+            "Ningun documento extra"
+          ],
+          "correct": 0,
+          "explanation": "Clase 7.",
+          "moduleId": 8,
+          "moduleTitle": "Radioprotección, ácidos, bases",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 8: Radioprotección, ácidos, bases. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Exposicion a corrosivo en piel:",
+          "options": [
+            "Lavado abundante con agua",
+            "Neutralizar sin EPP",
+            "Ignorar si no hay dolor"
+          ],
+          "correct": 0,
+          "explanation": "Primeros auxilios.",
+          "moduleId": 8,
+          "moduleTitle": "Radioprotección, ácidos, bases",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 8: Radioprotección, ácidos, bases. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Acidos fuertes con cianuros generan:",
+          "options": [
+            "Gas cianhídrico toxico",
+            "Solo vapor de agua",
+            "Solo espuma"
+          ],
+          "correct": 0,
+          "explanation": "Incompatibilidad mortal.",
+          "moduleId": 8,
+          "moduleTitle": "Radioprotección, ácidos, bases",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 8: Radioprotección, ácidos, bases. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Derrame de acido sulfurico (8) sobre asfalto. Conductor sin guantes intenta detenerlo con arena.",
+          "options": [
+            "Usar EPP quimico, contener sin mezclar y neutralizar solo si HDS lo indica",
+            "Neutralizar con cianuro de sodio cercano",
+            "Ignorar si no hay llamas"
+          ],
+          "correct": 0,
+          "explanation": "Correcto. Corrosivo.",
+          "moduleId": 8,
+          "moduleTitle": "Radioprotección, ácidos, bases",
+          "category": "Decisión en contexto",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 8: Radioprotección, ácidos, bases. Enfócate en decisión en contexto."
+        },
+        {
+          "text": "Clase 7 requiere control de dosis y blindaje.",
+          "options": [
+            "Verdadero",
+            "Falso"
+          ],
+          "correct": 0,
+          "explanation": "Radioproteccion.",
+          "moduleId": 8,
+          "moduleTitle": "Radioprotección, ácidos, bases",
+          "category": "Verdadero o falso",
+          "questionType": "truefalse",
+          "hint": "Repasa Mod. 8: Radioprotección, ácidos, bases. Enfócate en verificación operacional."
+        },
+        {
+          "text": "Acido y base fuerte pueden reaccionar violentamente.",
+          "options": [
+            "Verdadero",
+            "Falso"
+          ],
+          "correct": 0,
+          "explanation": "Incompatibilidad.",
+          "moduleId": 8,
+          "moduleTitle": "Radioprotección, ácidos, bases",
+          "category": "Verdadero o falso",
+          "questionType": "truefalse",
+          "hint": "Repasa Mod. 8: Radioprotección, ácidos, bases. Enfócate en verificación operacional."
+        },
+        {
+          "text": "Corrosivos no dañan metales del vehiculo.",
+          "options": [
+            "Verdadero",
+            "Falso"
+          ],
+          "correct": 1,
+          "explanation": "Ataque quimico.",
+          "moduleId": 8,
+          "moduleTitle": "Radioprotección, ácidos, bases",
+          "category": "Verdadero o falso",
+          "questionType": "truefalse",
+          "hint": "Repasa Mod. 8: Radioprotección, ácidos, bases. Enfócate en verificación operacional."
+        },
+        {
+          "text": "Cesio-137 es material radiactivo.",
+          "options": [
+            "Verdadero",
+            "Falso"
+          ],
+          "correct": 0,
+          "explanation": "Clase 7.",
+          "moduleId": 8,
+          "moduleTitle": "Radioprotección, ácidos, bases",
+          "category": "Verdadero o falso",
+          "questionType": "truefalse",
+          "hint": "Repasa Mod. 8: Radioprotección, ácidos, bases. Enfócate en verificación operacional."
+        }
+      ],
+      "moduleLabels": [
+        "Mod. 1",
+        "Mod. 2",
+        "Mod. 3",
+        "Mod. 4",
+        "Mod. 5",
+        "Mod. 6",
+        "Mod. 7",
+        "Mod. 8",
+        "Mod. 9",
+        "Mod. 10"
+      ],
+      "globalHelp": "<ul class=\"eval-help-list\">\n  <li>Activa la mecánica gamificada (<strong>Jackpot de categorías</strong>) para recibir cada reto.</li>\n  <li>Responde <strong>10 preguntas</strong> del módulo. Necesitas al menos <strong>60%</strong> de aciertos.</li>\n  <li>Usa el botón <strong>Ayuda</strong> en cada pregunta para saber qué repasar (no revela la respuesta).</li>\n  <li>Puedes <strong>reiniciar la evaluación</strong> desde esta barra, el panel lateral o el botón superior.</li>\n  <li>Al entrar aquí, el asistente de voz se pausa para no interferir con la evaluación.</li>\n</ul>",
+      "machineRules": {
+        "wheel": "Gira la ruleta para seleccionar la categoría del reto. Responde la pregunta antes de volver a girar.",
+        "dice": "Lanza el dado para recibir el siguiente reto del módulo. Cada lanzamiento activa una nueva pregunta.",
+        "cards": "Roba una carta del mazo de seguridad para descubrir el reto. Solo puedes robar una carta por ronda.",
+        "slot": "Tira la palanca del jackpot. Cuando los tres símbolos coincidan, se activará la pregunta del reto.",
+        "combined": "Casino SERVIAL: 1) Gira la ruleta para elegir módulo. 2) Roba la carta del reto. 3) Lanza el dado (5 o 6 suma bonificación). 4) Responde antes de continuar."
+      },
+      "categoryHints": {
+        "Marco legal, vehículo, documentos y obligaciones": "Repasa Modulo 1: Marco legal, vehículo, documentos y obligaciones.",
+        "SGA, ONU, HDS, etiquetas y segregación": "Repasa Modulo 2: SGA, ONU, HDS, etiquetas y segregación.",
+        "Divisiones 1.1 a 1.6, embalaje y emergencias": "Repasa Modulo 3: Divisiones 1.",
+        "Gases comprimidos, licuados y tóxicos": "Repasa Modulo 4: Gases comprimidos, licuados y tóxicos.",
+        "Punto de inflamación, cisternas, cargue": "Repasa Modulo 5: Punto de inflamación, cisternas, cargue.",
+        "Divisiones 4.1, 4.2 y 4.3": "Repasa Modulo 6: Divisiones 4.",
+        "Oxidantes, peróxidos, tóxicos e infecciosas": "Repasa Modulo 7: Oxidantes, peróxidos, tóxicos e infecciosas.",
+        "Radioprotección, ácidos, bases": "Repasa Modulo 8: Radioprotección, ácidos, bases.",
+        "MP varias, ambiente, operación integrada": "Repasa Modulo 9: MP varias, ambiente, operación integrada.",
+        "Protocolos, SCI, respuesta coordinada y cierre del curso": "Repasa Modulo 10: Protocolos, SCI, respuesta coordinada y cierre del curso."
+      },
+      "passPercent": 60,
+      "finalPassScore": 22,
+      "nextHref": "./clase40.html",
+      "nextLabel": "Continuar con Mod. 9"
+    },
+    "9": {
+      "type": "module",
+      "moduleId": 9,
+      "title": "Evaluación Mod. 9",
+      "mode": "wheel",
+      "modeLabel": "Ruleta 3D de categorías",
+      "goal": 10,
+      "questions": [
+        {
+          "text": "Clase 9 incluye:",
+          "options": [
+            "Mercancias peligrosas varias",
+            "Solo explosivos",
+            "Solo gases"
+          ],
+          "correct": 0,
+          "explanation": "Asbesto, pilas litio, etc.",
+          "moduleId": 9,
+          "moduleTitle": "MP varias, ambiente, operación integrada",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 9: MP varias, ambiente, operación integrada. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Las pilas de litio en transporte son:",
+          "options": [
+            "Clase 9",
+            "Clase 1",
+            "Clase 7"
+          ],
+          "correct": 0,
+          "explanation": "Mercancias varias.",
+          "moduleId": 9,
+          "moduleTitle": "MP varias, ambiente, operación integrada",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 9: MP varias, ambiente, operación integrada. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "El asbesto en transporte se clasifica:",
+          "options": [
+            "Clase 9 UN 2212",
+            "Clase 3",
+            "Clase 2.1"
+          ],
+          "correct": 0,
+          "explanation": "MP varias.",
+          "moduleId": 9,
+          "moduleTitle": "MP varias, ambiente, operación integrada",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 9: MP varias, ambiente, operación integrada. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Clase 9 puede requerir:",
+          "options": [
+            "Etiquetado especifico segun NTC",
+            "Sin documentacion",
+            "Sin rotulado"
+          ],
+          "correct": 0,
+          "explanation": "Normativa ONU.",
+          "moduleId": 9,
+          "moduleTitle": "MP varias, ambiente, operación integrada",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 9: MP varias, ambiente, operación integrada. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Mercancias varias incluyen sustancias:",
+          "options": [
+            "Peligrosas en transporte pero fuera de otras clases",
+            "Solo alimentos",
+            "Solo documentos"
+          ],
+          "correct": 0,
+          "explanation": "Definicion Clase 9.",
+          "moduleId": 9,
+          "moduleTitle": "MP varias, ambiente, operación integrada",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 9: MP varias, ambiente, operación integrada. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Debe transportar contenedor con pilas de litio (Clase 9) junto a solventes Clase 3. El cliente insiste en maximizar espacio sin segregacion.",
+          "options": [
+            "Acepta porque ambos son MP",
+            "Consulta tablas de segregacion y separa segun NTC",
+            "Solo cubre con lona"
+          ],
+          "correct": 1,
+          "explanation": "Correcto. Clase 9 con inflamables.",
+          "moduleId": 9,
+          "moduleTitle": "MP varias, ambiente, operación integrada",
+          "category": "Decisión en contexto",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 9: MP varias, ambiente, operación integrada. Enfócate en decisión en contexto."
+        },
+        {
+          "text": "Incluye sustancias peligrosas no cubiertas por otras clases.",
+          "options": [
+            "Verdadero",
+            "Falso"
+          ],
+          "correct": 0,
+          "explanation": "Definicion ONU.",
+          "moduleId": 9,
+          "moduleTitle": "MP varias, ambiente, operación integrada",
+          "category": "Verdadero o falso",
+          "questionType": "truefalse",
+          "hint": "Repasa Mod. 9: MP varias, ambiente, operación integrada. Enfócate en verificación operacional."
+        },
+        {
+          "text": "Pilas de litio pueden ser Clase 9.",
+          "options": [
+            "Verdadero",
+            "Falso"
+          ],
+          "correct": 0,
+          "explanation": "Riesgo termico.",
+          "moduleId": 9,
+          "moduleTitle": "MP varias, ambiente, operación integrada",
+          "category": "Verdadero o falso",
+          "questionType": "truefalse",
+          "hint": "Repasa Mod. 9: MP varias, ambiente, operación integrada. Enfócate en verificación operacional."
+        },
+        {
+          "text": "No requiere etiquetado.",
+          "options": [
+            "Verdadero",
+            "Falso"
+          ],
+          "correct": 1,
+          "explanation": "SGA y ONU aplican.",
+          "moduleId": 9,
+          "moduleTitle": "MP varias, ambiente, operación integrada",
+          "category": "Verdadero o falso",
+          "questionType": "truefalse",
+          "hint": "Repasa Mod. 9: MP varias, ambiente, operación integrada. Enfócate en verificación operacional."
+        },
+        {
+          "text": "Asbesto es UN 2212.",
+          "options": [
+            "Verdadero",
+            "Falso"
+          ],
+          "correct": 0,
+          "explanation": "Ejemplo comun.",
+          "moduleId": 9,
+          "moduleTitle": "MP varias, ambiente, operación integrada",
+          "category": "Verdadero o falso",
+          "questionType": "truefalse",
+          "hint": "Repasa Mod. 9: MP varias, ambiente, operación integrada. Enfócate en verificación operacional."
+        }
+      ],
+      "moduleLabels": [
+        "Mod. 1",
+        "Mod. 2",
+        "Mod. 3",
+        "Mod. 4",
+        "Mod. 5",
+        "Mod. 6",
+        "Mod. 7",
+        "Mod. 8",
+        "Mod. 9",
+        "Mod. 10"
+      ],
+      "globalHelp": "<ul class=\"eval-help-list\">\n  <li>Activa la mecánica gamificada (<strong>Ruleta 3D de categorías</strong>) para recibir cada reto.</li>\n  <li>Responde <strong>10 preguntas</strong> del módulo. Necesitas al menos <strong>60%</strong> de aciertos.</li>\n  <li>Usa el botón <strong>Ayuda</strong> en cada pregunta para saber qué repasar (no revela la respuesta).</li>\n  <li>Puedes <strong>reiniciar la evaluación</strong> desde esta barra, el panel lateral o el botón superior.</li>\n  <li>Al entrar aquí, el asistente de voz se pausa para no interferir con la evaluación.</li>\n</ul>",
+      "machineRules": {
+        "wheel": "Gira la ruleta para seleccionar la categoría del reto. Responde la pregunta antes de volver a girar.",
+        "dice": "Lanza el dado para recibir el siguiente reto del módulo. Cada lanzamiento activa una nueva pregunta.",
+        "cards": "Roba una carta del mazo de seguridad para descubrir el reto. Solo puedes robar una carta por ronda.",
+        "slot": "Tira la palanca del jackpot. Cuando los tres símbolos coincidan, se activará la pregunta del reto.",
+        "combined": "Casino SERVIAL: 1) Gira la ruleta para elegir módulo. 2) Roba la carta del reto. 3) Lanza el dado (5 o 6 suma bonificación). 4) Responde antes de continuar."
+      },
+      "categoryHints": {
+        "Marco legal, vehículo, documentos y obligaciones": "Repasa Modulo 1: Marco legal, vehículo, documentos y obligaciones.",
+        "SGA, ONU, HDS, etiquetas y segregación": "Repasa Modulo 2: SGA, ONU, HDS, etiquetas y segregación.",
+        "Divisiones 1.1 a 1.6, embalaje y emergencias": "Repasa Modulo 3: Divisiones 1.",
+        "Gases comprimidos, licuados y tóxicos": "Repasa Modulo 4: Gases comprimidos, licuados y tóxicos.",
+        "Punto de inflamación, cisternas, cargue": "Repasa Modulo 5: Punto de inflamación, cisternas, cargue.",
+        "Divisiones 4.1, 4.2 y 4.3": "Repasa Modulo 6: Divisiones 4.",
+        "Oxidantes, peróxidos, tóxicos e infecciosas": "Repasa Modulo 7: Oxidantes, peróxidos, tóxicos e infecciosas.",
+        "Radioprotección, ácidos, bases": "Repasa Modulo 8: Radioprotección, ácidos, bases.",
+        "MP varias, ambiente, operación integrada": "Repasa Modulo 9: MP varias, ambiente, operación integrada.",
+        "Protocolos, SCI, respuesta coordinada y cierre del curso": "Repasa Modulo 10: Protocolos, SCI, respuesta coordinada y cierre del curso."
+      },
+      "passPercent": 60,
+      "finalPassScore": 22,
+      "nextHref": "./clase43.html",
+      "nextLabel": "Continuar con Mod. 10"
+    },
+    "10": {
+      "type": "module",
+      "moduleId": 10,
+      "title": "Evaluación Mod. 10",
+      "mode": "dice",
+      "modeLabel": "Dado 3D de retos",
+      "goal": 10,
+      "questions": [
+        {
+          "text": "Primer paso en emergencia quimica:",
+          "options": [
+            "Identificar sustancia y asegurar zona",
+            "Recoger producto sin EPP",
+            "Continuar conduciendo"
+          ],
+          "correct": 0,
+          "explanation": "Atencion inicial.",
+          "moduleId": 10,
+          "moduleTitle": "Protocolos, SCI, respuesta coordinada y cierre del curso",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 10: Protocolos, SCI, respuesta coordinada y cierre del curso. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Un centro autorizado de informacion para emergencias quimicas asesora en:",
+          "options": [
+            "Emergencias quimicas",
+            "Solo multas de transito",
+            "Solo SOAT"
+          ],
+          "correct": 0,
+          "explanation": "Apoyo especializado para incidentes quimicos.",
+          "moduleId": 10,
+          "moduleTitle": "Protocolos, SCI, respuesta coordinada y cierre del curso",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 10: Protocolos, SCI, respuesta coordinada y cierre del curso. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "El SCI establece:",
+          "options": [
+            "Mando y control unificado",
+            "Solo ventas de extintores",
+            "Solo revision mecanica"
+          ],
+          "correct": 0,
+          "explanation": "Sistema Comando de Incidentes.",
+          "moduleId": 10,
+          "moduleTitle": "Protocolos, SCI, respuesta coordinada y cierre del curso",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 10: Protocolos, SCI, respuesta coordinada y cierre del curso. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Ante derrame en carretera debe:",
+          "options": [
+            "Acordonar, identificar y notificar",
+            "Ignorar si no hay llamas",
+            "Mezclar productos para diluir"
+          ],
+          "correct": 0,
+          "explanation": "Protocolo de emergencia.",
+          "moduleId": 10,
+          "moduleTitle": "Protocolos, SCI, respuesta coordinada y cierre del curso",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 10: Protocolos, SCI, respuesta coordinada y cierre del curso. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Para certificarse el curso basico requiere:",
+          "options": [
+            "60 horas y evaluaciones aprobadas",
+            "Solo 2 horas",
+            "Solo asistir sin evaluar"
+          ],
+          "correct": 0,
+          "explanation": "Resolucion 15177.",
+          "moduleId": 10,
+          "moduleTitle": "Protocolos, SCI, respuesta coordinada y cierre del curso",
+          "category": "Conocimiento técnico",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 10: Protocolos, SCI, respuesta coordinada y cierre del curso. Enfócate en conocimiento técnico."
+        },
+        {
+          "text": "Accidente en tunel: fuga desconocida, dos personas con dificultad respiratoria. Usted conduce MP.",
+          "options": [
+            "Identificar carga con tarjeta/HDS, acordonar y activar el SCI y los centros autorizados",
+            "Arrastrar victimas sin proteccion",
+            "Continuar sin reportar para evitar multa"
+          ],
+          "correct": 0,
+          "explanation": "Correcto. Emergencia integrada.",
+          "moduleId": 10,
+          "moduleTitle": "Protocolos, SCI, respuesta coordinada y cierre del curso",
+          "category": "Decisión en contexto",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 10: Protocolos, SCI, respuesta coordinada y cierre del curso. Enfócate en decisión en contexto."
+        },
+        {
+          "text": "Ante una emergencia química en carretera, el primer paso es:",
+          "options": [
+            "Identificar la sustancia y evaluar la escena",
+            "Recoger el producto sin EPP",
+            "Continuar conduciendo",
+            "Mezclar productos para diluir"
+          ],
+          "correct": 0,
+          "explanation": "Sin identificación no hay respuesta segura.",
+          "category": "Identificación",
+          "moduleId": 10,
+          "moduleTitle": "Protocolos, SCI, respuesta coordinada y cierre del curso",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 10: Protocolos, SCI, respuesta coordinada y cierre del curso. Enfócate en identificación."
+        },
+        {
+          "text": "Después de identificar el riesgo, se debe:",
+          "options": [
+            "Asegurar la zona y alertar",
+            "Abrir envases dañados",
+            "Ocultar el número ONU",
+            "Ignorar si no hay llamas"
+          ],
+          "correct": 0,
+          "explanation": "Protección de personas y control del área.",
+          "category": "Identificación",
+          "moduleId": 10,
+          "moduleTitle": "Protocolos, SCI, respuesta coordinada y cierre del curso",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 10: Protocolos, SCI, respuesta coordinada y cierre del curso. Enfócate en identificación."
+        },
+        {
+          "text": "¿Qué acción corresponde al escalamiento formal?",
+          "options": [
+            "Notificar autoridades y centros especializados",
+            "Publicar en redes sin avisar a bomberos",
+            "Esperar fin de turno",
+            "Retirarse sin dejar señalización"
+          ],
+          "correct": 0,
+          "explanation": "Activar SCI y apoyo técnico autorizado.",
+          "category": "Identificación",
+          "moduleId": 10,
+          "moduleTitle": "Protocolos, SCI, respuesta coordinada y cierre del curso",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 10: Protocolos, SCI, respuesta coordinada y cierre del curso. Enfócate en identificación."
+        },
+        {
+          "text": "¿Cuál actuación es INCORRECTA en emergencia química?",
+          "options": [
+            "Ocultar el número ONU a los respondedores",
+            "Consultar tarjeta/HDS",
+            "Aplicar primeros auxilios según HDS",
+            "Acordonar el área"
+          ],
+          "correct": 0,
+          "explanation": "El número ONU es información vital para la respuesta.",
+          "category": "Identificación",
+          "moduleId": 10,
+          "moduleTitle": "Protocolos, SCI, respuesta coordinada y cierre del curso",
+          "questionType": "multiple",
+          "hint": "Repasa Mod. 10: Protocolos, SCI, respuesta coordinada y cierre del curso. Enfócate en identificación."
+        }
+      ],
+      "moduleLabels": [
+        "Mod. 1",
+        "Mod. 2",
+        "Mod. 3",
+        "Mod. 4",
+        "Mod. 5",
+        "Mod. 6",
+        "Mod. 7",
+        "Mod. 8",
+        "Mod. 9",
+        "Mod. 10"
+      ],
+      "globalHelp": "<ul class=\"eval-help-list\">\n  <li>Activa la mecánica gamificada (<strong>Dado 3D de retos</strong>) para recibir cada reto.</li>\n  <li>Responde <strong>10 preguntas</strong> del módulo. Necesitas al menos <strong>60%</strong> de aciertos.</li>\n  <li>Usa el botón <strong>Ayuda</strong> en cada pregunta para saber qué repasar (no revela la respuesta).</li>\n  <li>Puedes <strong>reiniciar la evaluación</strong> desde esta barra, el panel lateral o el botón superior.</li>\n  <li>Al entrar aquí, el asistente de voz se pausa para no interferir con la evaluación.</li>\n</ul>",
+      "machineRules": {
+        "wheel": "Gira la ruleta para seleccionar la categoría del reto. Responde la pregunta antes de volver a girar.",
+        "dice": "Lanza el dado para recibir el siguiente reto del módulo. Cada lanzamiento activa una nueva pregunta.",
+        "cards": "Roba una carta del mazo de seguridad para descubrir el reto. Solo puedes robar una carta por ronda.",
+        "slot": "Tira la palanca del jackpot. Cuando los tres símbolos coincidan, se activará la pregunta del reto.",
+        "combined": "Casino SERVIAL: 1) Gira la ruleta para elegir módulo. 2) Roba la carta del reto. 3) Lanza el dado (5 o 6 suma bonificación). 4) Responde antes de continuar."
+      },
+      "categoryHints": {
+        "Marco legal, vehículo, documentos y obligaciones": "Repasa Modulo 1: Marco legal, vehículo, documentos y obligaciones.",
+        "SGA, ONU, HDS, etiquetas y segregación": "Repasa Modulo 2: SGA, ONU, HDS, etiquetas y segregación.",
+        "Divisiones 1.1 a 1.6, embalaje y emergencias": "Repasa Modulo 3: Divisiones 1.",
+        "Gases comprimidos, licuados y tóxicos": "Repasa Modulo 4: Gases comprimidos, licuados y tóxicos.",
+        "Punto de inflamación, cisternas, cargue": "Repasa Modulo 5: Punto de inflamación, cisternas, cargue.",
+        "Divisiones 4.1, 4.2 y 4.3": "Repasa Modulo 6: Divisiones 4.",
+        "Oxidantes, peróxidos, tóxicos e infecciosas": "Repasa Modulo 7: Oxidantes, peróxidos, tóxicos e infecciosas.",
+        "Radioprotección, ácidos, bases": "Repasa Modulo 8: Radioprotección, ácidos, bases.",
+        "MP varias, ambiente, operación integrada": "Repasa Modulo 9: MP varias, ambiente, operación integrada.",
+        "Protocolos, SCI, respuesta coordinada y cierre del curso": "Repasa Modulo 10: Protocolos, SCI, respuesta coordinada y cierre del curso."
+      },
+      "passPercent": 60,
+      "finalPassScore": 22,
+      "nextHref": "./evaluacion-final.html",
+      "nextLabel": "Presentar evaluación final"
+    }
+  },
+  "finalEval": {
+    "type": "final",
+    "moduleId": null,
+    "title": "Evaluación final integral",
+    "mode": "combined",
+    "modeLabel": "Casino completo SERVIAL",
+    "goal": 15,
+    "questions": [
+      {
+        "text": "El Decreto 1079 de 2015 regula el transporte terrestre de:",
+        "options": [
+          "Solo pasajeros",
+          "Mercancias peligrosas por carretera",
+          "Solo carga general sin riesgo"
+        ],
+        "correct": 1,
+        "explanation": "Marco normativo colombiano.",
+        "moduleId": 1,
+        "moduleTitle": "Marco legal, vehículo, documentos y obligaciones",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 1: Marco legal, vehículo, documentos y obligaciones. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "El manifiesto de carga debe ser portado por:",
+        "options": [
+          "Solo el remitente",
+          "El conductor durante todo el recorrido",
+          "Solo la empresa en oficina"
+        ],
+        "correct": 1,
+        "explanation": "Documento a bordo.",
+        "moduleId": 1,
+        "moduleTitle": "Marco legal, vehículo, documentos y obligaciones",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 1: Marco legal, vehículo, documentos y obligaciones. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "La NTC 1692 trata sobre:",
+        "options": [
+          "Solo licencias de conduccion",
+          "Transporte de mercancias peligrosas",
+          "Solo SOAT"
+        ],
+        "correct": 1,
+        "explanation": "Norma tecnica clave.",
+        "moduleId": 1,
+        "moduleTitle": "Marco legal, vehículo, documentos y obligaciones",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 1: Marco legal, vehículo, documentos y obligaciones. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Antes de iniciar el viaje el conductor debe:",
+        "options": [
+          "Inspeccionar el vehiculo",
+          "Omitir revision si va tarde",
+          "Transportar personas en compartimento de carga"
+        ],
+        "correct": 0,
+        "explanation": "Inspeccion previa obligatoria.",
+        "moduleId": 1,
+        "moduleTitle": "Marco legal, vehículo, documentos y obligaciones",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 1: Marco legal, vehículo, documentos y obligaciones. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Prohibicion de transporte mixto incluye:",
+        "options": [
+          "Personas, animales o alimentos con MP",
+          "Solo animales",
+          "Solo documentos"
+        ],
+        "correct": 0,
+        "explanation": "Decreto 1079.",
+        "moduleId": 1,
+        "moduleTitle": "Marco legal, vehículo, documentos y obligaciones",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 1: Marco legal, vehículo, documentos y obligaciones. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Antes de salir con carga peligrosa el conductor nota un extintor vencido y un rotulo UN borroso. Que hace?",
+        "options": [
+          "Sale igual para no retrasar la carga",
+          "Reporta, corrige extintor y rotulado antes de operar",
+          "Oculta el rotulo con cinta"
+        ],
+        "correct": 1,
+        "explanation": "Correcto. Vehiculo en condiciones seguras.",
+        "moduleId": 1,
+        "moduleTitle": "Marco legal, vehículo, documentos y obligaciones",
+        "category": "Decisión en contexto",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 1: Marco legal, vehículo, documentos y obligaciones. Enfócate en decisión en contexto."
+      },
+      {
+        "text": "Según el procedimiento del módulo, ¿qué documento debe revisarse primero a bordo?",
+        "options": [
+          "Manifiesto de carga",
+          "Tarjeta de emergencia",
+          "HDS del producto",
+          "Licencia MP y SOAT"
+        ],
+        "correct": 0,
+        "explanation": "El manifiesto de carga es el primer documento clave del viaje.",
+        "category": "Secuencia operativa",
+        "moduleId": 1,
+        "moduleTitle": "Marco legal, vehículo, documentos y obligaciones",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 1: Marco legal, vehículo, documentos y obligaciones. Enfócate en secuencia operativa."
+      },
+      {
+        "text": "Después del manifiesto, el conductor debe contar con:",
+        "options": [
+          "Tarjeta de emergencia",
+          "Solo la licencia de conducción B1",
+          "Factura comercial del remitente",
+          "Certificado médico general"
+        ],
+        "correct": 0,
+        "explanation": "La tarjeta de emergencia complementa la información de la carga.",
+        "category": "Secuencia operativa",
+        "moduleId": 1,
+        "moduleTitle": "Marco legal, vehículo, documentos y obligaciones",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 1: Marco legal, vehículo, documentos y obligaciones. Enfócate en secuencia operativa."
+      },
+      {
+        "text": "La HDS del producto a bordo sirve principalmente para:",
+        "options": [
+          "Conocer peligros, EPP y medidas de emergencia",
+          "Calcular peajes en carretera",
+          "Registrar horas extras del conductor",
+          "Sustituir el SOAT"
+        ],
+        "correct": 0,
+        "explanation": "La HDS orienta manipulación y respuesta ante incidentes.",
+        "category": "Secuencia operativa",
+        "moduleId": 1,
+        "moduleTitle": "Marco legal, vehículo, documentos y obligaciones",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 1: Marco legal, vehículo, documentos y obligaciones. Enfócate en secuencia operativa."
+      },
+      {
+        "text": "Antes de operar, el conductor debe portar vigentes:",
+        "options": [
+          "Licencia de mercancías peligrosas y SOAT",
+          "Solo cédula de ciudadanía",
+          "Solo tarjeta de propiedad",
+          "Ningún documento si va en ruta corta"
+        ],
+        "correct": 0,
+        "explanation": "Licencia MP y SOAT son requisitos legales del viaje.",
+        "category": "Secuencia operativa",
+        "moduleId": 1,
+        "moduleTitle": "Marco legal, vehículo, documentos y obligaciones",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 1: Marco legal, vehículo, documentos y obligaciones. Enfócate en secuencia operativa."
+      },
+      {
+        "text": "El SGA armoniza:",
+        "options": [
+          "Solo precios de combustible",
+          "Clasificacion y etiquetado de quimicos",
+          "Solo velocidades en carretera"
+        ],
+        "correct": 1,
+        "explanation": "Sistema Globalmente Armonizado.",
+        "moduleId": 2,
+        "moduleTitle": "SGA, ONU, HDS, etiquetas y segregación",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 2: SGA, ONU, HDS, etiquetas y segregación. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "El numero ONU tiene:",
+        "options": [
+          "2 digitos",
+          "4 digitos",
+          "8 digitos"
+        ],
+        "correct": 1,
+        "explanation": "Identificacion unica ONU.",
+        "moduleId": 2,
+        "moduleTitle": "SGA, ONU, HDS, etiquetas y segregación",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 2: SGA, ONU, HDS, etiquetas y segregación. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "El panel naranja en vehiculos incluye:",
+        "options": [
+          "Solo placa del vehiculo",
+          "Numero Kemler y numero ONU",
+          "Solo nombre del conductor"
+        ],
+        "correct": 1,
+        "explanation": "Rotulado vehicular.",
+        "moduleId": 2,
+        "moduleTitle": "SGA, ONU, HDS, etiquetas y segregación",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 2: SGA, ONU, HDS, etiquetas y segregación. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "La tarjeta de emergencia cumple NTC:",
+        "options": [
+          "4532",
+          "1692 sola",
+          "4435 sola"
+        ],
+        "correct": 0,
+        "explanation": "Documento a bordo.",
+        "moduleId": 2,
+        "moduleTitle": "SGA, ONU, HDS, etiquetas y segregación",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 2: SGA, ONU, HDS, etiquetas y segregación. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Segregacion codigo X significa:",
+        "options": [
+          "Sin restriccion",
+          "Prohibido transportar juntas",
+          "Separacion minima 3 m"
+        ],
+        "correct": 1,
+        "explanation": "Tablas de compatibilidad.",
+        "moduleId": 2,
+        "moduleTitle": "SGA, ONU, HDS, etiquetas y segregación",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 2: SGA, ONU, HDS, etiquetas y segregación. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Recibe dos bultos: uno Clase 5.1 comburente y otro Clase 3 inflamable. El remitente pide cargarlos juntos sin separacion.",
+        "options": [
+          "Acepta porque van al mismo destino",
+          "Rechaza o segrega segun tablas ONU",
+          "Los cubre con lona y listo"
+        ],
+        "correct": 1,
+        "explanation": "Correcto. Evita reaccion violenta.",
+        "moduleId": 2,
+        "moduleTitle": "SGA, ONU, HDS, etiquetas y segregación",
+        "category": "Decisión en contexto",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 2: SGA, ONU, HDS, etiquetas y segregación. Enfócate en decisión en contexto."
+      },
+      {
+        "text": "El panel naranja del vehículo incluye en la parte superior:",
+        "options": [
+          "Número Kemler",
+          "Placa del remolque",
+          "Nombre del conductor",
+          "Peso neto de la carga"
+        ],
+        "correct": 0,
+        "explanation": "El Kemler identifica el riesgo principal del producto.",
+        "category": "Identificación",
+        "moduleId": 2,
+        "moduleTitle": "SGA, ONU, HDS, etiquetas y segregación",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 2: SGA, ONU, HDS, etiquetas y segregación. Enfócate en identificación."
+      },
+      {
+        "text": "En el panel naranja, el número ONU tiene:",
+        "options": [
+          "4 dígitos",
+          "2 dígitos",
+          "8 dígitos",
+          "Letras solamente"
+        ],
+        "correct": 0,
+        "explanation": "La identificación ONU usa cuatro dígitos.",
+        "category": "Identificación",
+        "moduleId": 2,
+        "moduleTitle": "SGA, ONU, HDS, etiquetas y segregación",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 2: SGA, ONU, HDS, etiquetas y segregación. Enfócate en identificación."
+      },
+      {
+        "text": "La etiqueta en forma de rombo en los bultos indica:",
+        "options": [
+          "La clase de peligro del producto",
+          "El precio de venta",
+          "La fecha de vencimiento del SOAT",
+          "El turno de descargue"
+        ],
+        "correct": 0,
+        "explanation": "El rombo comunica el peligro según SGA/ONU.",
+        "category": "Identificación",
+        "moduleId": 2,
+        "moduleTitle": "SGA, ONU, HDS, etiquetas y segregación",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 2: SGA, ONU, HDS, etiquetas y segregación. Enfócate en identificación."
+      },
+      {
+        "text": "¿Cuál elemento NO reemplaza el rotulado ONU en transporte?",
+        "options": [
+          "Solo el logo comercial de la empresa",
+          "Etiqueta rombo en bultos",
+          "Panel naranja en vehículo",
+          "Tarjeta de emergencia"
+        ],
+        "correct": 0,
+        "explanation": "El logo corporativo no sustituye la señalización regulada.",
+        "category": "Identificación",
+        "moduleId": 2,
+        "moduleTitle": "SGA, ONU, HDS, etiquetas y segregación",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 2: SGA, ONU, HDS, etiquetas y segregación. Enfócate en identificación."
+      },
+      {
+        "text": "Clase 1 corresponde a:",
+        "options": [
+          "Gases",
+          "Explosivos",
+          "Corrosivos"
+        ],
+        "correct": 1,
+        "explanation": "Clasificacion ONU.",
+        "moduleId": 3,
+        "moduleTitle": "Divisiones 1.1 a 1.6, embalaje y emergencias",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 3: Divisiones 1.1 a 1.6, embalaje y emergencias. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Division 1.1 implica riesgo de:",
+        "options": [
+          "Explosion de toda la masa",
+          "Solo olor leve",
+          "Solo corrosion"
+        ],
+        "correct": 0,
+        "explanation": "Mayor riesgo explosivo.",
+        "moduleId": 3,
+        "moduleTitle": "Divisiones 1.1 a 1.6, embalaje y emergencias",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 3: Divisiones 1.1 a 1.6, embalaje y emergencias. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Ejemplo Clase 1:",
+        "options": [
+          "Propano",
+          "Dinamita",
+          "Gasolina"
+        ],
+        "correct": 1,
+        "explanation": "UN 0082 dinamita.",
+        "moduleId": 3,
+        "moduleTitle": "Divisiones 1.1 a 1.6, embalaje y emergencias",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 3: Divisiones 1.1 a 1.6, embalaje y emergencias. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Ante incendio con explosivos se debe:",
+        "options": [
+          "Evacuar a distancia segura",
+          "Acercarse a apagar con agua siempre",
+          "Ignorar y continuar ruta"
+        ],
+        "correct": 0,
+        "explanation": "Seguridad primero.",
+        "moduleId": 3,
+        "moduleTitle": "Divisiones 1.1 a 1.6, embalaje y emergencias",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 3: Divisiones 1.1 a 1.6, embalaje y emergencias. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Embalaje Clase 1 requiere:",
+        "options": [
+          "Homologacion UN segun NTC 4702-1",
+          "Cualquier caja de carton",
+          "Sin etiqueta"
+        ],
+        "correct": 0,
+        "explanation": "Embalaje certificado.",
+        "moduleId": 3,
+        "moduleTitle": "Divisiones 1.1 a 1.6, embalaje y emergencias",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 3: Divisiones 1.1 a 1.6, embalaje y emergencias. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Detiene el vehiculo porque escucha un crujido en caja con fuegos artificiales (Clase 1.4). Hay olor a quemado leve.",
+        "options": [
+          "Abrir caja con herramienta metalica",
+          "Evacuar, acordonar y llamar bomberos especializados",
+          "Rocíar agua dentro de la caja cerrada"
+        ],
+        "correct": 1,
+        "explanation": "Correcto. Clase 1.",
+        "moduleId": 3,
+        "moduleTitle": "Divisiones 1.1 a 1.6, embalaje y emergencias",
+        "category": "Decisión en contexto",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 3: Divisiones 1.1 a 1.6, embalaje y emergencias. Enfócate en decisión en contexto."
+      },
+      {
+        "text": "Division 1.1 es explosion de toda la masa.",
+        "options": [
+          "Verdadero",
+          "Falso"
+        ],
+        "correct": 0,
+        "explanation": "Mayor riesgo.",
+        "moduleId": 3,
+        "moduleTitle": "Divisiones 1.1 a 1.6, embalaje y emergencias",
+        "category": "Verdadero o falso",
+        "questionType": "truefalse",
+        "hint": "Repasa Mod. 3: Divisiones 1.1 a 1.6, embalaje y emergencias. Enfócate en verificación operacional."
+      },
+      {
+        "text": "Pirotecnia puede ser division 1.4.",
+        "options": [
+          "Verdadero",
+          "Falso"
+        ],
+        "correct": 0,
+        "explanation": "Bajo riesgo relativo.",
+        "moduleId": 3,
+        "moduleTitle": "Divisiones 1.1 a 1.6, embalaje y emergencias",
+        "category": "Verdadero o falso",
+        "questionType": "truefalse",
+        "hint": "Repasa Mod. 3: Divisiones 1.1 a 1.6, embalaje y emergencias. Enfócate en verificación operacional."
+      },
+      {
+        "text": "Explosivos pueden transportarse con alimentos.",
+        "options": [
+          "Verdadero",
+          "Falso"
+        ],
+        "correct": 1,
+        "explanation": "Prohibido transporte mixto.",
+        "moduleId": 3,
+        "moduleTitle": "Divisiones 1.1 a 1.6, embalaje y emergencias",
+        "category": "Verdadero o falso",
+        "questionType": "truefalse",
+        "hint": "Repasa Mod. 3: Divisiones 1.1 a 1.6, embalaje y emergencias. Enfócate en verificación operacional."
+      },
+      {
+        "text": "Embalaje requiere homologacion UN.",
+        "options": [
+          "Verdadero",
+          "Falso"
+        ],
+        "correct": 0,
+        "explanation": "NTC 4702-1.",
+        "moduleId": 3,
+        "moduleTitle": "Divisiones 1.1 a 1.6, embalaje y emergencias",
+        "category": "Verdadero o falso",
+        "questionType": "truefalse",
+        "hint": "Repasa Mod. 3: Divisiones 1.1 a 1.6, embalaje y emergencias. Enfócate en verificación operacional."
+      },
+      {
+        "text": "Division 2.1 son gases:",
+        "options": [
+          "Inflamables",
+          "No toxicos siempre",
+          "Solidos"
+        ],
+        "correct": 0,
+        "explanation": "Clase 2.",
+        "moduleId": 4,
+        "moduleTitle": "Gases comprimidos, licuados y tóxicos",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 4: Gases comprimidos, licuados y tóxicos. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "GLP es un gas:",
+        "options": [
+          "Licuado",
+          "Solido",
+          "Criogenico siempre"
+        ],
+        "correct": 0,
+        "explanation": "Estado en cilindro/cisterna.",
+        "moduleId": 4,
+        "moduleTitle": "Gases comprimidos, licuados y tóxicos",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 4: Gases comprimidos, licuados y tóxicos. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Cloro pertenece a division:",
+        "options": [
+          "2.3 toxico",
+          "2.2 inerte",
+          "3 inflamable"
+        ],
+        "correct": 0,
+        "explanation": "Gas toxico UN 1017.",
+        "moduleId": 4,
+        "moduleTitle": "Gases comprimidos, licuados y tóxicos",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 4: Gases comprimidos, licuados y tóxicos. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Fuga de gas inflamable requiere:",
+        "options": [
+          "Eliminar fuentes de ignicion",
+          "Encender luces del vehiculo",
+          "Fumar para evaluar olor"
+        ],
+        "correct": 0,
+        "explanation": "Riesgo de explosion.",
+        "moduleId": 4,
+        "moduleTitle": "Gases comprimidos, licuados y tóxicos",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 4: Gases comprimidos, licuados y tóxicos. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Aire comprimido es division:",
+        "options": [
+          "2.2",
+          "2.1",
+          "2.3"
+        ],
+        "correct": 0,
+        "explanation": "No inflamable no toxico.",
+        "moduleId": 4,
+        "moduleTitle": "Gases comprimidos, licuados y tóxicos",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 4: Gases comprimidos, licuados y tóxicos. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Fuga leve de propano (2.1) en valvula de cisterna en area abierta con viento a favor.",
+        "options": [
+          "Encender motor para mover rapido el vehiculo",
+          "Cerrar valvula si es seguro, evacuar y alertar a favor del viento",
+          "Reparar con soldadura in situ"
+        ],
+        "correct": 1,
+        "explanation": "Correcto. Gas inflamable.",
+        "moduleId": 4,
+        "moduleTitle": "Gases comprimidos, licuados y tóxicos",
+        "category": "Decisión en contexto",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 4: Gases comprimidos, licuados y tóxicos. Enfócate en decisión en contexto."
+      },
+      {
+        "text": "El propano UN 1075 corresponde a la división:",
+        "options": [
+          "2.1 — gas inflamable",
+          "2.2 — gas no tóxico no inflamable",
+          "2.3 — gas tóxico",
+          "3 — líquido inflamable"
+        ],
+        "correct": 0,
+        "explanation": "Propano es gas inflamable Clase 2 división 2.1.",
+        "category": "Clasificación",
+        "moduleId": 4,
+        "moduleTitle": "Gases comprimidos, licuados y tóxicos",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 4: Gases comprimidos, licuados y tóxicos. Enfócate en clasificación."
+      },
+      {
+        "text": "El nitrógeno criogénico se clasifica como:",
+        "options": [
+          "2.2 — gas comprimido no inflamable",
+          "2.1 — inflamable",
+          "2.3 — tóxico",
+          "4.3 — reactivo al agua"
+        ],
+        "correct": 0,
+        "explanation": "Gases inertes/comprimidos suelen ser división 2.2.",
+        "category": "Clasificación",
+        "moduleId": 4,
+        "moduleTitle": "Gases comprimidos, licuados y tóxicos",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 4: Gases comprimidos, licuados y tóxicos. Enfócate en clasificación."
+      },
+      {
+        "text": "El cloro UN 1017 pertenece a la división:",
+        "options": [
+          "2.3 — gas tóxico",
+          "2.1 — inflamable",
+          "2.2 — inerte",
+          "6.1 — tóxico sólido"
+        ],
+        "correct": 0,
+        "explanation": "Cloro es gas tóxico por inhalación.",
+        "category": "Clasificación",
+        "moduleId": 4,
+        "moduleTitle": "Gases comprimidos, licuados y tóxicos",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 4: Gases comprimidos, licuados y tóxicos. Enfócate en clasificación."
+      },
+      {
+        "text": "El aire comprimido se clasifica como:",
+        "options": [
+          "2.2",
+          "2.1",
+          "2.3",
+          "1.4"
+        ],
+        "correct": 0,
+        "explanation": "No es inflamable ni tóxico en condiciones normales de transporte.",
+        "category": "Clasificación",
+        "moduleId": 4,
+        "moduleTitle": "Gases comprimidos, licuados y tóxicos",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 4: Gases comprimidos, licuados y tóxicos. Enfócate en clasificación."
+      },
+      {
+        "text": "Clase 3 son:",
+        "options": [
+          "Liquidos inflamables",
+          "Solidos inflamables",
+          "Gases"
+        ],
+        "correct": 0,
+        "explanation": "Punto de inflamacion <= 60 C.",
+        "moduleId": 5,
+        "moduleTitle": "Punto de inflamación, cisternas, cargue",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 5: Punto de inflamación, cisternas, cargue. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Gasolina es ejemplo de:",
+        "options": [
+          "Clase 3 UN 1203",
+          "Clase 7",
+          "Clase 9 sola"
+        ],
+        "correct": 0,
+        "explanation": "Liquido inflamable.",
+        "moduleId": 5,
+        "moduleTitle": "Punto de inflamación, cisternas, cargue",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 5: Punto de inflamación, cisternas, cargue. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Riesgo estatico en liquidos exige:",
+        "options": [
+          "Puesta a tierra en trasvase",
+          "Velocidad maxima sin limite",
+          "Transporte sin tapa"
+        ],
+        "correct": 0,
+        "explanation": "Conductividad baja.",
+        "moduleId": 5,
+        "moduleTitle": "Punto de inflamación, cisternas, cargue",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 5: Punto de inflamación, cisternas, cargue. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "En cisternas se requiere espacio para:",
+        "options": [
+          "Dilatacion termica",
+          "Pasajeros",
+          "Alimentos"
+        ],
+        "correct": 0,
+        "explanation": "Seguridad termica.",
+        "moduleId": 5,
+        "moduleTitle": "Punto de inflamación, cisternas, cargue",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 5: Punto de inflamación, cisternas, cargue. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Derrame de hidrocarburo se contiene con:",
+        "options": [
+          "Absorbentes y evitar desagues",
+          "Agua a presion siempre",
+          "Mezclar con otros productos"
+        ],
+        "correct": 0,
+        "explanation": "Contencion.",
+        "moduleId": 5,
+        "moduleTitle": "Punto de inflamación, cisternas, cargue",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 5: Punto de inflamación, cisternas, cargue. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Durante descargue de gasolina siente olor fuerte y ve charco bajo manguera. Trabajador fuma a 5 metros.",
+        "options": [
+          "Pedir apagar cigarrillo, detener descargue y contener derrame",
+          "Acelerar descargue para terminar rapido",
+          "Lavar con agua al charco hacia desague"
+        ],
+        "correct": 0,
+        "explanation": "Correcto. Clase 3.",
+        "moduleId": 5,
+        "moduleTitle": "Punto de inflamación, cisternas, cargue",
+        "category": "Decisión en contexto",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 5: Punto de inflamación, cisternas, cargue. Enfócate en decisión en contexto."
+      },
+      {
+        "text": "Punto de inflamacion <= 60 C clasifica Clase 3.",
+        "options": [
+          "Verdadero",
+          "Falso"
+        ],
+        "correct": 0,
+        "explanation": "Criterio ONU.",
+        "moduleId": 5,
+        "moduleTitle": "Punto de inflamación, cisternas, cargue",
+        "category": "Verdadero o falso",
+        "questionType": "truefalse",
+        "hint": "Repasa Mod. 5: Punto de inflamación, cisternas, cargue. Enfócate en verificación operacional."
+      },
+      {
+        "text": "Trasvase requiere conexion a tierra.",
+        "options": [
+          "Verdadero",
+          "Falso"
+        ],
+        "correct": 0,
+        "explanation": "Estatica.",
+        "moduleId": 5,
+        "moduleTitle": "Punto de inflamación, cisternas, cargue",
+        "category": "Verdadero o falso",
+        "questionType": "truefalse",
+        "hint": "Repasa Mod. 5: Punto de inflamación, cisternas, cargue. Enfócate en verificación operacional."
+      },
+      {
+        "text": "Cisterna no necesita espacio de dilatacion.",
+        "options": [
+          "Verdadero",
+          "Falso"
+        ],
+        "correct": 1,
+        "explanation": "Seguridad termica.",
+        "moduleId": 5,
+        "moduleTitle": "Punto de inflamación, cisternas, cargue",
+        "category": "Verdadero o falso",
+        "questionType": "truefalse",
+        "hint": "Repasa Mod. 5: Punto de inflamación, cisternas, cargue. Enfócate en verificación operacional."
+      },
+      {
+        "text": "Gasolina es UN 1203.",
+        "options": [
+          "Verdadero",
+          "Falso"
+        ],
+        "correct": 0,
+        "explanation": "Ejemplo comun.",
+        "moduleId": 5,
+        "moduleTitle": "Punto de inflamación, cisternas, cargue",
+        "category": "Verdadero o falso",
+        "questionType": "truefalse",
+        "hint": "Repasa Mod. 5: Punto de inflamación, cisternas, cargue. Enfócate en verificación operacional."
+      },
+      {
+        "text": "Division 4.3 reacciona con:",
+        "options": [
+          "Agua liberando gases inflamables",
+          "Solo aire frio",
+          "Solo luz solar"
+        ],
+        "correct": 0,
+        "explanation": "Metales alcalinos.",
+        "moduleId": 6,
+        "moduleTitle": "Divisiones 4.1, 4.2 y 4.3",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 6: Divisiones 4.1, 4.2 y 4.3. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Carbón activado es ejemplo de:",
+        "options": [
+          "4.2 combustion espontanea",
+          "Clase 1",
+          "Clase 8"
+        ],
+        "correct": 0,
+        "explanation": "Calentamiento espontaneo.",
+        "moduleId": 6,
+        "moduleTitle": "Divisiones 4.1, 4.2 y 4.3",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 6: Divisiones 4.1, 4.2 y 4.3. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Fosforo rojo es division:",
+        "options": [
+          "4.1 solido inflamable",
+          "2.1",
+          "6.2"
+        ],
+        "correct": 0,
+        "explanation": "UN 1338.",
+        "moduleId": 6,
+        "moduleTitle": "Divisiones 4.1, 4.2 y 4.3",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 6: Divisiones 4.1, 4.2 y 4.3. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Ante derrame 4.3 evite:",
+        "options": [
+          "Usar agua sin consultar tarjeta",
+          "EPP y ventilacion",
+          "Alertar bomberos"
+        ],
+        "correct": 0,
+        "explanation": "Reaccion con agua.",
+        "moduleId": 6,
+        "moduleTitle": "Divisiones 4.1, 4.2 y 4.3",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 6: Divisiones 4.1, 4.2 y 4.3. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Clase 4 incluye:",
+        "options": [
+          "Tres divisiones 4.1 4.2 4.3",
+          "Solo liquidos",
+          "Solo gases"
+        ],
+        "correct": 0,
+        "explanation": "Solidos y reactivos.",
+        "moduleId": 6,
+        "moduleTitle": "Divisiones 4.1, 4.2 y 4.3",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 6: Divisiones 4.1, 4.2 y 4.3. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Lluvia ligera cae sobre pallet con sodio metalico (4.3) mal cubierto en patio de descargue.",
+        "options": [
+          "Cubrir con lona seca, aislar y consultar tarjeta antes de usar agua",
+          "Rociar abundante agua para apagar humo",
+          "Mover con pala de metal sin EPP"
+        ],
+        "correct": 0,
+        "explanation": "Correcto. Reactivo al agua.",
+        "moduleId": 6,
+        "moduleTitle": "Divisiones 4.1, 4.2 y 4.3",
+        "category": "Decisión en contexto",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 6: Divisiones 4.1, 4.2 y 4.3. Enfócate en decisión en contexto."
+      },
+      {
+        "text": "El fósforo rojo es ejemplo de división:",
+        "options": [
+          "4.1 — sólido inflamable",
+          "4.2 — combustión espontánea",
+          "4.3 — reactivo al agua",
+          "2.1 — gas inflamable"
+        ],
+        "correct": 0,
+        "explanation": "Sólidos inflamables corresponden a 4.1.",
+        "category": "Identificación",
+        "moduleId": 6,
+        "moduleTitle": "Divisiones 4.1, 4.2 y 4.3",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 6: Divisiones 4.1, 4.2 y 4.3. Enfócate en identificación."
+      },
+      {
+        "text": "El carbón activado puede presentar riesgo de:",
+        "options": [
+          "4.2 — combustión espontánea",
+          "7 — radiactivo",
+          "8 — corrosivo siempre",
+          "9 — sin peligro"
+        ],
+        "correct": 0,
+        "explanation": "Puede auto-calentarse y encenderse.",
+        "category": "Identificación",
+        "moduleId": 6,
+        "moduleTitle": "Divisiones 4.1, 4.2 y 4.3",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 6: Divisiones 4.1, 4.2 y 4.3. Enfócate en identificación."
+      },
+      {
+        "text": "El sodio metálico pertenece a la división:",
+        "options": [
+          "4.3 — reactivo al agua",
+          "4.1 — sólido inflamable",
+          "3 — líquido inflamable",
+          "2.2 — gas inerte"
+        ],
+        "correct": 0,
+        "explanation": "Libera hidrógeno inflamable al contacto con agua.",
+        "category": "Identificación",
+        "moduleId": 6,
+        "moduleTitle": "Divisiones 4.1, 4.2 y 4.3",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 6: Divisiones 4.1, 4.2 y 4.3. Enfócate en identificación."
+      },
+      {
+        "text": "¿Cuál afirmación es FALSA sobre la Clase 4?",
+        "options": [
+          "Incluye gases licuados de petróleo",
+          "Tiene divisiones 4.1, 4.2 y 4.3",
+          "Aplica a sólidos y reactivos",
+          "Requiere procedimientos específicos de emergencia"
+        ],
+        "correct": 0,
+        "explanation": "GLP y gases licuados pertenecen a Clase 2.",
+        "category": "Identificación",
+        "moduleId": 6,
+        "moduleTitle": "Divisiones 4.1, 4.2 y 4.3",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 6: Divisiones 4.1, 4.2 y 4.3. Enfócate en identificación."
+      },
+      {
+        "text": "Nitrato amonico es Clase:",
+        "options": [
+          "5.1 comburente",
+          "3 inflamable",
+          "8 corrosivo"
+        ],
+        "correct": 0,
+        "explanation": "Oxidante.",
+        "moduleId": 7,
+        "moduleTitle": "Oxidantes, peróxidos, tóxicos e infecciosas",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 7: Oxidantes, peróxidos, tóxicos e infecciosas. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Peroxidos organicos son division:",
+        "options": [
+          "5.2",
+          "5.1 sola",
+          "6.2"
+        ],
+        "correct": 0,
+        "explanation": "Estructuras -O-O-.",
+        "moduleId": 7,
+        "moduleTitle": "Oxidantes, peróxidos, tóxicos e infecciosas",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 7: Oxidantes, peróxidos, tóxicos e infecciosas. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Plaguicidas suelen ser Clase:",
+        "options": [
+          "6.1 toxica",
+          "2.2",
+          "9 sola"
+        ],
+        "correct": 0,
+        "explanation": "Toxicidad aguda.",
+        "moduleId": 7,
+        "moduleTitle": "Oxidantes, peróxidos, tóxicos e infecciosas",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 7: Oxidantes, peróxidos, tóxicos e infecciosas. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Muestras diagnosticas patogenas:",
+        "options": [
+          "6.2 infecciosa",
+          "Clase 1",
+          "Clase 4"
+        ],
+        "correct": 0,
+        "explanation": "UN 3373.",
+        "moduleId": 7,
+        "moduleTitle": "Oxidantes, peróxidos, tóxicos e infecciosas",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 7: Oxidantes, peróxidos, tóxicos e infecciosas. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Comburentes deben segregarse de:",
+        "options": [
+          "Inflamables",
+          "Agua potable sola",
+          "Documentos"
+        ],
+        "correct": 0,
+        "explanation": "Incompatibilidad critica.",
+        "moduleId": 7,
+        "moduleTitle": "Oxidantes, peróxidos, tóxicos e infecciosas",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 7: Oxidantes, peróxidos, tóxicos e infecciosas. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Choque menor perfora bulto de peroxido organico (5.2) con olor a solvente. Temperatura ambiente alta.",
+        "options": [
+          "Acercarse a tapar con trapos",
+          "Evacuar, enfriar desde distancia y alertar bomberos hazmat",
+          "Mezclar con combustible para diluir"
+        ],
+        "correct": 1,
+        "explanation": "Correcto. Peroxido organico.",
+        "moduleId": 7,
+        "moduleTitle": "Oxidantes, peróxidos, tóxicos e infecciosas",
+        "category": "Decisión en contexto",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 7: Oxidantes, peróxidos, tóxicos e infecciosas. Enfócate en decisión en contexto."
+      },
+      {
+        "text": "El nitrato amónico se asocia principalmente con:",
+        "options": [
+          "5.1 — comburente",
+          "5.2 — peróxido orgánico",
+          "6.1 — tóxico",
+          "6.2 — infecciosa"
+        ],
+        "correct": 0,
+        "explanation": "Es un oxidante/comburente típico.",
+        "category": "Secuencia operativa",
+        "moduleId": 7,
+        "moduleTitle": "Oxidantes, peróxidos, tóxicos e infecciosas",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 7: Oxidantes, peróxidos, tóxicos e infecciosas. Enfócate en secuencia operativa."
+      },
+      {
+        "text": "Los peróxidos orgánicos corresponden a la división:",
+        "options": [
+          "5.2",
+          "5.1",
+          "6.2",
+          "4.1"
+        ],
+        "correct": 0,
+        "explanation": "Estructuras -O-O- sensibles a calor y fricción.",
+        "category": "Secuencia operativa",
+        "moduleId": 7,
+        "moduleTitle": "Oxidantes, peróxidos, tóxicos e infecciosas",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 7: Oxidantes, peróxidos, tóxicos e infecciosas. Enfócate en secuencia operativa."
+      },
+      {
+        "text": "Muchos plaguicidas se transportan como:",
+        "options": [
+          "6.1 — sustancia tóxica",
+          "2.2 — gas inerte",
+          "9 — sin clasificación",
+          "1.4 — pirotecnia"
+        ],
+        "correct": 0,
+        "explanation": "Toxicidad aguda los ubica en 6.1.",
+        "category": "Secuencia operativa",
+        "moduleId": 7,
+        "moduleTitle": "Oxidantes, peróxidos, tóxicos e infecciosas",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 7: Oxidantes, peróxidos, tóxicos e infecciosas. Enfócate en secuencia operativa."
+      },
+      {
+        "text": "Muestras diagnósticas con patógenos se clasifican como:",
+        "options": [
+          "6.2 — sustancia infecciosa",
+          "3 — inflamable",
+          "8 — corrosivo",
+          "2.1 — gas inflamable"
+        ],
+        "correct": 0,
+        "explanation": "Riesgo biológico — UN 3373 u otras asignaciones 6.2.",
+        "category": "Secuencia operativa",
+        "moduleId": 7,
+        "moduleTitle": "Oxidantes, peróxidos, tóxicos e infecciosas",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 7: Oxidantes, peróxidos, tóxicos e infecciosas. Enfócate en secuencia operativa."
+      },
+      {
+        "text": "Materiales radiactivos son Clase:",
+        "options": [
+          "7",
+          "8",
+          "9"
+        ],
+        "correct": 0,
+        "explanation": "Radionuclidos.",
+        "moduleId": 8,
+        "moduleTitle": "Radioprotección, ácidos, bases",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 8: Radioprotección, ácidos, bases. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Acido sulfurico es Clase:",
+        "options": [
+          "8 corrosivo",
+          "3",
+          "2.1"
+        ],
+        "correct": 0,
+        "explanation": "UN 1830.",
+        "moduleId": 8,
+        "moduleTitle": "Radioprotección, ácidos, bases",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 8: Radioprotección, ácidos, bases. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Transporte radiactivo puede requerir:",
+        "options": [
+          "Carné de proteccion radiologica",
+          "Solo licencia B1",
+          "Ningun documento extra"
+        ],
+        "correct": 0,
+        "explanation": "Clase 7.",
+        "moduleId": 8,
+        "moduleTitle": "Radioprotección, ácidos, bases",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 8: Radioprotección, ácidos, bases. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Exposicion a corrosivo en piel:",
+        "options": [
+          "Lavado abundante con agua",
+          "Neutralizar sin EPP",
+          "Ignorar si no hay dolor"
+        ],
+        "correct": 0,
+        "explanation": "Primeros auxilios.",
+        "moduleId": 8,
+        "moduleTitle": "Radioprotección, ácidos, bases",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 8: Radioprotección, ácidos, bases. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Acidos fuertes con cianuros generan:",
+        "options": [
+          "Gas cianhídrico toxico",
+          "Solo vapor de agua",
+          "Solo espuma"
+        ],
+        "correct": 0,
+        "explanation": "Incompatibilidad mortal.",
+        "moduleId": 8,
+        "moduleTitle": "Radioprotección, ácidos, bases",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 8: Radioprotección, ácidos, bases. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Derrame de acido sulfurico (8) sobre asfalto. Conductor sin guantes intenta detenerlo con arena.",
+        "options": [
+          "Usar EPP quimico, contener sin mezclar y neutralizar solo si HDS lo indica",
+          "Neutralizar con cianuro de sodio cercano",
+          "Ignorar si no hay llamas"
+        ],
+        "correct": 0,
+        "explanation": "Correcto. Corrosivo.",
+        "moduleId": 8,
+        "moduleTitle": "Radioprotección, ácidos, bases",
+        "category": "Decisión en contexto",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 8: Radioprotección, ácidos, bases. Enfócate en decisión en contexto."
+      },
+      {
+        "text": "Clase 7 requiere control de dosis y blindaje.",
+        "options": [
+          "Verdadero",
+          "Falso"
+        ],
+        "correct": 0,
+        "explanation": "Radioproteccion.",
+        "moduleId": 8,
+        "moduleTitle": "Radioprotección, ácidos, bases",
+        "category": "Verdadero o falso",
+        "questionType": "truefalse",
+        "hint": "Repasa Mod. 8: Radioprotección, ácidos, bases. Enfócate en verificación operacional."
+      },
+      {
+        "text": "Acido y base fuerte pueden reaccionar violentamente.",
+        "options": [
+          "Verdadero",
+          "Falso"
+        ],
+        "correct": 0,
+        "explanation": "Incompatibilidad.",
+        "moduleId": 8,
+        "moduleTitle": "Radioprotección, ácidos, bases",
+        "category": "Verdadero o falso",
+        "questionType": "truefalse",
+        "hint": "Repasa Mod. 8: Radioprotección, ácidos, bases. Enfócate en verificación operacional."
+      },
+      {
+        "text": "Corrosivos no dañan metales del vehiculo.",
+        "options": [
+          "Verdadero",
+          "Falso"
+        ],
+        "correct": 1,
+        "explanation": "Ataque quimico.",
+        "moduleId": 8,
+        "moduleTitle": "Radioprotección, ácidos, bases",
+        "category": "Verdadero o falso",
+        "questionType": "truefalse",
+        "hint": "Repasa Mod. 8: Radioprotección, ácidos, bases. Enfócate en verificación operacional."
+      },
+      {
+        "text": "Cesio-137 es material radiactivo.",
+        "options": [
+          "Verdadero",
+          "Falso"
+        ],
+        "correct": 0,
+        "explanation": "Clase 7.",
+        "moduleId": 8,
+        "moduleTitle": "Radioprotección, ácidos, bases",
+        "category": "Verdadero o falso",
+        "questionType": "truefalse",
+        "hint": "Repasa Mod. 8: Radioprotección, ácidos, bases. Enfócate en verificación operacional."
+      },
+      {
+        "text": "Clase 9 incluye:",
+        "options": [
+          "Mercancias peligrosas varias",
+          "Solo explosivos",
+          "Solo gases"
+        ],
+        "correct": 0,
+        "explanation": "Asbesto, pilas litio, etc.",
+        "moduleId": 9,
+        "moduleTitle": "MP varias, ambiente, operación integrada",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 9: MP varias, ambiente, operación integrada. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Las pilas de litio en transporte son:",
+        "options": [
+          "Clase 9",
+          "Clase 1",
+          "Clase 7"
+        ],
+        "correct": 0,
+        "explanation": "Mercancias varias.",
+        "moduleId": 9,
+        "moduleTitle": "MP varias, ambiente, operación integrada",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 9: MP varias, ambiente, operación integrada. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "El asbesto en transporte se clasifica:",
+        "options": [
+          "Clase 9 UN 2212",
+          "Clase 3",
+          "Clase 2.1"
+        ],
+        "correct": 0,
+        "explanation": "MP varias.",
+        "moduleId": 9,
+        "moduleTitle": "MP varias, ambiente, operación integrada",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 9: MP varias, ambiente, operación integrada. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Clase 9 puede requerir:",
+        "options": [
+          "Etiquetado especifico segun NTC",
+          "Sin documentacion",
+          "Sin rotulado"
+        ],
+        "correct": 0,
+        "explanation": "Normativa ONU.",
+        "moduleId": 9,
+        "moduleTitle": "MP varias, ambiente, operación integrada",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 9: MP varias, ambiente, operación integrada. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Mercancias varias incluyen sustancias:",
+        "options": [
+          "Peligrosas en transporte pero fuera de otras clases",
+          "Solo alimentos",
+          "Solo documentos"
+        ],
+        "correct": 0,
+        "explanation": "Definicion Clase 9.",
+        "moduleId": 9,
+        "moduleTitle": "MP varias, ambiente, operación integrada",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 9: MP varias, ambiente, operación integrada. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Debe transportar contenedor con pilas de litio (Clase 9) junto a solventes Clase 3. El cliente insiste en maximizar espacio sin segregacion.",
+        "options": [
+          "Acepta porque ambos son MP",
+          "Consulta tablas de segregacion y separa segun NTC",
+          "Solo cubre con lona"
+        ],
+        "correct": 1,
+        "explanation": "Correcto. Clase 9 con inflamables.",
+        "moduleId": 9,
+        "moduleTitle": "MP varias, ambiente, operación integrada",
+        "category": "Decisión en contexto",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 9: MP varias, ambiente, operación integrada. Enfócate en decisión en contexto."
+      },
+      {
+        "text": "Incluye sustancias peligrosas no cubiertas por otras clases.",
+        "options": [
+          "Verdadero",
+          "Falso"
+        ],
+        "correct": 0,
+        "explanation": "Definicion ONU.",
+        "moduleId": 9,
+        "moduleTitle": "MP varias, ambiente, operación integrada",
+        "category": "Verdadero o falso",
+        "questionType": "truefalse",
+        "hint": "Repasa Mod. 9: MP varias, ambiente, operación integrada. Enfócate en verificación operacional."
+      },
+      {
+        "text": "Pilas de litio pueden ser Clase 9.",
+        "options": [
+          "Verdadero",
+          "Falso"
+        ],
+        "correct": 0,
+        "explanation": "Riesgo termico.",
+        "moduleId": 9,
+        "moduleTitle": "MP varias, ambiente, operación integrada",
+        "category": "Verdadero o falso",
+        "questionType": "truefalse",
+        "hint": "Repasa Mod. 9: MP varias, ambiente, operación integrada. Enfócate en verificación operacional."
+      },
+      {
+        "text": "No requiere etiquetado.",
+        "options": [
+          "Verdadero",
+          "Falso"
+        ],
+        "correct": 1,
+        "explanation": "SGA y ONU aplican.",
+        "moduleId": 9,
+        "moduleTitle": "MP varias, ambiente, operación integrada",
+        "category": "Verdadero o falso",
+        "questionType": "truefalse",
+        "hint": "Repasa Mod. 9: MP varias, ambiente, operación integrada. Enfócate en verificación operacional."
+      },
+      {
+        "text": "Asbesto es UN 2212.",
+        "options": [
+          "Verdadero",
+          "Falso"
+        ],
+        "correct": 0,
+        "explanation": "Ejemplo comun.",
+        "moduleId": 9,
+        "moduleTitle": "MP varias, ambiente, operación integrada",
+        "category": "Verdadero o falso",
+        "questionType": "truefalse",
+        "hint": "Repasa Mod. 9: MP varias, ambiente, operación integrada. Enfócate en verificación operacional."
+      },
+      {
+        "text": "Primer paso en emergencia quimica:",
+        "options": [
+          "Identificar sustancia y asegurar zona",
+          "Recoger producto sin EPP",
+          "Continuar conduciendo"
+        ],
+        "correct": 0,
+        "explanation": "Atencion inicial.",
+        "moduleId": 10,
+        "moduleTitle": "Protocolos, SCI, respuesta coordinada y cierre del curso",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 10: Protocolos, SCI, respuesta coordinada y cierre del curso. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Un centro autorizado de informacion para emergencias quimicas asesora en:",
+        "options": [
+          "Emergencias quimicas",
+          "Solo multas de transito",
+          "Solo SOAT"
+        ],
+        "correct": 0,
+        "explanation": "Apoyo especializado para incidentes quimicos.",
+        "moduleId": 10,
+        "moduleTitle": "Protocolos, SCI, respuesta coordinada y cierre del curso",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 10: Protocolos, SCI, respuesta coordinada y cierre del curso. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "El SCI establece:",
+        "options": [
+          "Mando y control unificado",
+          "Solo ventas de extintores",
+          "Solo revision mecanica"
+        ],
+        "correct": 0,
+        "explanation": "Sistema Comando de Incidentes.",
+        "moduleId": 10,
+        "moduleTitle": "Protocolos, SCI, respuesta coordinada y cierre del curso",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 10: Protocolos, SCI, respuesta coordinada y cierre del curso. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Ante derrame en carretera debe:",
+        "options": [
+          "Acordonar, identificar y notificar",
+          "Ignorar si no hay llamas",
+          "Mezclar productos para diluir"
+        ],
+        "correct": 0,
+        "explanation": "Protocolo de emergencia.",
+        "moduleId": 10,
+        "moduleTitle": "Protocolos, SCI, respuesta coordinada y cierre del curso",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 10: Protocolos, SCI, respuesta coordinada y cierre del curso. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Para certificarse el curso basico requiere:",
+        "options": [
+          "60 horas y evaluaciones aprobadas",
+          "Solo 2 horas",
+          "Solo asistir sin evaluar"
+        ],
+        "correct": 0,
+        "explanation": "Resolucion 15177.",
+        "moduleId": 10,
+        "moduleTitle": "Protocolos, SCI, respuesta coordinada y cierre del curso",
+        "category": "Conocimiento técnico",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 10: Protocolos, SCI, respuesta coordinada y cierre del curso. Enfócate en conocimiento técnico."
+      },
+      {
+        "text": "Accidente en tunel: fuga desconocida, dos personas con dificultad respiratoria. Usted conduce MP.",
+        "options": [
+          "Identificar carga con tarjeta/HDS, acordonar y activar el SCI y los centros autorizados",
+          "Arrastrar victimas sin proteccion",
+          "Continuar sin reportar para evitar multa"
+        ],
+        "correct": 0,
+        "explanation": "Correcto. Emergencia integrada.",
+        "moduleId": 10,
+        "moduleTitle": "Protocolos, SCI, respuesta coordinada y cierre del curso",
+        "category": "Decisión en contexto",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 10: Protocolos, SCI, respuesta coordinada y cierre del curso. Enfócate en decisión en contexto."
+      },
+      {
+        "text": "Ante una emergencia química en carretera, el primer paso es:",
+        "options": [
+          "Identificar la sustancia y evaluar la escena",
+          "Recoger el producto sin EPP",
+          "Continuar conduciendo",
+          "Mezclar productos para diluir"
+        ],
+        "correct": 0,
+        "explanation": "Sin identificación no hay respuesta segura.",
+        "category": "Identificación",
+        "moduleId": 10,
+        "moduleTitle": "Protocolos, SCI, respuesta coordinada y cierre del curso",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 10: Protocolos, SCI, respuesta coordinada y cierre del curso. Enfócate en identificación."
+      },
+      {
+        "text": "Después de identificar el riesgo, se debe:",
+        "options": [
+          "Asegurar la zona y alertar",
+          "Abrir envases dañados",
+          "Ocultar el número ONU",
+          "Ignorar si no hay llamas"
+        ],
+        "correct": 0,
+        "explanation": "Protección de personas y control del área.",
+        "category": "Identificación",
+        "moduleId": 10,
+        "moduleTitle": "Protocolos, SCI, respuesta coordinada y cierre del curso",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 10: Protocolos, SCI, respuesta coordinada y cierre del curso. Enfócate en identificación."
+      },
+      {
+        "text": "¿Qué acción corresponde al escalamiento formal?",
+        "options": [
+          "Notificar autoridades y centros especializados",
+          "Publicar en redes sin avisar a bomberos",
+          "Esperar fin de turno",
+          "Retirarse sin dejar señalización"
+        ],
+        "correct": 0,
+        "explanation": "Activar SCI y apoyo técnico autorizado.",
+        "category": "Identificación",
+        "moduleId": 10,
+        "moduleTitle": "Protocolos, SCI, respuesta coordinada y cierre del curso",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 10: Protocolos, SCI, respuesta coordinada y cierre del curso. Enfócate en identificación."
+      },
+      {
+        "text": "¿Cuál actuación es INCORRECTA en emergencia química?",
+        "options": [
+          "Ocultar el número ONU a los respondedores",
+          "Consultar tarjeta/HDS",
+          "Aplicar primeros auxilios según HDS",
+          "Acordonar el área"
+        ],
+        "correct": 0,
+        "explanation": "El número ONU es información vital para la respuesta.",
+        "category": "Identificación",
+        "moduleId": 10,
+        "moduleTitle": "Protocolos, SCI, respuesta coordinada y cierre del curso",
+        "questionType": "multiple",
+        "hint": "Repasa Mod. 10: Protocolos, SCI, respuesta coordinada y cierre del curso. Enfócate en identificación."
+      }
+    ],
+    "moduleLabels": [
+      "Mod. 1",
+      "Mod. 2",
+      "Mod. 3",
+      "Mod. 4",
+      "Mod. 5",
+      "Mod. 6",
+      "Mod. 7",
+      "Mod. 8",
+      "Mod. 9",
+      "Mod. 10"
+    ],
+    "globalHelp": "<ul class=\"eval-help-list\">\n  <li>Completa la secuencia casino: <strong>ruleta → carta → dado → respuesta</strong>.</li>\n  <li>Presenta <strong>15 retos integradores</strong> de todos los módulos del curso.</li>\n  <li>Cada acierto suma <strong>2 puntos</strong>; el dado puede otorgar <strong>+1</strong> de bonificación.</li>\n  <li>Necesitas al menos <strong>22 puntos</strong> para aprobar la evaluación final.</li>\n  <li>Usa <strong>Ayuda</strong> en cada reto si necesitas orientación sobre qué repasar.</li>\n  <li>Puedes <strong>reiniciar la evaluación</strong> hasta lograr la aprobación.</li>\n</ul>",
+    "machineRules": {
+      "wheel": "Gira la ruleta para seleccionar la categoría del reto. Responde la pregunta antes de volver a girar.",
+      "dice": "Lanza el dado para recibir el siguiente reto del módulo. Cada lanzamiento activa una nueva pregunta.",
+      "cards": "Roba una carta del mazo de seguridad para descubrir el reto. Solo puedes robar una carta por ronda.",
+      "slot": "Tira la palanca del jackpot. Cuando los tres símbolos coincidan, se activará la pregunta del reto.",
+      "combined": "Casino SERVIAL: 1) Gira la ruleta para elegir módulo. 2) Roba la carta del reto. 3) Lanza el dado (5 o 6 suma bonificación). 4) Responde antes de continuar."
+    },
+    "categoryHints": {
+      "Marco legal, vehículo, documentos y obligaciones": "Repasa Modulo 1: Marco legal, vehículo, documentos y obligaciones.",
+      "SGA, ONU, HDS, etiquetas y segregación": "Repasa Modulo 2: SGA, ONU, HDS, etiquetas y segregación.",
+      "Divisiones 1.1 a 1.6, embalaje y emergencias": "Repasa Modulo 3: Divisiones 1.",
+      "Gases comprimidos, licuados y tóxicos": "Repasa Modulo 4: Gases comprimidos, licuados y tóxicos.",
+      "Punto de inflamación, cisternas, cargue": "Repasa Modulo 5: Punto de inflamación, cisternas, cargue.",
+      "Divisiones 4.1, 4.2 y 4.3": "Repasa Modulo 6: Divisiones 4.",
+      "Oxidantes, peróxidos, tóxicos e infecciosas": "Repasa Modulo 7: Oxidantes, peróxidos, tóxicos e infecciosas.",
+      "Radioprotección, ácidos, bases": "Repasa Modulo 8: Radioprotección, ácidos, bases.",
+      "MP varias, ambiente, operación integrada": "Repasa Modulo 9: MP varias, ambiente, operación integrada.",
+      "Protocolos, SCI, respuesta coordinada y cierre del curso": "Repasa Modulo 10: Protocolos, SCI, respuesta coordinada y cierre del curso."
+    },
+    "passPercent": 60,
+    "finalPassScore": 22,
+    "nextHref": "./index.html",
+    "nextLabel": "Volver al inicio"
+  }
+}

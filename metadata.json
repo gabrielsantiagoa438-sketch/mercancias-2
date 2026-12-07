@@ -1,0 +1,6 @@
+{
+  "name": "CEA SERVIAL · Mercancías Peligrosas",
+  "description": "Aula Virtual interactiva de capacitación obligatoria de 60 horas en Transporte de Mercancías Peligrosas (Resolución 1223 de 2014 y Decreto 1079 de 2015).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
